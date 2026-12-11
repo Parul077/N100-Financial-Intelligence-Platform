@@ -1,0 +1,813 @@
+rule_id,company_id,year,field,issue,severity
+DQ-02,ABB,Mar 2014,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2015,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2016,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2017,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2018,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2019,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2020,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2021,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2022,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2023,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2024,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2014,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2015,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2016,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2017,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2018,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2019,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2020,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2021,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2022,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2023,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-02,ABB,Mar 2024,"company_id, year",Duplicate company-year record in cashflow.xlsx.,CRITICAL
+DQ-03,WIPRO,,company_id,Company ID not found in companies table (analysis.xlsx).,CRITICAL
+DQ-03,WIPRO,,company_id,Company ID not found in companies table (analysis.xlsx).,CRITICAL
+DQ-03,WIPRO,,company_id,Company ID not found in companies table (analysis.xlsx).,CRITICAL
+DQ-03,WIPRO,,company_id,Company ID not found in companies table (analysis.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2013,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2014,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2015,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2016,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2017,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2024.5,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ZOMATO,2024.5,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2013,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2014,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2015,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2016,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2017,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,WIPRO,2024.5,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2013,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2014,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2015,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2016,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2017,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,VEDL,2024.5,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2013,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2014,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2015,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2016,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2017,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2024.5,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2013,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2014,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2015,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2016,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2017,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2013,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2014,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2015,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2016,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2017,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2018,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2019,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2020,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2021,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2022,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2023,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Sep 2024,company_id,Company ID not found in companies table (balancesheet.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2012,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2013,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2014,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2015,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2016,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2017,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2018,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2019,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2020,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2021,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2022,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2023,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2024,company_id,Company ID not found in companies table (cashflow.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNIONBANK,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,UNITDSPR,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VBL,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,VEDL,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,WIPRO,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZOMATO,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2024,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2023,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2022,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2021,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2020,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2019,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2018,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2017,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2016,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2015,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2014,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2013,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2012,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2011,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2010,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,2009,company_id,Company ID not found in companies table (documents.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2013,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2014,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2015,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2016,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2017,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2018,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2019,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2020,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2021,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2022,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2023,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2024,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2013,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2014,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2015,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2016,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2017,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2018,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2019,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2020,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2021,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2022,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2023,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2024,company_id,Company ID not found in companies table (financial_ratios.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ULTRACEMCO,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNIONBANK,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,UNITDSPR,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2012,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,Dec 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VBL,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,VEDL,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZOMATO,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2013,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2014,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2015,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2016,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2017,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2018,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2019,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2020,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2021,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2022,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2023,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,Mar 2024,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,ZYDUSLIFE,TTM,company_id,Company ID not found in companies table (profitandloss.xlsx).,CRITICAL
+DQ-03,WIPRO,,company_id,Company ID not found in companies table (prosandcons.xlsx).,CRITICAL
+DQ-03,WIPRO,,company_id,Company ID not found in companies table (prosandcons.xlsx).,CRITICAL
+DQ-05,ADANIENSOL,Mar 2024,opm_percentage,Source OPM (30.0) differs from calculated OPM (34.39).,WARNING
+DQ-05,AXISBANK,Mar 2013,opm_percentage,Source OPM (1353.0) differs from calculated OPM (30.58).,WARNING
+DQ-05,AXISBANK,Mar 2014,opm_percentage,Source OPM (2307.0) differs from calculated OPM (31.47).,WARNING
+DQ-05,AXISBANK,Mar 2015,opm_percentage,Source OPM (3097.0) differs from calculated OPM (31.36).,WARNING
+DQ-05,AXISBANK,Mar 2016,opm_percentage,Source OPM (3466.0) differs from calculated OPM (32.61).,WARNING
+DQ-05,AXISBANK,Mar 2017,opm_percentage,Source OPM (-5715.0) differs from calculated OPM (53.45).,WARNING
+DQ-05,AXISBANK,Mar 2018,opm_percentage,Source OPM (-10277.0) differs from calculated OPM (63.12).,WARNING
+DQ-05,AXISBANK,Mar 2019,opm_percentage,Source OPM (-5447.0) differs from calculated OPM (49.39).,WARNING
+DQ-05,AXISBANK,Mar 2020,opm_percentage,Source OPM (-9859.0) differs from calculated OPM (55.98).,WARNING
+DQ-05,AXISBANK,Mar 2021,opm_percentage,Source OPM (-2510.0) differs from calculated OPM (50.12).,WARNING
+DQ-05,AXISBANK,Mar 2022,opm_percentage,Source OPM (3170.0) differs from calculated OPM (44.47).,WARNING
+DQ-05,AXISBANK,Mar 2023,opm_percentage,Source OPM (13857.0) differs from calculated OPM (34.16).,WARNING
+DQ-05,AXISBANK,Mar 2024,opm_percentage,Source OPM (11952.0) differs from calculated OPM (34.69).,WARNING
+DQ-05,AXISBANK,TTM,opm_percentage,Source OPM (9061.0) differs from calculated OPM (36.94).,WARNING
+DQ-05,BAJFINANCE,Mar 2015,opm_percentage,Source OPM (1367.0) differs from calculated OPM (32.49).,WARNING
+DQ-05,BAJFINANCE,Mar 2016,opm_percentage,Source OPM (1986.0) differs from calculated OPM (32.25).,WARNING
+DQ-05,BAJFINANCE,Mar 2017,opm_percentage,Source OPM (2867.0) differs from calculated OPM (32.60).,WARNING
+DQ-05,BAJFINANCE,Mar 2018,opm_percentage,Source OPM (3935.0) differs from calculated OPM (32.28).,WARNING
+DQ-05,BAJFINANCE,Mar 2019,opm_percentage,Source OPM (6310.0) differs from calculated OPM (29.50).,WARNING
+DQ-05,BAJFINANCE,Mar 2020,opm_percentage,Source OPM (7608.0) differs from calculated OPM (34.73).,WARNING
+DQ-05,BAJFINANCE,Mar 2021,opm_percentage,Source OPM (6314.0) differs from calculated OPM (40.64).,WARNING
+DQ-05,BAJFINANCE,Mar 2022,opm_percentage,Source OPM (9906.0) differs from calculated OPM (37.55).,WARNING
+DQ-05,BAJFINANCE,Mar 2023,opm_percentage,Source OPM (16018.0) differs from calculated OPM (30.65).,WARNING
+DQ-05,BAJFINANCE,Mar 2024,opm_percentage,Source OPM (19987.0) differs from calculated OPM (29.29).,WARNING
+DQ-05,BAJFINANCE,TTM,opm_percentage,Source OPM (21417.0) differs from calculated OPM (30.42).,WARNING
+DQ-05,BANKBARODA,Mar 2013,opm_percentage,Source OPM (1006.0) differs from calculated OPM (30.05).,WARNING
+DQ-05,BANKBARODA,Mar 2014,opm_percentage,Source OPM (809.0) differs from calculated OPM (29.78).,WARNING
+DQ-05,BANKBARODA,Mar 2015,opm_percentage,Source OPM (902.0) differs from calculated OPM (29.98).,WARNING
+DQ-05,BANKBARODA,Mar 2016,opm_percentage,Source OPM (-11700.0) differs from calculated OPM (55.44).,WARNING
+DQ-05,BANKBARODA,Mar 2017,opm_percentage,Source OPM (-4372.0) differs from calculated OPM (43.28).,WARNING
+DQ-05,BANKBARODA,Mar 2018,opm_percentage,Source OPM (-9197.0) differs from calculated OPM (56.65).,WARNING
+DQ-05,BANKBARODA,Mar 2019,opm_percentage,Source OPM (-5414.0) differs from calculated OPM (48.79).,WARNING
+DQ-05,BANKBARODA,Mar 2020,opm_percentage,Source OPM (-11728.0) differs from calculated OPM (51.44).,WARNING
+DQ-05,BANKBARODA,Mar 2021,opm_percentage,Source OPM (-6957.0) differs from calculated OPM (51.23).,WARNING
+DQ-05,BANKBARODA,Mar 2022,opm_percentage,Source OPM (-2948.0) differs from calculated OPM (51.12).,WARNING
+DQ-05,BANKBARODA,Mar 2023,opm_percentage,Source OPM (6329.0) differs from calculated OPM (40.45).,WARNING
+DQ-05,BANKBARODA,Mar 2024,opm_percentage,Source OPM (4102.0) differs from calculated OPM (37.49).,WARNING
+DQ-05,BANKBARODA,TTM,opm_percentage,Source OPM (3526.0) differs from calculated OPM (37.42).,WARNING
+DQ-05,CANBK,Mar 2013,opm_percentage,Source OPM (655.0) differs from calculated OPM (21.18).,WARNING
+DQ-05,CANBK,Mar 2014,opm_percentage,Source OPM (-672.0) differs from calculated OPM (24.35).,WARNING
+DQ-05,CANBK,Mar 2015,opm_percentage,Source OPM (-621.0) differs from calculated OPM (23.51).,WARNING
+DQ-05,CANBK,Mar 2016,opm_percentage,Source OPM (-8008.0) differs from calculated OPM (40.38).,WARNING
+DQ-05,CANBK,Mar 2017,opm_percentage,Source OPM (-5775.0) differs from calculated OPM (37.85).,WARNING
+DQ-05,CANBK,Mar 2018,opm_percentage,Source OPM (-13350.0) differs from calculated OPM (61.87).,WARNING
+DQ-05,CANBK,Mar 2019,opm_percentage,Source OPM (-11590.0) differs from calculated OPM (56.73).,WARNING
+DQ-05,CANBK,Mar 2020,opm_percentage,Source OPM (-12867.0) differs from calculated OPM (53.88).,WARNING
+DQ-05,CANBK,Mar 2021,opm_percentage,Source OPM (-18367.0) differs from calculated OPM (61.83).,WARNING
+DQ-05,CANBK,Mar 2022,opm_percentage,Source OPM (-13657.0) differs from calculated OPM (58.39).,WARNING
+DQ-05,CANBK,Mar 2023,opm_percentage,Source OPM (-9877.0) differs from calculated OPM (49.80).,WARNING
+DQ-05,CANBK,Mar 2024,opm_percentage,Source OPM (-7745.0) differs from calculated OPM (41.75).,WARNING
+DQ-05,CANBK,TTM,opm_percentage,Source OPM (-8985.0) differs from calculated OPM (40.23).,WARNING
+DQ-05,CHOLAFIN,Mar 2013,opm_percentage,Source OPM (472.0) differs from calculated OPM (26.77).,WARNING
+DQ-05,CHOLAFIN,Mar 2014,opm_percentage,Source OPM (578.0) differs from calculated OPM (28.42).,WARNING
+DQ-05,CHOLAFIN,Mar 2015,opm_percentage,Source OPM (696.0) differs from calculated OPM (28.56).,WARNING
+DQ-05,CHOLAFIN,Mar 2016,opm_percentage,Source OPM (899.0) differs from calculated OPM (30.04).,WARNING
+DQ-05,CHOLAFIN,Mar 2017,opm_percentage,Source OPM (1143.0) differs from calculated OPM (28.16).,WARNING
+DQ-05,CHOLAFIN,Mar 2018,opm_percentage,Source OPM (1451.0) differs from calculated OPM (26.10).,WARNING
+DQ-05,CHOLAFIN,Mar 2019,opm_percentage,Source OPM (1888.0) differs from calculated OPM (22.96).,WARNING
+DQ-05,CHOLAFIN,Mar 2020,opm_percentage,Source OPM (1699.0) differs from calculated OPM (27.79).,WARNING
+DQ-05,CHOLAFIN,Mar 2021,opm_percentage,Source OPM (2094.0) differs from calculated OPM (30.40).,WARNING
+DQ-05,CHOLAFIN,Mar 2022,opm_percentage,Source OPM (2924.0) differs from calculated OPM (28.83).,WARNING
+DQ-05,CHOLAFIN,Mar 2023,opm_percentage,Source OPM (3515.0) differs from calculated OPM (28.10).,WARNING
+DQ-05,CHOLAFIN,Mar 2024,opm_percentage,Source OPM (4548.0) differs from calculated OPM (28.10).,WARNING
+DQ-05,CHOLAFIN,TTM,opm_percentage,Source OPM (5175.0) differs from calculated OPM (28.67).,WARNING
+DQ-05,CIPLA,Mar 2013,opm_percentage,Source OPM (2214.0) differs from calculated OPM (73.26).,WARNING
+DQ-05,CIPLA,Mar 2014,opm_percentage,Source OPM (2147.0) differs from calculated OPM (78.90).,WARNING
+DQ-05,CIPLA,Mar 2015,opm_percentage,Source OPM (2163.0) differs from calculated OPM (80.94).,WARNING
+DQ-05,CIPLA,Mar 2016,opm_percentage,Source OPM (2480.0) differs from calculated OPM (82.02).,WARNING
+DQ-05,CIPLA,Mar 2017,opm_percentage,Source OPM (2496.0) differs from calculated OPM (82.66).,WARNING
+DQ-05,CIPLA,Mar 2018,opm_percentage,Source OPM (2826.0) differs from calculated OPM (81.35).,WARNING
+DQ-05,CIPLA,Mar 2019,opm_percentage,Source OPM (3097.0) differs from calculated OPM (81.07).,WARNING
+DQ-05,CIPLA,Mar 2020,opm_percentage,Source OPM (3206.0) differs from calculated OPM (81.29).,WARNING
+DQ-05,CIPLA,Mar 2021,opm_percentage,Source OPM (4252.0) differs from calculated OPM (77.80).,WARNING
+DQ-05,CIPLA,Mar 2022,opm_percentage,Source OPM (4553.0) differs from calculated OPM (79.08).,WARNING
+DQ-05,CIPLA,Mar 2023,opm_percentage,Source OPM (5027.0) differs from calculated OPM (77.91).,WARNING
+DQ-05,CIPLA,Mar 2024,opm_percentage,Source OPM (6291.0) differs from calculated OPM (75.59).,WARNING
+DQ-05,CIPLA,TTM,opm_percentage,Source OPM (6906.0) differs from calculated OPM (74.40).,WARNING
+DQ-05,COALINDIA,Mar 2013,opm_percentage,Source OPM (18087.0) differs from calculated OPM (73.52).,WARNING
+DQ-05,COALINDIA,Mar 2014,opm_percentage,Source OPM (17766.0) differs from calculated OPM (74.84).,WARNING
+DQ-05,COALINDIA,Mar 2015,opm_percentage,Source OPM (17343.0) differs from calculated OPM (76.60).,WARNING
+DQ-05,COALINDIA,Mar 2016,opm_percentage,Source OPM (18714.0) differs from calculated OPM (75.96).,WARNING
+DQ-05,COALINDIA,Mar 2017,opm_percentage,Source OPM (12448.0) differs from calculated OPM (84.07).,WARNING
+DQ-05,COALINDIA,Mar 2018,opm_percentage,Source OPM (9288.0) differs from calculated OPM (89.10).,WARNING
+DQ-05,COALINDIA,Mar 2019,opm_percentage,Source OPM (25007.0) differs from calculated OPM (74.89).,WARNING
+DQ-05,COALINDIA,Mar 2020,opm_percentage,Source OPM (21581.0) differs from calculated OPM (77.54).,WARNING
+DQ-05,COALINDIA,Mar 2021,opm_percentage,Source OPM (18628.0) differs from calculated OPM (79.31).,WARNING
+DQ-05,COALINDIA,Mar 2022,opm_percentage,Source OPM (24721.0) differs from calculated OPM (77.47).,WARNING
+DQ-05,COALINDIA,Mar 2023,opm_percentage,Source OPM (44232.0) differs from calculated OPM (68.01).,WARNING
+DQ-05,COALINDIA,Mar 2024,opm_percentage,Source OPM (47971.0) differs from calculated OPM (66.29).,WARNING
+DQ-05,COALINDIA,TTM,opm_percentage,Source OPM (46610.0) differs from calculated OPM (66.78).,WARNING
+DQ-05,HDFCBANK,Mar 2013,opm_percentage,Source OPM (3534.0) differs from calculated OPM (35.22).,WARNING
+DQ-05,HDFCBANK,Mar 2014,opm_percentage,Source OPM (5602.0) differs from calculated OPM (31.74).,WARNING
+DQ-05,HDFCBANK,Mar 2015,opm_percentage,Source OPM (7214.0) differs from calculated OPM (31.90).,WARNING
+DQ-05,HDFCBANK,Mar 2016,opm_percentage,Source OPM (9037.0) differs from calculated OPM (31.75).,WARNING
+DQ-05,HDFCBANK,Mar 2017,opm_percentage,Source OPM (11374.0) differs from calculated OPM (32.56).,WARNING
+DQ-05,HDFCBANK,Mar 2018,opm_percentage,Source OPM (13374.0) differs from calculated OPM (34.63).,WARNING
+DQ-05,HDFCBANK,Mar 2019,opm_percentage,Source OPM (16592.0) differs from calculated OPM (33.15).,WARNING
+DQ-05,HDFCBANK,Mar 2020,opm_percentage,Source OPM (14593.0) differs from calculated OPM (37.20).,WARNING
+DQ-05,HDFCBANK,Mar 2021,opm_percentage,Source OPM (16848.0) differs from calculated OPM (40.81).,WARNING
+DQ-05,HDFCBANK,Mar 2022,opm_percentage,Source OPM (20795.0) differs from calculated OPM (41.61).,WARNING
+DQ-05,HDFCBANK,Mar 2023,opm_percentage,Source OPM (29932.0) differs from calculated OPM (36.92).,WARNING
+DQ-05,HDFCBANK,Mar 2024,opm_percentage,Source OPM (-44685.0) differs from calculated OPM (61.41).,WARNING
+DQ-05,HDFCBANK,TTM,opm_percentage,Source OPM (-57587.0) differs from calculated OPM (62.61).,WARNING
+DQ-05,HDFCLIFE,Mar 2013,opm_percentage,Source OPM (525.0) differs from calculated OPM (96.27).,WARNING
+DQ-05,HDFCLIFE,Mar 2014,opm_percentage,Source OPM (605.0) differs from calculated OPM (96.48).,WARNING
+DQ-05,HDFCLIFE,Mar 2015,opm_percentage,Source OPM (874.0) differs from calculated OPM (96.79).,WARNING
+DQ-05,HDFCLIFE,Mar 2016,opm_percentage,Source OPM (953.0) differs from calculated OPM (94.74).,WARNING
+DQ-05,HDFCLIFE,Mar 2017,opm_percentage,Source OPM (972.0) differs from calculated OPM (96.83).,WARNING
+DQ-05,HDFCLIFE,Mar 2018,opm_percentage,Source OPM (1074.0) differs from calculated OPM (96.67).,WARNING
+DQ-05,HDFCLIFE,Mar 2019,opm_percentage,Source OPM (1215.0) differs from calculated OPM (96.87).,WARNING
+DQ-05,HDFCLIFE,Mar 2020,opm_percentage,Source OPM (1141.0) differs from calculated OPM (96.12).,WARNING
+DQ-05,HDFCLIFE,Mar 2021,opm_percentage,Source OPM (1235.0) differs from calculated OPM (98.27).,WARNING
+DQ-05,HDFCLIFE,Mar 2022,opm_percentage,Source OPM (778.0) differs from calculated OPM (98.84).,WARNING
+DQ-05,HDFCLIFE,Mar 2023,opm_percentage,Source OPM (80.0) differs from calculated OPM (99.89).,WARNING
+DQ-05,HDFCLIFE,Mar 2024,opm_percentage,Source OPM (531.0) differs from calculated OPM (99.48).,WARNING
+DQ-05,HDFCLIFE,TTM,opm_percentage,Source OPM (725.0) differs from calculated OPM (99.28).,WARNING
+DQ-05,HEROMOTOCO,Mar 2014,opm_percentage,Source OPM (3553.0) differs from calculated OPM (85.94).,WARNING
+DQ-05,HEROMOTOCO,Mar 2015,opm_percentage,Source OPM (3520.0) differs from calculated OPM (87.22).,WARNING
+DQ-05,HEROMOTOCO,Mar 2016,opm_percentage,Source OPM (4424.0) differs from calculated OPM (84.45).,WARNING
+DQ-05,HEROMOTOCO,Mar 2017,opm_percentage,Source OPM (4585.0) differs from calculated OPM (83.97).,WARNING
+DQ-05,HEROMOTOCO,Mar 2018,opm_percentage,Source OPM (5334.0) differs from calculated OPM (83.57).,WARNING
+DQ-05,HEROMOTOCO,Mar 2019,opm_percentage,Source OPM (5025.0) differs from calculated OPM (85.21).,WARNING
+DQ-05,HEROMOTOCO,Mar 2020,opm_percentage,Source OPM (4070.0) differs from calculated OPM (86.09).,WARNING
+DQ-05,HEROMOTOCO,Mar 2021,opm_percentage,Source OPM (4058.0) differs from calculated OPM (86.90).,WARNING
+DQ-05,HEROMOTOCO,Mar 2022,opm_percentage,Source OPM (3256.0) differs from calculated OPM (88.98).,WARNING
+DQ-05,HEROMOTOCO,Mar 2023,opm_percentage,Source OPM (4099.0) differs from calculated OPM (88.00).,WARNING
+DQ-05,HEROMOTOCO,Mar 2024,opm_percentage,Source OPM (5235.0) differs from calculated OPM (86.15).,WARNING
+DQ-05,HEROMOTOCO,TTM,opm_percentage,Source OPM (5561.0) differs from calculated OPM (86.13).,WARNING
+DQ-05,HINDALCO,Mar 2013,opm_percentage,Source OPM (7699.0) differs from calculated OPM (90.40).,WARNING
+DQ-05,HINDALCO,Mar 2014,opm_percentage,Source OPM (8024.0) differs from calculated OPM (90.85).,WARNING
+DQ-05,HINDALCO,Mar 2015,opm_percentage,Source OPM (8844.0) differs from calculated OPM (91.52).,WARNING
+DQ-05,HINDALCO,Mar 2016,opm_percentage,Source OPM (7778.0) differs from calculated OPM (92.12).,WARNING
+DQ-05,HINDALCO,Mar 2017,opm_percentage,Source OPM (12317.0) differs from calculated OPM (87.71).,WARNING
+DQ-05,HINDALCO,Mar 2018,opm_percentage,Source OPM (13695.0) differs from calculated OPM (88.11).,WARNING
+DQ-05,HINDALCO,Mar 2019,opm_percentage,Source OPM (15511.0) differs from calculated OPM (88.12).,WARNING
+DQ-05,HINDALCO,Mar 2020,opm_percentage,Source OPM (14306.0) differs from calculated OPM (87.89).,WARNING
+DQ-05,HINDALCO,Mar 2021,opm_percentage,Source OPM (17559.0) differs from calculated OPM (86.70).,WARNING
+DQ-05,HINDALCO,Mar 2022,opm_percentage,Source OPM (28347.0) differs from calculated OPM (85.47).,WARNING
+DQ-05,HINDALCO,Mar 2023,opm_percentage,Source OPM (22666.0) differs from calculated OPM (89.85).,WARNING
+DQ-05,HINDALCO,Mar 2024,opm_percentage,Source OPM (23872.0) differs from calculated OPM (88.95).,WARNING
+DQ-05,HINDALCO,TTM,opm_percentage,Source OPM (27931.0) differs from calculated OPM (87.53).,WARNING
+DQ-05,HINDUNILVR,Mar 2013,opm_percentage,Source OPM (4220.0) differs from calculated OPM (84.37).,WARNING
+DQ-05,HINDUNILVR,Mar 2014,opm_percentage,Source OPM (4759.0) differs from calculated OPM (83.72).,WARNING
+DQ-05,HINDUNILVR,Mar 2015,opm_percentage,Source OPM (5412.0) differs from calculated OPM (83.07).,WARNING
+DQ-05,HINDUNILVR,Mar 2016,opm_percentage,Source OPM (5910.0) differs from calculated OPM (81.64).,WARNING
+DQ-05,HINDUNILVR,Mar 2017,opm_percentage,Source OPM (6328.0) differs from calculated OPM (80.92).,WARNING
+DQ-05,HINDUNILVR,Mar 2018,opm_percentage,Source OPM (7499.0) differs from calculated OPM (78.90).,WARNING
+DQ-05,HINDUNILVR,Mar 2019,opm_percentage,Source OPM (8880.0) differs from calculated OPM (77.41).,WARNING
+DQ-05,HINDUNILVR,Mar 2020,opm_percentage,Source OPM (9861.0) differs from calculated OPM (75.21).,WARNING
+DQ-05,HINDUNILVR,Mar 2021,opm_percentage,Source OPM (11626.0) differs from calculated OPM (75.28).,WARNING
+DQ-05,HINDUNILVR,Mar 2022,opm_percentage,Source OPM (12857.0) differs from calculated OPM (75.49).,WARNING
+DQ-05,HINDUNILVR,Mar 2023,opm_percentage,Source OPM (14147.0) differs from calculated OPM (76.65).,WARNING
+DQ-05,HINDUNILVR,Mar 2024,opm_percentage,Source OPM (14659.0) differs from calculated OPM (76.32).,WARNING
+DQ-05,HINDUNILVR,TTM,opm_percentage,Source OPM (14759.0) differs from calculated OPM (76.45).,WARNING
+DQ-05,ICICIBANK,Mar 2013,opm_percentage,Source OPM (-15085.0) differs from calculated OPM (70.59).,WARNING
+DQ-05,ICICIBANK,Mar 2014,opm_percentage,Source OPM (-13084.0) differs from calculated OPM (66.40).,WARNING
+DQ-05,ICICIBANK,Mar 2015,opm_percentage,Source OPM (-16120.0) differs from calculated OPM (70.53).,WARNING
+DQ-05,ICICIBANK,Mar 2016,opm_percentage,Source OPM (-26955.0) differs from calculated OPM (88.12).,WARNING
+DQ-05,ICICIBANK,Mar 2017,opm_percentage,Source OPM (-37737.0) differs from calculated OPM (104.76).,WARNING
+DQ-05,ICICIBANK,Mar 2018,opm_percentage,Source OPM (-44906.0) differs from calculated OPM (117.12).,WARNING
+DQ-05,ICICIBANK,Mar 2019,opm_percentage,Source OPM (-50971.0) differs from calculated OPM (116.38).,WARNING
+DQ-05,ICICIBANK,Mar 2020,opm_percentage,Source OPM (-45190.0) differs from calculated OPM (100.62).,WARNING
+DQ-05,ICICIBANK,Mar 2021,opm_percentage,Source OPM (-44805.0) differs from calculated OPM (102.41).,WARNING
+DQ-05,ICICIBANK,Mar 2022,opm_percentage,Source OPM (-26558.0) differs from calculated OPM (84.69).,WARNING
+DQ-05,ICICIBANK,Mar 2023,opm_percentage,Source OPM (-17341.0) differs from calculated OPM (72.57).,WARNING
+DQ-05,ICICIBANK,Mar 2024,opm_percentage,Source OPM (-14152.0) differs from calculated OPM (62.41).,WARNING
+DQ-05,ICICIBANK,TTM,opm_percentage,Source OPM (-31575.0) differs from calculated OPM (69.63).,WARNING
+DQ-05,ICICIGI,Mar 2013,opm_percentage,Source OPM (-178.0) differs from calculated OPM (104.46).,WARNING
+DQ-05,ICICIGI,Mar 2014,opm_percentage,Source OPM (-225.0) differs from calculated OPM (105.19).,WARNING
+DQ-05,ICICIGI,Mar 2015,opm_percentage,Source OPM (-221.0) differs from calculated OPM (105.24).,WARNING
+DQ-05,ICICIGI,Mar 2016,opm_percentage,Source OPM (764.0) differs from calculated OPM (87.34).,WARNING
+DQ-05,ICICIGI,Mar 2017,opm_percentage,Source OPM (919.0) differs from calculated OPM (87.78).,WARNING
+DQ-05,ICICIGI,Mar 2018,opm_percentage,Source OPM (-262.0) differs from calculated OPM (103.79).,WARNING
+DQ-05,ICICIGI,Mar 2019,opm_percentage,Source OPM (1669.0) differs from calculated OPM (85.05).,WARNING
+DQ-05,ICICIGI,Mar 2020,opm_percentage,Source OPM (1772.0) differs from calculated OPM (84.61).,WARNING
+DQ-05,ICICIGI,Mar 2021,opm_percentage,Source OPM (2072.0) differs from calculated OPM (82.97).,WARNING
+DQ-05,ICICIGI,Mar 2022,opm_percentage,Source OPM (1016.0) differs from calculated OPM (93.66).,WARNING
+DQ-05,ICICIGI,Mar 2023,opm_percentage,Source OPM (1264.0) differs from calculated OPM (92.93).,WARNING
+DQ-05,ICICIGI,Mar 2024,opm_percentage,Source OPM (2577.0) differs from calculated OPM (87.42).,WARNING
+DQ-05,ICICIGI,TTM,opm_percentage,Source OPM (3363.0) differs from calculated OPM (85.57).,WARNING
+DQ-05,ICICIPRULI,Mar 2013,opm_percentage,Source OPM (745.0) differs from calculated OPM (96.28).,WARNING
+DQ-05,ICICIPRULI,Mar 2014,opm_percentage,Source OPM (1504.0) differs from calculated OPM (93.13).,WARNING
+DQ-05,ICICIPRULI,Mar 2015,opm_percentage,Source OPM (1655.0) differs from calculated OPM (95.20).,WARNING
+DQ-05,ICICIPRULI,Mar 2016,opm_percentage,Source OPM (1842.0) differs from calculated OPM (91.17).,WARNING
+DQ-05,ICICIPRULI,Mar 2017,opm_percentage,Source OPM (1806.0) differs from calculated OPM (95.22).,WARNING
+DQ-05,ICICIPRULI,Mar 2018,opm_percentage,Source OPM (1771.0) differs from calculated OPM (95.44).,WARNING
+DQ-05,ICICIPRULI,Mar 2019,opm_percentage,Source OPM (541.0) differs from calculated OPM (98.70).,WARNING
+DQ-05,ICICIPRULI,Mar 2020,opm_percentage,Source OPM (-319.0) differs from calculated OPM (101.52).,WARNING
+DQ-05,ICICIPRULI,Mar 2021,opm_percentage,Source OPM (-390.0) differs from calculated OPM (100.47).,WARNING
+DQ-05,ICICIPRULI,Mar 2022,opm_percentage,Source OPM (-2163.0) differs from calculated OPM (103.40).,WARNING
+DQ-05,ICICIPRULI,Mar 2023,opm_percentage,Source OPM (-1757.0) differs from calculated OPM (103.48).,WARNING
+DQ-05,ICICIPRULI,Mar 2024,opm_percentage,Source OPM (-1829.0) differs from calculated OPM (102.03).,WARNING
+DQ-05,ICICIPRULI,TTM,opm_percentage,Source OPM (321.0) differs from calculated OPM (99.59).,WARNING
+DQ-05,INDUSINDBK,Mar 2013,opm_percentage,Source OPM (286.0) differs from calculated OPM (27.88).,WARNING
+DQ-05,INDUSINDBK,Mar 2014,opm_percentage,Source OPM (335.0) differs from calculated OPM (30.95).,WARNING
+DQ-05,INDUSINDBK,Mar 2015,opm_percentage,Source OPM (288.0) differs from calculated OPM (32.33).,WARNING
+DQ-05,INDUSINDBK,Mar 2016,opm_percentage,Source OPM (329.0) differs from calculated OPM (35.28).,WARNING
+DQ-05,INDUSINDBK,Mar 2017,opm_percentage,Source OPM (379.0) differs from calculated OPM (39.46).,WARNING
+DQ-05,INDUSINDBK,Mar 2018,opm_percentage,Source OPM (942.0) differs from calculated OPM (37.93).,WARNING
+DQ-05,INDUSINDBK,Mar 2019,opm_percentage,Source OPM (-437.0) differs from calculated OPM (41.70).,WARNING
+DQ-05,INDUSINDBK,Mar 2020,opm_percentage,Source OPM (-553.0) differs from calculated OPM (43.81).,WARNING
+DQ-05,INDUSINDBK,Mar 2021,opm_percentage,Source OPM (-2469.0) differs from calculated OPM (55.16).,WARNING
+DQ-05,INDUSINDBK,Mar 2022,opm_percentage,Source OPM (-839.0) differs from calculated OPM (51.39).,WARNING
+DQ-05,INDUSINDBK,Mar 2023,opm_percentage,Source OPM (2067.0) differs from calculated OPM (42.69).,WARNING
+DQ-05,INDUSINDBK,Mar 2024,opm_percentage,Source OPM (2978.0) differs from calculated OPM (38.55).,WARNING
+DQ-05,INDUSINDBK,TTM,opm_percentage,Source OPM (1323.0) differs from calculated OPM (41.03).,WARNING
+DQ-05,JIOFIN,Mar 2023,opm_percentage,Source OPM (88.0) differs from calculated OPM (86.67).,WARNING
+DQ-05,KOTAKBANK,Mar 2013,opm_percentage,Source OPM (-1789.0) differs from calculated OPM (60.92).,WARNING
+DQ-05,KOTAKBANK,Mar 2014,opm_percentage,Source OPM (-1379.0) differs from calculated OPM (58.84).,WARNING
+DQ-05,KOTAKBANK,Mar 2015,opm_percentage,Source OPM (-3366.0) differs from calculated OPM (72.96).,WARNING
+DQ-05,KOTAKBANK,Mar 2016,opm_percentage,Source OPM (-2263.0) differs from calculated OPM (56.57).,WARNING
+DQ-05,KOTAKBANK,Mar 2017,opm_percentage,Source OPM (-3965.0) differs from calculated OPM (66.44).,WARNING
+DQ-05,KOTAKBANK,Mar 2018,opm_percentage,Source OPM (-4141.0) differs from calculated OPM (66.87).,WARNING
+DQ-05,KOTAKBANK,Mar 2019,opm_percentage,Source OPM (-5114.0) differs from calculated OPM (66.23).,WARNING
+DQ-05,KOTAKBANK,Mar 2020,opm_percentage,Source OPM (-5005.0) differs from calculated OPM (67.45).,WARNING
+DQ-05,KOTAKBANK,Mar 2021,opm_percentage,Source OPM (-9958.0) differs from calculated OPM (90.83).,WARNING
+DQ-05,KOTAKBANK,Mar 2022,opm_percentage,Source OPM (-8512.0) differs from calculated OPM (90.98).,WARNING
+DQ-05,KOTAKBANK,Mar 2023,opm_percentage,Source OPM (-5746.0) differs from calculated OPM (79.44).,WARNING
+DQ-05,KOTAKBANK,Mar 2024,opm_percentage,Source OPM (-13382.0) differs from calculated OPM (83.67).,WARNING
+DQ-05,KOTAKBANK,TTM,opm_percentage,Source OPM (-14146.0) differs from calculated OPM (79.42).,WARNING
+DQ-05,SUNPHARMA,Mar 2024,opm_percentage,Source OPM (28.0) differs from calculated OPM (26.84).,WARNING
+DQ-05,INDIGO,Mar 2013,opm_percentage,Source OPM (855.0) differs from calculated OPM (90.71).,WARNING
+DQ-05,INDIGO,Mar 2014,opm_percentage,Source OPM (433.0) differs from calculated OPM (96.11).,WARNING
+DQ-05,INDIGO,Mar 2015,opm_percentage,Source OPM (1904.0) differs from calculated OPM (86.33).,WARNING
+DQ-05,INDIGO,Mar 2016,opm_percentage,Source OPM (3164.0) differs from calculated OPM (80.40).,WARNING
+DQ-05,INDIGO,Mar 2017,opm_percentage,Source OPM (2219.0) differs from calculated OPM (88.06).,WARNING
+DQ-05,INDIGO,Mar 2018,opm_percentage,Source OPM (3030.0) differs from calculated OPM (86.84).,WARNING
+DQ-05,INDIGO,Mar 2019,opm_percentage,Source OPM (-151.0) differs from calculated OPM (100.53).,WARNING
+DQ-05,INDIGO,Mar 2020,opm_percentage,Source OPM (4069.0) differs from calculated OPM (88.62).,WARNING
+DQ-05,INDIGO,Mar 2021,opm_percentage,Source OPM (2.0) differs from calculated OPM (99.98).,WARNING
+DQ-05,INDIGO,Mar 2022,opm_percentage,Source OPM (558.0) differs from calculated OPM (97.85).,WARNING
+DQ-05,INDIGO,Mar 2023,opm_percentage,Source OPM (6521.0) differs from calculated OPM (88.02).,WARNING
+DQ-05,INDIGO,Mar 2024,opm_percentage,Source OPM (16331.0) differs from calculated OPM (76.30).,WARNING
+DQ-05,INDIGO,TTM,opm_percentage,Source OPM (15908.0) differs from calculated OPM (79.20).,WARNING
+DQ-06,ADANIENSOL,Mar 2014,sales,Sales must be greater than zero for non-bank companies.,WARNING
+DQ-09,TVSMOTOR,Mar 2022,net_cash_flow,Net cash flow differs from component total by 660.00 Cr.,WARNING
+DQ-11,ADANIENT,Mar 2014,tax_percentage,Tax percentage is outside 0–60: -64.0.,WARNING
+DQ-11,ADANIGREEN,Mar 2017,tax_percentage,Tax percentage is outside 0–60: -75.0.,WARNING
+DQ-11,ADANIGREEN,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -35.0.,WARNING
+DQ-11,ADANIGREEN,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -19.0.,WARNING
+DQ-11,ADANIPOWER,Mar 2014,tax_percentage,Tax percentage is outside 0–60: -79.0.,WARNING
+DQ-11,ADANIPOWER,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -47.0.,WARNING
+DQ-11,ADANIPOWER,Mar 2017,tax_percentage,Tax percentage is outside 0–60: -1.0.,WARNING
+DQ-11,ADANIPOWER,Mar 2023,tax_percentage,Tax percentage is outside 0–60: -40.0.,WARNING
+DQ-11,AMBUJACEM,Dec 2018,tax_percentage,Tax percentage is outside 0–60: -2.0.,WARNING
+DQ-11,APOLLOHOSP,Mar 2018,tax_percentage,Tax percentage is outside 0–60: 65.0.,WARNING
+DQ-11,AXISBANK,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -99.0.,WARNING
+DQ-11,AXISBANK,Mar 2020,tax_percentage,Tax percentage is outside 0–60: 67.0.,WARNING
+DQ-11,BANKBARODA,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -19.0.,WARNING
+DQ-11,BANKBARODA,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -9.0.,WARNING
+DQ-11,BANKBARODA,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -99.0.,WARNING
+DQ-11,BANKBARODA,Mar 2021,tax_percentage,Tax percentage is outside 0–60: 77.0.,WARNING
+DQ-11,BHARTIARTL,Mar 2014,tax_percentage,Tax percentage is outside 0–60: 62.0.,WARNING
+DQ-11,BHARTIARTL,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -99.0.,WARNING
+DQ-11,BHARTIARTL,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -28.0.,WARNING
+DQ-11,BHARTIARTL,Mar 2021,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,BHEL,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -39.0.,WARNING
+DQ-11,BHEL,Mar 2018,tax_percentage,Tax percentage is outside 0–60: 64.0.,WARNING
+DQ-11,BHEL,Mar 2020,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,BHEL,Mar 2021,tax_percentage,Tax percentage is outside 0–60: -25.0.,WARNING
+DQ-11,BHEL,Mar 2024,tax_percentage,Tax percentage is outside 0–60: -16.0.,WARNING
+DQ-11,CANBK,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -13.0.,WARNING
+DQ-11,CANBK,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -36.0.,WARNING
+DQ-11,CANBK,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -99.0.,WARNING
+DQ-11,DLF,Mar 2014,tax_percentage,Tax percentage is outside 0–60: -16.0.,WARNING
+DQ-11,DLF,Mar 2020,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,DRREDDY,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -7.0.,WARNING
+DQ-11,GODREJCP,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -12.0.,WARNING
+DQ-11,GODREJCP,Mar 2024,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,GRASIM,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -1.0.,WARNING
+DQ-11,HDFCLIFE,Mar 2024,tax_percentage,Tax percentage is outside 0–60: -61.0.,WARNING
+DQ-11,HINDALCO,Mar 2015,tax_percentage,Tax percentage is outside 0–60: 75.0.,WARNING
+DQ-11,HINDALCO,Mar 2016,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,IOC,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -74.0.,WARNING
+DQ-11,IRFC,Mar 2013,tax_percentage,Tax percentage is outside 0–60: 64.0.,WARNING
+DQ-11,JINDALSTEL,Mar 2015,tax_percentage,Tax percentage is outside 0–60: -6.0.,WARNING
+DQ-11,JINDALSTEL,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -22.0.,WARNING
+DQ-11,JINDALSTEL,Mar 2017,tax_percentage,Tax percentage is outside 0–60: -17.0.,WARNING
+DQ-11,JINDALSTEL,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -13.0.,WARNING
+DQ-11,JINDALSTEL,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -14.0.,WARNING
+DQ-11,JSWENERGY,Mar 2018,tax_percentage,Tax percentage is outside 0–60: 75.0.,WARNING
+DQ-11,JSWSTEEL,Mar 2014,tax_percentage,Tax percentage is outside 0–60: 70.0.,WARNING
+DQ-11,JSWSTEEL,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -80.0.,WARNING
+DQ-11,JSWSTEEL,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -30.0.,WARNING
+DQ-11,LICI,Mar 2019,tax_percentage,Tax percentage is outside 0–60: 68.0.,WARNING
+DQ-11,LICI,Mar 2020,tax_percentage,Tax percentage is outside 0–60: 80.0.,WARNING
+DQ-11,LICI,Mar 2021,tax_percentage,Tax percentage is outside 0–60: 76.0.,WARNING
+DQ-11,LICI,Mar 2022,tax_percentage,Tax percentage is outside 0–60: 66.0.,WARNING
+DQ-11,LODHA,Mar 2021,tax_percentage,Tax percentage is outside 0–60: -44.0.,WARNING
+DQ-11,LODHA,Mar 2023,tax_percentage,Tax percentage is outside 0–60: -8.0.,WARNING
+DQ-11,M&M,Mar 2020,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,MOTHERSON,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -5.0.,WARNING
+DQ-11,NAUKRI,Mar 2015,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,NAUKRI,Mar 2017,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,NAUKRI,Mar 2020,tax_percentage,Tax percentage is outside 0–60: 95.0.,WARNING
+DQ-11,NAUKRI,Mar 2023,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,NHPC,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -2.0.,WARNING
+DQ-11,NHPC,Mar 2022,tax_percentage,Tax percentage is outside 0–60: -17.0.,WARNING
+DQ-11,NTPC,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -2.0.,WARNING
+DQ-11,NTPC,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -25.0.,WARNING
+DQ-11,PNB,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -31.0.,WARNING
+DQ-11,PNB,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -37.0.,WARNING
+DQ-11,PNB,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -35.0.,WARNING
+DQ-11,POWERGRID,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -10.0.,WARNING
+DQ-11,SBIN,Mar 2017,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,SBIN,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -66.0.,WARNING
+DQ-11,SHREECEM,Jun 2015,tax_percentage,Tax percentage is outside 0–60: -6.0.,WARNING
+DQ-11,TATACONSUM,Mar 2016,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TATAMOTORS,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -8.0.,WARNING
+DQ-11,TATAMOTORS,Mar 2024,tax_percentage,Tax percentage is outside 0–60: -14.0.,WARNING
+DQ-11,TATAPOWER,Mar 2013,tax_percentage,Tax percentage is outside 0–60: 92.0.,WARNING
+DQ-11,TATAPOWER,Mar 2014,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TATAPOWER,Mar 2015,tax_percentage,Tax percentage is outside 0–60: 72.0.,WARNING
+DQ-11,TATASTEEL,Mar 2013,tax_percentage,Tax percentage is outside 0–60: 78.0.,WARNING
+DQ-11,TATASTEEL,Mar 2015,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TATASTEEL,Mar 2016,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TATASTEEL,Mar 2017,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TATASTEEL,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -99.0.,WARNING
+DQ-11,TATASTEEL,Mar 2024,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TRENT,Mar 2013,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TRENT,Mar 2014,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,TRENT,Mar 2021,tax_percentage,Tax percentage is outside 0–60: -12.0.,WARNING
+DQ-11,TRENT,Mar 2022,tax_percentage,Tax percentage is outside 0–60: 69.0.,WARNING
+DQ-11,ULTRACEMCO,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -11.0.,WARNING
+DQ-11,UNIONBANK,Mar 2017,tax_percentage,Tax percentage is outside 0–60: -58.0.,WARNING
+DQ-11,UNIONBANK,Mar 2018,tax_percentage,Tax percentage is outside 0–60: -21.0.,WARNING
+DQ-11,UNIONBANK,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -25.0.,WARNING
+DQ-11,UNIONBANK,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -27.0.,WARNING
+DQ-11,UNIONBANK,Mar 2021,tax_percentage,Tax percentage is outside 0–60: -22.0.,WARNING
+DQ-11,UNITDSPR,Mar 2013,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,UNITDSPR,Mar 2016,tax_percentage,Tax percentage is outside 0–60: 61.0.,WARNING
+DQ-11,VBL,Dec 2012,tax_percentage,Tax percentage is outside 0–60: -20.0.,WARNING
+DQ-11,VBL,Dec 2013,tax_percentage,Tax percentage is outside 0–60: -11.0.,WARNING
+DQ-11,VBL,Dec 2014,tax_percentage,Tax percentage is outside 0–60: 99.0.,WARNING
+DQ-11,VEDL,Mar 2013,tax_percentage,Tax percentage is outside 0–60: -25.0.,WARNING
+DQ-11,VEDL,Mar 2014,tax_percentage,Tax percentage is outside 0–60: -9.0.,WARNING
+DQ-11,VEDL,Mar 2016,tax_percentage,Tax percentage is outside 0–60: -37.0.,WARNING
+DQ-11,VEDL,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -43.0.,WARNING
+DQ-11,VEDL,Mar 2024,tax_percentage,Tax percentage is outside 0–60: 63.0.,WARNING
+DQ-11,ZOMATO,Mar 2023,tax_percentage,Tax percentage is outside 0–60: -4.0.,WARNING
+DQ-11,ZOMATO,Mar 2024,tax_percentage,Tax percentage is outside 0–60: -21.0.,WARNING
+DQ-11,INDIGO,Mar 2019,tax_percentage,Tax percentage is outside 0–60: -99.0.,WARNING
+DQ-11,INDIGO,Mar 2020,tax_percentage,Tax percentage is outside 0–60: -10.0.,WARNING
+DQ-11,INDIGO,Mar 2024,tax_percentage,Tax percentage is outside 0–60: -2.0.,WARNING
+DQ-12,BHARTIARTL,Mar 2019,dividend_payout,Dividend payout exceeds 200%: 244.0.,WARNING
+DQ-12,BRITANNIA,Mar 2021,dividend_payout,Dividend payout exceeds 200%: 204.0.,WARNING
+DQ-12,M&M,Mar 2020,dividend_payout,Dividend payout exceeds 200%: 205.0.,WARNING
+DQ-12,SBIN,Mar 2017,dividend_payout,Dividend payout exceeds 200%: 859.0.,WARNING
+DQ-12,TATAPOWER,Mar 2015,dividend_payout,Dividend payout exceeds 200%: 210.0.,WARNING
+DQ-12,VEDL,Mar 2023,dividend_payout,Dividend payout exceeds 200%: 357.0.,WARNING
+DQ-12,VEDL,Mar 2024,dividend_payout,Dividend payout exceeds 200%: 259.0.,WARNING
+DQ-14,JSWENERGY,Mar 2018,eps,EPS is not positive although net profit is positive.,WARNING
+DQ-14,TATAPOWER,Mar 2013,eps,EPS is not positive although net profit is positive.,WARNING
+DQ-14,TATAPOWER,Mar 2014,eps,EPS is not positive although net profit is positive.,WARNING
+DQ-14,VBL,Dec 2016,eps,EPS is not positive although net profit is positive.,WARNING
+DQ-14,ZOMATO,Mar 2024,eps,EPS is not positive although net profit is positive.,WARNING
+DQ-16,JIOFIN,,year,Company has only 2 years of records in profitandloss.xlsx; minimum is 5.,WARNING
+DQ-16,JIOFIN,,year,Company has only 3 years of records in balancesheet.xlsx; minimum is 5.,WARNING
+DQ-16,JIOFIN,,year,Company has only 2 years of records in cashflow.xlsx; minimum is 5.,WARNING

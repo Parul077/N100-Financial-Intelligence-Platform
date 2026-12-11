@@ -1,0 +1,31 @@
+company_id,company_name,dataset,year_count,first_year,latest_year,coverage_status
+INFY,Infosys Ltd,profitandloss,12,Mar 2013,Mar 2024,5+ YEARS
+INFY,Infosys Ltd,balancesheet,13,Mar 2013,Sep 2024,5+ YEARS
+INFY,Infosys Ltd,cashflow,12,Mar 2013,Mar 2024,5+ YEARS
+INFY,Infosys Ltd,financial_ratios,12,Mar 2013,Mar 2024,5+ YEARS
+INFY,Infosys Ltd,market_cap,6,2019,2024,5+ YEARS
+INFY,Infosys Ltd,documents,16,2009,2024,5+ YEARS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,profitandloss,12,Mar 2013,Mar 2024,5+ YEARS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,balancesheet,13,Mar 2013,Sep 2024,5+ YEARS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,cashflow,12,Mar 2013,Mar 2024,5+ YEARS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,financial_ratios,12,Mar 2013,Mar 2024,5+ YEARS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,market_cap,6,2019,2024,5+ YEARS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,documents,16,2009,2024,5+ YEARS
+CIPLA,Cipla Ltd,profitandloss,12,Mar 2013,Mar 2024,5+ YEARS
+CIPLA,Cipla Ltd,balancesheet,13,Mar 2013,Sep 2024,5+ YEARS
+CIPLA,Cipla Ltd,cashflow,12,Mar 2013,Mar 2024,5+ YEARS
+CIPLA,Cipla Ltd,financial_ratios,12,Mar 2013,Mar 2024,5+ YEARS
+CIPLA,Cipla Ltd,market_cap,6,2019,2024,5+ YEARS
+CIPLA,Cipla Ltd,documents,16,2009,2024,5+ YEARS
+ADANIGREEN,Adani Green Energy Ltd,profitandloss,8,Mar 2017,Mar 2024,5+ YEARS
+ADANIGREEN,Adani Green Energy Ltd,balancesheet,9,Mar 2017,Sep 2024,5+ YEARS
+ADANIGREEN,Adani Green Energy Ltd,cashflow,8,Mar 2017,Mar 2024,5+ YEARS
+ADANIGREEN,Adani Green Energy Ltd,financial_ratios,8,Mar 2017,Mar 2024,5+ YEARS
+ADANIGREEN,Adani Green Energy Ltd,market_cap,6,2019,2024,5+ YEARS
+ADANIGREEN,Adani Green Energy Ltd,documents,16,2009,2024,5+ YEARS
+TVSMOTOR,TVS Motor Company Ltd,profitandloss,12,Mar 2013,Mar 2024,5+ YEARS
+TVSMOTOR,TVS Motor Company Ltd,balancesheet,13,Mar 2013,Sep 2024,5+ YEARS
+TVSMOTOR,TVS Motor Company Ltd,cashflow,12,Mar 2013,Mar 2024,5+ YEARS
+TVSMOTOR,TVS Motor Company Ltd,financial_ratios,12,Mar 2013,Mar 2024,5+ YEARS
+TVSMOTOR,TVS Motor Company Ltd,market_cap,6,2019,2024,5+ YEARS
+TVSMOTOR,TVS Motor Company Ltd,documents,16,2009,2024,5+ YEARS

@@ -1,0 +1,6 @@
+company_id,company_name,total_records,distinct_dates,distinct_months,validation
+INFY,Infosys Ltd,60,60,60,PASS
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,60,60,60,PASS
+CIPLA,Cipla Ltd,60,60,60,PASS
+ADANIGREEN,Adani Green Energy Ltd,60,60,60,PASS
+TVSMOTOR,TVS Motor Company Ltd,60,60,60,PASS

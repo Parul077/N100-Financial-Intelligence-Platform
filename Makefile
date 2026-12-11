@@ -1,0 +1,49 @@
+
+# N100 Financial Intelligence Platform
+# Project automation commands
+
+PYTHON = python
+DB_PATH = data/nifty100.db
+
+.PHONY: help load ratios test report dashboard api clean
+
+# Display available commands
+help:
+	@echo "N100 Financial Intelligence Platform"
+	@echo "Available commands:"
+	@echo "  make load       - Load source data into SQLite database"
+	@echo "  make ratios     - Calculate financial ratios"
+	@echo "  make test       - Run project tests"
+	@echo "  make report     - Generate financial reports"
+	@echo "  make dashboard  - Start Streamlit dashboard"
+	@echo "  make api        - Start FastAPI server"
+	@echo "  make clean      - Remove temporary files"
+
+# Sprint 1: Data loading
+# Will be connected to the database loader in Day 4-5
+load:
+	@echo "Data loading pipeline will be configured during Day 4-5."
+
+# Sprint 2: Financial ratio calculations
+ratios:
+	@echo "Financial ratio engine will be implemented in Sprint 2."
+
+# Run all automated tests
+test:
+	$(PYTHON) -m pytest tests/ -v
+
+# Sprint 5: Report generation
+report:
+	@echo "Report generation will be implemented in a later sprint."
+
+# Sprint 4: Streamlit dashboard
+dashboard:
+	@echo "Dashboard will be implemented in Sprint 4."
+
+# Sprint 6: FastAPI server
+api:
+	@echo "API server will be implemented in Sprint 6."
+
+# Remove temporary Python and pytest cache files
+clean:
+	$(PYTHON) -c "import shutil; shutil.rmtree('.pytest_cache', ignore_errors=True); [shutil.rmtree(p, ignore_errors=True) for p in __import__('pathlib').Path('.').rglob('__pycache__')]; print('Temporary cache files cleaned.')"

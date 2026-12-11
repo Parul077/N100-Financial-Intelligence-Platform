@@ -1,0 +1,13 @@
+file_name,original_records,processed_records,difference
+analysis,20,20,0
+balancesheet,1312,1225,87
+cashflow,1187,1175,12
+companies,92,92,0
+documents,1585,1585,0
+financial_ratios,1184,1184,0
+market_cap,552,552,0
+peer_groups,56,56,0
+profitandloss,1276,1263,13
+prosandcons,16,16,0
+sectors,92,92,0
+stock_prices,5520,5520,0

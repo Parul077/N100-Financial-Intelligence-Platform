@@ -1,0 +1,13 @@
+file_name,original_rows,processed_rows,removed_rows,output_file
+analysis.xlsx,20,20,0,data\processed\analysis.csv
+balancesheet.xlsx,1312,1225,87,data\processed\balancesheet.csv
+cashflow.xlsx,1187,1175,12,data\processed\cashflow.csv
+companies.xlsx,92,92,0,data\processed\companies.csv
+documents.xlsx,1585,1585,0,data\processed\documents.csv
+financial_ratios.xlsx,1184,1184,0,data\processed\financial_ratios.csv
+market_cap.xlsx,552,552,0,data\processed\market_cap.csv
+peer_groups.xlsx,56,56,0,data\processed\peer_groups.csv
+profitandloss.xlsx,1276,1263,13,data\processed\profitandloss.csv
+prosandcons.xlsx,16,16,0,data\processed\prosandcons.csv
+sectors.xlsx,92,92,0,data\processed\sectors.csv
+stock_prices.xlsx,5520,5520,0,data\processed\stock_prices.csv
