@@ -1,0 +1,13 @@
+load_timestamp,load_order,dataset_group,table_name,source_file,source_records,loaded_records,exception_records,load_status
+2026-12-11T11:45:57,1,core,companies,companies.csv,92,92,0,SUCCESS
+2026-12-11T11:45:57,2,core,profitandloss,profitandloss.csv,1263,1164,99,SUCCESS
+2026-12-11T11:45:57,3,core,balancesheet,balancesheet.csv,1225,1140,85,SUCCESS
+2026-12-11T11:45:57,4,core,cashflow,cashflow.csv,1175,1086,89,SUCCESS
+2026-12-11T11:45:57,5,core,analysis,analysis.csv,20,16,4,SUCCESS
+2026-12-11T11:45:57,6,core,documents,documents.csv,1585,1457,128,SUCCESS
+2026-12-11T11:45:57,7,core,prosandcons,prosandcons.csv,16,14,2,SUCCESS
+2026-12-11T11:45:57,8,supplementary,sectors,sectors.csv,92,92,0,SUCCESS
+2026-12-11T11:45:57,9,supplementary,stock_prices,stock_prices.csv,5520,5520,0,SUCCESS
+2026-12-11T11:45:57,10,supplementary,market_cap,market_cap.csv,552,552,0,SUCCESS
+2026-12-11T11:45:57,11,supplementary,financial_ratios,financial_ratios.csv,1184,1160,24,SUCCESS
+2026-12-11T11:45:57,12,supplementary,peer_groups,peer_groups.csv,56,56,0,SUCCESS
