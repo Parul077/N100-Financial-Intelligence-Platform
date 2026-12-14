@@ -138,3 +138,103 @@ def compare_roce_to_sector_median(
 
     return "At Sector Median"
 
+# ---------------------------------------------------------------------
+# Day 09: Leverage and Efficiency Ratios
+# ---------------------------------------------------------------------
+
+def calculate_debt_to_equity(
+    borrowings: Optional[float],
+    equity_capital: Optional[float],
+    reserves: Optional[float],
+) -> Optional[float]:
+    """Calculate Debt-to-Equity; debt-free companies return 0."""
+    if borrowings is None or equity_capital is None or reserves is None:
+        return None
+
+    if borrowings == 0:
+        return 0.0
+
+    total_equity = equity_capital + reserves
+
+    if total_equity <= 0:
+        return None
+
+    return borrowings / total_equity
+
+
+def check_high_leverage_flag(
+    debt_to_equity: Optional[float],
+    broad_sector: Optional[str],
+) -> bool:
+    """Flag D/E above 5, excluding Financials-sector companies."""
+    if debt_to_equity is None or broad_sector is None:
+        return False
+
+    if not isinstance(broad_sector, str) or not broad_sector.strip():
+        return False
+
+    if broad_sector.strip().lower() == "financials":
+        return False
+
+    return debt_to_equity > 5
+
+
+def calculate_interest_coverage(
+    operating_profit: Optional[float],
+    other_income: Optional[float],
+    interest: Optional[float],
+) -> Optional[float]:
+    """Calculate Interest Coverage Ratio."""
+    if any(value is None for value in (
+        operating_profit, other_income, interest
+    )):
+        return None
+
+    if interest == 0:
+        return None
+
+    return (operating_profit + other_income) / interest
+
+
+def get_interest_coverage_label(
+    interest_coverage: Optional[float],
+    borrowings: Optional[float],
+) -> Optional[str]:
+    """Label companies as Debt Free when ICR is unavailable due to zero debt."""
+    if interest_coverage is None and borrowings == 0:
+        return "Debt Free"
+
+    return None
+
+
+def check_interest_coverage_warning(
+    interest_coverage: Optional[float],
+) -> bool:
+    """Flag companies with ICR below 1.5."""
+    if interest_coverage is None:
+        return False
+
+    return interest_coverage < 1.5
+
+
+def calculate_net_debt(
+    borrowings: Optional[float],
+    investments: Optional[float],
+) -> Optional[float]:
+    """Calculate Net Debt using investments as a liquid asset proxy."""
+    if borrowings is None or investments is None:
+        return None
+
+    return borrowings - investments
+
+
+def calculate_asset_turnover(
+    sales: Optional[float],
+    total_assets: Optional[float],
+) -> Optional[float]:
+    """Calculate Asset Turnover."""
+    if sales is None or total_assets is None or total_assets == 0:
+        return None
+
+    return sales / total_assets
+
