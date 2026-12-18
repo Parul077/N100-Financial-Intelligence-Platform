@@ -1,0 +1,1142 @@
+company_id,year,cfo_sign,cfi_sign,cff_sign,pattern_label
+ABB,Dec 2012,1.0,-1.0,-1.0,
+ADANIENSOL,Mar 2014,0.0,0.0,0.0,
+ADANIENSOL,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+ADANIENSOL,Mar 2016,1.0,-1.0,-1.0,
+ADANIENSOL,Mar 2017,1.0,-1.0,-1.0,
+ADANIENSOL,Mar 2018,1.0,-1.0,1.0,Mixed
+ADANIENSOL,Mar 2019,1.0,-1.0,1.0,Mixed
+ADANIENSOL,Mar 2020,1.0,-1.0,1.0,Mixed
+ADANIENSOL,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ADANIENSOL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+ADANIENSOL,Mar 2023,1.0,-1.0,1.0,Mixed
+ADANIENSOL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ADANIENT,Mar 2013,1.0,-1.0,1.0,Mixed
+ADANIENT,Mar 2014,1.0,-1.0,-1.0,
+ADANIENT,Mar 2015,1.0,-1.0,1.0,Mixed
+ADANIENT,Mar 2016,1.0,-1.0,-1.0,
+ADANIENT,Mar 2017,1.0,-1.0,1.0,Mixed
+ADANIENT,Mar 2018,1.0,-1.0,1.0,Mixed
+ADANIENT,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+ADANIENT,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ADANIENT,Mar 2021,1.0,-1.0,1.0,Mixed
+ADANIENT,Mar 2022,1.0,-1.0,1.0,Mixed
+ADANIENT,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+ADANIENT,Mar 2024,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2017,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2018,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2019,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2020,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2021,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2022,1.0,-1.0,1.0,Mixed
+ADANIGREEN,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+ADANIGREEN,Mar 2024,1.0,-1.0,1.0,Mixed
+ADANIPORTS,Mar 2013,1.0,-1.0,1.0,Mixed
+ADANIPORTS,Mar 2014,1.0,-1.0,1.0,Mixed
+ADANIPORTS,Mar 2015,1.0,-1.0,-1.0,
+ADANIPORTS,Mar 2016,1.0,-1.0,1.0,Mixed
+ADANIPORTS,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+ADANIPORTS,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+ADANIPORTS,Mar 2019,1.0,-1.0,1.0,Mixed
+ADANIPORTS,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ADANIPORTS,Mar 2021,1.0,-1.0,1.0,Mixed
+ADANIPORTS,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+ADANIPORTS,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+ADANIPORTS,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ADANIPOWER,Mar 2013,1.0,-1.0,1.0,Mixed
+ADANIPOWER,Mar 2014,1.0,-1.0,1.0,Mixed
+ADANIPOWER,Mar 2015,1.0,-1.0,-1.0,
+ADANIPOWER,Mar 2016,1.0,-1.0,-1.0,
+ADANIPOWER,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+ADANIPOWER,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+ADANIPOWER,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+ADANIPOWER,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+ADANIPOWER,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+ADANIPOWER,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+ADANIPOWER,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+ADANIPOWER,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+AGTL,Mar 2018,1.0,-1.0,1.0,Mixed
+AGTL,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+AGTL,Mar 2020,1.0,-1.0,-1.0,
+AGTL,Mar 2021,1.0,-1.0,1.0,Mixed
+AGTL,Mar 2022,1.0,-1.0,1.0,Mixed
+AGTL,Mar 2023,1.0,-1.0,1.0,Mixed
+AGTL,Mar 2024,1.0,-1.0,-1.0,
+AMBUJACEM,Dec 2012,1.0,-1.0,-1.0,
+AMBUJACEM,Dec 2013,1.0,-1.0,-1.0,
+AMBUJACEM,Dec 2014,1.0,-1.0,-1.0,
+AMBUJACEM,Dec 2015,1.0,-1.0,-1.0,
+AMBUJACEM,Dec 2016,1.0,-1.0,-1.0,Shareholder Returns
+AMBUJACEM,Dec 2017,1.0,-1.0,-1.0,Shareholder Returns
+AMBUJACEM,Dec 2018,1.0,-1.0,-1.0,Shareholder Returns
+AMBUJACEM,Dec 2019,1.0,-1.0,-1.0,Shareholder Returns
+AMBUJACEM,Dec 2020,1.0,-1.0,-1.0,Shareholder Returns
+AMBUJACEM,Dec 2021,1.0,-1.0,-1.0,Shareholder Returns
+AMBUJACEM,Mar 2023,1.0,-1.0,1.0,Mixed
+AMBUJACEM,Mar 2024,1.0,-1.0,1.0,Mixed
+APOLLOHOSP,Mar 2013,1.0,-1.0,1.0,Mixed
+APOLLOHOSP,Mar 2014,1.0,-1.0,-1.0,
+APOLLOHOSP,Mar 2015,1.0,-1.0,1.0,Mixed
+APOLLOHOSP,Mar 2016,1.0,-1.0,1.0,Mixed
+APOLLOHOSP,Mar 2017,1.0,-1.0,1.0,Mixed
+APOLLOHOSP,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+APOLLOHOSP,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+APOLLOHOSP,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+APOLLOHOSP,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+APOLLOHOSP,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+APOLLOHOSP,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+APOLLOHOSP,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ASIANPAINT,Mar 2013,1.0,-1.0,-1.0,
+ASIANPAINT,Mar 2014,1.0,-1.0,-1.0,
+ASIANPAINT,Mar 2015,1.0,-1.0,-1.0,
+ASIANPAINT,Mar 2016,1.0,-1.0,-1.0,
+ASIANPAINT,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+ASIANPAINT,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+ASIANPAINT,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+ASIANPAINT,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ASIANPAINT,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ASIANPAINT,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+ASIANPAINT,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+ASIANPAINT,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+AXISBANK,Mar 2013,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2014,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+AXISBANK,Mar 2016,-1.0,1.0,1.0,Distress Signal
+AXISBANK,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+AXISBANK,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+AXISBANK,Mar 2019,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2020,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2021,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2022,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2023,1.0,-1.0,1.0,Mixed
+AXISBANK,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJ-AUTO,Mar 2013,1.0,-1.0,-1.0,
+BAJAJ-AUTO,Mar 2014,1.0,-1.0,-1.0,
+BAJAJ-AUTO,Mar 2015,1.0,-1.0,-1.0,
+BAJAJ-AUTO,Mar 2016,1.0,-1.0,-1.0,
+BAJAJ-AUTO,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+BAJAJ-AUTO,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+BAJAJ-AUTO,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+BAJAJ-AUTO,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+BAJAJ-AUTO,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+BAJAJ-AUTO,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+BAJAJ-AUTO,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+BAJAJ-AUTO,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+BAJAJFINSV,Mar 2013,-1.0,1.0,1.0,Distress Signal
+BAJAJFINSV,Mar 2014,-1.0,1.0,1.0,Distress Signal
+BAJAJFINSV,Mar 2015,-1.0,1.0,1.0,Distress Signal
+BAJAJFINSV,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJFINSV,Mar 2017,-1.0,1.0,1.0,Distress Signal
+BAJAJFINSV,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJFINSV,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJFINSV,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJFINSV,Mar 2021,1.0,-1.0,1.0,Mixed
+BAJAJFINSV,Mar 2022,-1.0,1.0,1.0,Distress Signal
+BAJAJFINSV,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJFINSV,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJAJHLDNG,Mar 2013,1.0,-1.0,-1.0,
+BAJAJHLDNG,Mar 2014,1.0,-1.0,-1.0,
+BAJAJHLDNG,Mar 2015,1.0,-1.0,-1.0,
+BAJAJHLDNG,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+BAJAJHLDNG,Mar 2017,-1.0,-1.0,-1.0,Pre-Revenue
+BAJAJHLDNG,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+BAJAJHLDNG,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+BAJAJHLDNG,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+BAJAJHLDNG,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+BAJAJHLDNG,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+BAJAJHLDNG,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+BAJAJHLDNG,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+BAJFINANCE,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2017,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2018,-1.0,1.0,1.0,Distress Signal
+BAJFINANCE,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2021,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2022,-1.0,1.0,1.0,Distress Signal
+BAJFINANCE,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+BAJFINANCE,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+BANKBARODA,Mar 2013,1.0,-1.0,-1.0,
+BANKBARODA,Mar 2014,1.0,-1.0,1.0,Mixed
+BANKBARODA,Mar 2015,1.0,-1.0,-1.0,
+BANKBARODA,Mar 2016,-1.0,-1.0,-1.0,Pre-Revenue
+BANKBARODA,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+BANKBARODA,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+BANKBARODA,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+BANKBARODA,Mar 2020,1.0,-1.0,1.0,Mixed
+BANKBARODA,Mar 2021,-1.0,-1.0,-1.0,Pre-Revenue
+BANKBARODA,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+BANKBARODA,Mar 2023,-1.0,-1.0,-1.0,Pre-Revenue
+BANKBARODA,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+BEL,Mar 2013,-1.0,1.0,-1.0,
+BEL,Mar 2014,-1.0,1.0,-1.0,
+BEL,Mar 2015,1.0,-1.0,-1.0,
+BEL,Mar 2016,1.0,-1.0,-1.0,
+BEL,Mar 2017,-1.0,1.0,-1.0,
+BEL,Mar 2018,-1.0,-1.0,-1.0,Pre-Revenue
+BEL,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+BEL,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+BEL,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+BEL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+BEL,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+BEL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+BHARTIARTL,Mar 2013,1.0,-1.0,-1.0,
+BHARTIARTL,Mar 2014,1.0,-1.0,1.0,Mixed
+BHARTIARTL,Mar 2015,1.0,-1.0,-1.0,
+BHARTIARTL,Mar 2016,1.0,-1.0,-1.0,
+BHARTIARTL,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+BHARTIARTL,Mar 2018,1.0,-1.0,1.0,Mixed
+BHARTIARTL,Mar 2019,1.0,-1.0,1.0,Mixed
+BHARTIARTL,Mar 2020,1.0,-1.0,1.0,Mixed
+BHARTIARTL,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+BHARTIARTL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+BHARTIARTL,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+BHARTIARTL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+BHEL,Mar 2013,1.0,-1.0,1.0,Mixed
+BHEL,Mar 2014,1.0,-1.0,1.0,Mixed
+BHEL,Mar 2015,1.0,1.0,-1.0,Liquidating Assets
+BHEL,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+BHEL,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+BHEL,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+BHEL,Mar 2019,-1.0,1.0,-1.0,
+BHEL,Mar 2020,-1.0,1.0,1.0,Distress Signal
+BHEL,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+BHEL,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+BHEL,Mar 2023,-1.0,1.0,1.0,Distress Signal
+BHEL,Mar 2024,-1.0,1.0,1.0,Distress Signal
+BOSCHLTD,Dec 2012,1.0,-1.0,-1.0,
+BOSCHLTD,Dec 2013,1.0,-1.0,-1.0,
+BOSCHLTD,Mar 2015,1.0,-1.0,-1.0,
+BOSCHLTD,Mar 2016,1.0,-1.0,-1.0,
+BOSCHLTD,Mar 2017,1.0,1.0,-1.0,Liquidating Assets
+BOSCHLTD,Mar 2018,1.0,-1.0,-1.0,
+BOSCHLTD,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+BOSCHLTD,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+BOSCHLTD,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+BOSCHLTD,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+BOSCHLTD,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+BOSCHLTD,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+BPCL,Mar 2013,1.0,-1.0,-1.0,
+BPCL,Mar 2014,1.0,-1.0,-1.0,
+BPCL,Mar 2015,1.0,-1.0,-1.0,
+BPCL,Mar 2016,1.0,-1.0,-1.0,
+BPCL,Mar 2017,1.0,-1.0,1.0,Mixed
+BPCL,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+BPCL,Mar 2019,1.0,-1.0,1.0,Mixed
+BPCL,Mar 2020,1.0,-1.0,1.0,Mixed
+BPCL,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+BPCL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+BPCL,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+BPCL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+BRITANNIA,Mar 2013,1.0,1.0,-1.0,Liquidating Assets
+BRITANNIA,Mar 2014,1.0,-1.0,-1.0,
+BRITANNIA,Mar 2015,1.0,-1.0,-1.0,
+BRITANNIA,Mar 2016,1.0,-1.0,-1.0,
+BRITANNIA,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+BRITANNIA,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+BRITANNIA,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+BRITANNIA,Mar 2020,1.0,-1.0,1.0,Mixed
+BRITANNIA,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+BRITANNIA,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+BRITANNIA,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+BRITANNIA,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+CANBK,Mar 2013,1.0,-1.0,-1.0,
+CANBK,Mar 2014,1.0,-1.0,-1.0,
+CANBK,Mar 2015,1.0,-1.0,-1.0,
+CANBK,Mar 2016,1.0,-1.0,-1.0,
+CANBK,Mar 2017,1.0,-1.0,1.0,Mixed
+CANBK,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+CANBK,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+CANBK,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+CANBK,Mar 2021,1.0,-1.0,1.0,Mixed
+CANBK,Mar 2022,1.0,-1.0,1.0,Mixed
+CANBK,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+CANBK,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+CHOLAFIN,Mar 2013,-1.0,1.0,1.0,Distress Signal
+CHOLAFIN,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2017,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2021,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2022,-1.0,1.0,1.0,Distress Signal
+CHOLAFIN,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+CHOLAFIN,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+CIPLA,Mar 2013,1.0,-1.0,1.0,Mixed
+CIPLA,Mar 2014,1.0,-1.0,-1.0,
+CIPLA,Mar 2015,1.0,-1.0,1.0,Mixed
+CIPLA,Mar 2016,1.0,-1.0,1.0,Mixed
+CIPLA,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+CIPLA,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+CIPLA,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+CIPLA,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+CIPLA,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+CIPLA,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+CIPLA,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+CIPLA,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+COALINDIA,Mar 2013,1.0,-1.0,-1.0,
+COALINDIA,Mar 2014,1.0,1.0,-1.0,Liquidating Assets
+COALINDIA,Mar 2015,1.0,1.0,-1.0,Liquidating Assets
+COALINDIA,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+COALINDIA,Mar 2017,1.0,1.0,-1.0,Liquidating Assets
+COALINDIA,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+COALINDIA,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+COALINDIA,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+COALINDIA,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+COALINDIA,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+COALINDIA,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+COALINDIA,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+DABUR,Mar 2013,1.0,-1.0,-1.0,
+DABUR,Mar 2014,1.0,-1.0,-1.0,
+DABUR,Mar 2015,1.0,-1.0,-1.0,
+DABUR,Mar 2016,1.0,-1.0,-1.0,
+DABUR,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+DABUR,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+DABUR,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+DABUR,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+DABUR,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+DABUR,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+DABUR,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+DABUR,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+DIVISLAB,Mar 2013,1.0,-1.0,-1.0,
+DIVISLAB,Mar 2014,1.0,-1.0,-1.0,
+DIVISLAB,Mar 2015,1.0,-1.0,-1.0,
+DIVISLAB,Mar 2016,1.0,-1.0,-1.0,
+DIVISLAB,Mar 2017,1.0,-1.0,1.0,Mixed
+DIVISLAB,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+DIVISLAB,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+DIVISLAB,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+DIVISLAB,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+DIVISLAB,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+DIVISLAB,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+DIVISLAB,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+DLF,Mar 2013,1.0,1.0,-1.0,Liquidating Assets
+DLF,Mar 2014,1.0,1.0,-1.0,Liquidating Assets
+DLF,Mar 2015,1.0,1.0,-1.0,Liquidating Assets
+DLF,Mar 2016,1.0,-1.0,-1.0,
+DLF,Mar 2017,-1.0,1.0,1.0,Distress Signal
+DLF,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+DLF,Mar 2019,1.0,1.0,1.0,Cash Accumulator
+DLF,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+DLF,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+DLF,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+DLF,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+DLF,Mar 2024,1.0,-1.0,1.0,Mixed
+DMART,Mar 2013,1.0,-1.0,1.0,Mixed
+DMART,Mar 2014,1.0,-1.0,1.0,Mixed
+DMART,Mar 2015,1.0,-1.0,1.0,Mixed
+DMART,Mar 2016,1.0,-1.0,1.0,Mixed
+DMART,Mar 2017,1.0,-1.0,1.0,Mixed
+DMART,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+DMART,Mar 2019,1.0,-1.0,1.0,Mixed
+DMART,Mar 2020,1.0,-1.0,1.0,Mixed
+DMART,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+DMART,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+DMART,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+DMART,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2013,1.0,-1.0,-1.0,
+DRREDDY,Mar 2014,1.0,-1.0,-1.0,
+DRREDDY,Mar 2015,1.0,-1.0,-1.0,
+DRREDDY,Mar 2016,1.0,-1.0,-1.0,
+DRREDDY,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+DRREDDY,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+EICHERMOT,Dec 2012,1.0,-1.0,-1.0,
+EICHERMOT,Dec 2013,1.0,-1.0,-1.0,
+EICHERMOT,Dec 2014,1.0,-1.0,-1.0,
+EICHERMOT,Mar 2016,1.0,-1.0,-1.0,
+EICHERMOT,Mar 2017,1.0,-1.0,1.0,Mixed
+EICHERMOT,Mar 2018,1.0,-1.0,-1.0,
+EICHERMOT,Mar 2019,1.0,-1.0,-1.0,
+EICHERMOT,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+EICHERMOT,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+EICHERMOT,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+EICHERMOT,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+EICHERMOT,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+GAIL,Mar 2013,1.0,-1.0,1.0,Mixed
+GAIL,Mar 2014,1.0,-1.0,-1.0,
+GAIL,Mar 2015,1.0,-1.0,-1.0,
+GAIL,Mar 2016,1.0,-1.0,-1.0,
+GAIL,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+GAIL,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+GAIL,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+GAIL,Mar 2020,1.0,-1.0,1.0,Mixed
+GAIL,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+GAIL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+GAIL,Mar 2023,1.0,-1.0,1.0,Mixed
+GAIL,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+GODREJCP,Mar 2013,1.0,-1.0,1.0,Mixed
+GODREJCP,Mar 2014,1.0,-1.0,-1.0,
+GODREJCP,Mar 2015,1.0,-1.0,-1.0,
+GODREJCP,Mar 2016,1.0,-1.0,-1.0,
+GODREJCP,Mar 2017,1.0,-1.0,1.0,Mixed
+GODREJCP,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+GODREJCP,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+GODREJCP,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+GODREJCP,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+GODREJCP,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+GODREJCP,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+GODREJCP,Mar 2024,1.0,-1.0,1.0,Mixed
+GRASIM,Mar 2013,1.0,-1.0,1.0,Mixed
+GRASIM,Mar 2014,1.0,-1.0,-1.0,
+GRASIM,Mar 2015,1.0,-1.0,-1.0,
+GRASIM,Mar 2016,1.0,-1.0,-1.0,
+GRASIM,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+GRASIM,Mar 2018,-1.0,1.0,1.0,Distress Signal
+GRASIM,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+GRASIM,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+GRASIM,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+GRASIM,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+GRASIM,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+GRASIM,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+HAL,Mar 2017,-1.0,1.0,-1.0,
+HAL,Mar 2018,-1.0,1.0,-1.0,
+HAL,Mar 2019,-1.0,1.0,1.0,Distress Signal
+HAL,Mar 2020,1.0,-1.0,1.0,Mixed
+HAL,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+HAL,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+HAL,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+HAL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+HAVELLS,Mar 2013,1.0,-1.0,-1.0,
+HAVELLS,Mar 2014,1.0,-1.0,-1.0,
+HAVELLS,Mar 2015,1.0,-1.0,-1.0,
+HAVELLS,Mar 2016,1.0,-1.0,-1.0,
+HAVELLS,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+HAVELLS,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+HAVELLS,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+HAVELLS,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+HAVELLS,Mar 2021,1.0,-1.0,1.0,Mixed
+HAVELLS,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+HAVELLS,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+HAVELLS,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+HCLTECH,Jun 2013,1.0,-1.0,-1.0,
+HCLTECH,Jun 2014,1.0,-1.0,-1.0,
+HCLTECH,Jun 2015,1.0,-1.0,-1.0,
+HCLTECH,Mar 2016,1.0,-1.0,-1.0,
+HCLTECH,Mar 2017,1.0,-1.0,-1.0,
+HCLTECH,Mar 2018,1.0,-1.0,-1.0,
+HCLTECH,Mar 2019,1.0,-1.0,-1.0,
+HCLTECH,Mar 2020,1.0,-1.0,-1.0,
+HCLTECH,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+HCLTECH,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+HCLTECH,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+HCLTECH,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+HDFCBANK,Mar 2013,-1.0,-1.0,1.0,Growth Funded by Debt
+HDFCBANK,Mar 2014,1.0,-1.0,1.0,Mixed
+HDFCBANK,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+HDFCBANK,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+HDFCBANK,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+HDFCBANK,Mar 2018,1.0,-1.0,1.0,Mixed
+HDFCBANK,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+HDFCBANK,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+HDFCBANK,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+HDFCBANK,Mar 2022,-1.0,-1.0,1.0,Growth Funded by Debt
+HDFCBANK,Mar 2023,1.0,-1.0,1.0,Mixed
+HDFCBANK,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+HDFCLIFE,Mar 2013,,,,
+HDFCLIFE,Mar 2014,,,,
+HDFCLIFE,Mar 2015,1.0,-1.0,-1.0,
+HDFCLIFE,Mar 2016,1.0,-1.0,-1.0,
+HDFCLIFE,Mar 2017,1.0,-1.0,-1.0,
+HDFCLIFE,Mar 2018,1.0,-1.0,-1.0,
+HDFCLIFE,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+HDFCLIFE,Mar 2020,1.0,-1.0,1.0,Mixed
+HDFCLIFE,Mar 2021,1.0,-1.0,1.0,Mixed
+HDFCLIFE,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+HDFCLIFE,Mar 2023,1.0,-1.0,1.0,Mixed
+HDFCLIFE,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+HEROMOTOCO,Mar 2014,1.0,-1.0,-1.0,
+HEROMOTOCO,Mar 2015,1.0,1.0,-1.0,Liquidating Assets
+HEROMOTOCO,Mar 2016,1.0,-1.0,-1.0,
+HEROMOTOCO,Mar 2017,1.0,-1.0,-1.0,
+HEROMOTOCO,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+HEROMOTOCO,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+HEROMOTOCO,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+HEROMOTOCO,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+HEROMOTOCO,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+HEROMOTOCO,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+HEROMOTOCO,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+HINDALCO,Mar 2013,1.0,-1.0,1.0,Mixed
+HINDALCO,Mar 2014,1.0,-1.0,1.0,Mixed
+HINDALCO,Mar 2015,1.0,-1.0,-1.0,
+HINDALCO,Mar 2016,1.0,-1.0,-1.0,
+HINDALCO,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+HINDALCO,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+HINDALCO,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+HINDALCO,Mar 2020,1.0,-1.0,1.0,Mixed
+HINDALCO,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+HINDALCO,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+HINDALCO,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+HINDALCO,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+HINDUNILVR,Mar 2013,1.0,1.0,-1.0,Liquidating Assets
+HINDUNILVR,Mar 2014,1.0,-1.0,-1.0,
+HINDUNILVR,Mar 2015,1.0,1.0,-1.0,Liquidating Assets
+HINDUNILVR,Mar 2016,1.0,-1.0,-1.0,
+HINDUNILVR,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+HINDUNILVR,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+HINDUNILVR,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+HINDUNILVR,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+HINDUNILVR,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+HINDUNILVR,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+HINDUNILVR,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+HINDUNILVR,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ICICIBANK,Mar 2013,1.0,-1.0,1.0,Mixed
+ICICIBANK,Mar 2014,1.0,-1.0,1.0,Mixed
+ICICIBANK,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+ICICIBANK,Mar 2016,1.0,-1.0,1.0,Mixed
+ICICIBANK,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+ICICIBANK,Mar 2018,1.0,-1.0,1.0,Mixed
+ICICIBANK,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+ICICIBANK,Mar 2020,1.0,-1.0,1.0,Mixed
+ICICIBANK,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ICICIBANK,Mar 2022,1.0,-1.0,1.0,Mixed
+ICICIBANK,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+ICICIBANK,Mar 2024,1.0,-1.0,1.0,Mixed
+ICICIGI,Mar 2013,1.0,-1.0,1.0,Mixed
+ICICIGI,Mar 2014,1.0,-1.0,1.0,Mixed
+ICICIGI,Mar 2015,-1.0,1.0,-1.0,
+ICICIGI,Mar 2016,1.0,-1.0,-1.0,
+ICICIGI,Mar 2017,1.0,-1.0,1.0,Mixed
+ICICIGI,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+ICICIGI,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+ICICIGI,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ICICIGI,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ICICIGI,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+ICICIGI,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+ICICIGI,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ICICIPRULI,Mar 2013,-1.0,1.0,-1.0,
+ICICIPRULI,Mar 2014,-1.0,1.0,-1.0,
+ICICIPRULI,Mar 2015,1.0,-1.0,-1.0,
+ICICIPRULI,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+ICICIPRULI,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+ICICIPRULI,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+ICICIPRULI,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+ICICIPRULI,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ICICIPRULI,Mar 2021,1.0,-1.0,1.0,Mixed
+ICICIPRULI,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+ICICIPRULI,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+ICICIPRULI,Mar 2024,-1.0,1.0,-1.0,
+INDIGO,Mar 2013,1.0,-1.0,1.0,Mixed
+INDIGO,Mar 2014,1.0,-1.0,1.0,Mixed
+INDIGO,Mar 2015,1.0,-1.0,-1.0,
+INDIGO,Mar 2016,1.0,-1.0,-1.0,
+INDIGO,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+INDIGO,Mar 2018,1.0,-1.0,1.0,Mixed
+INDIGO,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+INDIGO,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+INDIGO,Mar 2021,-1.0,1.0,-1.0,
+INDIGO,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+INDIGO,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+INDIGO,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+INDUSINDBK,Mar 2013,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+INDUSINDBK,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2020,-1.0,1.0,1.0,Distress Signal
+INDUSINDBK,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+INDUSINDBK,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+INDUSINDBK,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+INDUSINDBK,Mar 2024,-1.0,-1.0,-1.0,Pre-Revenue
+INFY,Mar 2013,1.0,-1.0,-1.0,
+INFY,Mar 2014,1.0,-1.0,-1.0,
+INFY,Mar 2015,1.0,1.0,-1.0,Liquidating Assets
+INFY,Mar 2016,1.0,-1.0,-1.0,
+INFY,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+INFY,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+INFY,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+INFY,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+INFY,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+INFY,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+INFY,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+INFY,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+IOC,Mar 2013,1.0,-1.0,1.0,Mixed
+IOC,Mar 2014,1.0,-1.0,-1.0,
+IOC,Mar 2015,1.0,-1.0,-1.0,
+IOC,Mar 2016,1.0,-1.0,-1.0,
+IOC,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+IOC,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+IOC,Mar 2019,1.0,-1.0,1.0,Mixed
+IOC,Mar 2020,1.0,-1.0,1.0,Mixed
+IOC,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+IOC,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+IOC,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+IOC,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+IRCTC,Mar 2015,1.0,-1.0,-1.0,
+IRCTC,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+IRCTC,Mar 2017,1.0,1.0,-1.0,Liquidating Assets
+IRCTC,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+IRCTC,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+IRCTC,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+IRCTC,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+IRCTC,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+IRCTC,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+IRCTC,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+IRFC,Mar 2016,-1.0,1.0,1.0,Distress Signal
+IRFC,Mar 2017,-1.0,1.0,1.0,Distress Signal
+IRFC,Mar 2018,-1.0,1.0,1.0,Distress Signal
+IRFC,Mar 2019,-1.0,1.0,1.0,Distress Signal
+IRFC,Mar 2020,-1.0,1.0,1.0,Distress Signal
+IRFC,Mar 2021,-1.0,0.0,1.0,
+IRFC,Mar 2022,-1.0,-1.0,1.0,Growth Funded by Debt
+IRFC,Mar 2023,-1.0,0.0,1.0,
+IRFC,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+ITC,Mar 2013,1.0,-1.0,-1.0,
+ITC,Mar 2014,1.0,-1.0,-1.0,
+ITC,Mar 2015,1.0,-1.0,-1.0,
+ITC,Mar 2016,1.0,-1.0,-1.0,
+ITC,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+ITC,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+ITC,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+ITC,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ITC,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+ITC,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+ITC,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+ITC,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+JINDALSTEL,Mar 2013,1.0,-1.0,1.0,Mixed
+JINDALSTEL,Mar 2014,1.0,-1.0,1.0,Mixed
+JINDALSTEL,Mar 2015,1.0,-1.0,1.0,Mixed
+JINDALSTEL,Mar 2016,1.0,-1.0,-1.0,
+JINDALSTEL,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+JINDALSTEL,Mar 2024,1.0,-1.0,1.0,Mixed
+JIOFIN,Mar 2023,1.0,-1.0,-1.0,
+JIOFIN,Mar 2024,-1.0,1.0,-1.0,
+JSWENERGY,Mar 2013,1.0,-1.0,-1.0,
+JSWENERGY,Mar 2014,1.0,-1.0,-1.0,
+JSWENERGY,Mar 2015,1.0,-1.0,-1.0,
+JSWENERGY,Mar 2016,1.0,-1.0,-1.0,
+JSWENERGY,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+JSWENERGY,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+JSWENERGY,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+JSWENERGY,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+JSWENERGY,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+JSWENERGY,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+JSWENERGY,Mar 2023,1.0,-1.0,1.0,Mixed
+JSWENERGY,Mar 2024,1.0,-1.0,1.0,Mixed
+JSWSTEEL,Mar 2013,1.0,-1.0,-1.0,
+JSWSTEEL,Mar 2014,1.0,-1.0,1.0,Mixed
+JSWSTEEL,Mar 2015,1.0,-1.0,-1.0,
+JSWSTEEL,Mar 2016,1.0,-1.0,-1.0,
+JSWSTEEL,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+JSWSTEEL,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+JSWSTEEL,Mar 2019,1.0,-1.0,1.0,Mixed
+JSWSTEEL,Mar 2020,1.0,-1.0,1.0,Mixed
+JSWSTEEL,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+JSWSTEEL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+JSWSTEEL,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+JSWSTEEL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+KOTAKBANK,Mar 2013,1.0,-1.0,1.0,Mixed
+KOTAKBANK,Mar 2014,1.0,-1.0,-1.0,
+KOTAKBANK,Mar 2015,1.0,-1.0,1.0,Mixed
+KOTAKBANK,Mar 2016,1.0,-1.0,1.0,Mixed
+KOTAKBANK,Mar 2017,1.0,-1.0,1.0,Mixed
+KOTAKBANK,Mar 2018,-1.0,-1.0,1.0,Growth Funded by Debt
+KOTAKBANK,Mar 2019,1.0,-1.0,1.0,Mixed
+KOTAKBANK,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+KOTAKBANK,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+KOTAKBANK,Mar 2022,1.0,-1.0,1.0,Mixed
+KOTAKBANK,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+KOTAKBANK,Mar 2024,1.0,-1.0,1.0,Mixed
+LICI,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+LICI,Mar 2020,1.0,-1.0,-1.0,
+LICI,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+LICI,Mar 2022,-1.0,1.0,0.0,
+LICI,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+LICI,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+LODHA,Mar 2016,1.0,-1.0,1.0,Mixed
+LODHA,Mar 2017,1.0,-1.0,-1.0,
+LODHA,Mar 2018,1.0,-1.0,1.0,Mixed
+LODHA,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+LODHA,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+LODHA,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+LODHA,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+LODHA,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+LODHA,Mar 2024,1.0,-1.0,1.0,Mixed
+LT,Mar 2013,-1.0,-1.0,1.0,Growth Funded by Debt
+LT,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+LT,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+LT,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+LT,Mar 2017,1.0,-1.0,1.0,Mixed
+LT,Mar 2018,-1.0,1.0,1.0,Distress Signal
+LT,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+LT,Mar 2020,1.0,-1.0,1.0,Mixed
+LT,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+LT,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+LT,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+LT,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+LTIM,Mar 2013,1.0,-1.0,-1.0,
+LTIM,Mar 2014,1.0,1.0,-1.0,Liquidating Assets
+LTIM,Mar 2015,1.0,-1.0,-1.0,
+LTIM,Mar 2016,1.0,-1.0,-1.0,
+LTIM,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+LTIM,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+LTIM,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+LTIM,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+LTIM,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+LTIM,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+LTIM,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+LTIM,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+M&M,Mar 2013,-1.0,-1.0,1.0,Growth Funded by Debt
+M&M,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+M&M,Mar 2015,1.0,-1.0,1.0,Mixed
+M&M,Mar 2016,1.0,-1.0,1.0,Mixed
+M&M,Mar 2017,1.0,-1.0,1.0,Mixed
+M&M,Mar 2018,1.0,-1.0,1.0,Mixed
+M&M,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+M&M,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+M&M,Mar 2021,1.0,-1.0,1.0,Mixed
+M&M,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+M&M,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+M&M,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+MARUTI,Mar 2013,1.0,-1.0,-1.0,
+MARUTI,Mar 2014,1.0,-1.0,-1.0,
+MARUTI,Mar 2015,1.0,-1.0,-1.0,
+MARUTI,Mar 2016,1.0,-1.0,-1.0,
+MARUTI,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+MARUTI,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2013,1.0,-1.0,-1.0,
+MOTHERSON,Mar 2014,1.0,-1.0,-1.0,
+MOTHERSON,Mar 2015,1.0,-1.0,1.0,Mixed
+MOTHERSON,Mar 2016,1.0,-1.0,-1.0,
+MOTHERSON,Mar 2017,1.0,-1.0,1.0,Mixed
+MOTHERSON,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+MOTHERSON,Mar 2024,1.0,-1.0,1.0,Mixed
+NAUKRI,Mar 2013,1.0,-1.0,-1.0,
+NAUKRI,Mar 2014,1.0,-1.0,1.0,Mixed
+NAUKRI,Mar 2015,1.0,-1.0,1.0,Mixed
+NAUKRI,Mar 2016,1.0,-1.0,-1.0,
+NAUKRI,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+NAUKRI,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+NAUKRI,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+NAUKRI,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+NAUKRI,Mar 2021,1.0,-1.0,1.0,Mixed
+NAUKRI,Mar 2022,1.0,-1.0,1.0,Mixed
+NAUKRI,Mar 2023,1.0,-1.0,1.0,Mixed
+NAUKRI,Mar 2024,1.0,-1.0,1.0,Mixed
+NESTLEIND,Dec 2013,1.0,-1.0,-1.0,
+NESTLEIND,Dec 2014,1.0,-1.0,-1.0,
+NESTLEIND,Dec 2015,1.0,-1.0,-1.0,
+NESTLEIND,Dec 2016,1.0,-1.0,-1.0,
+NESTLEIND,Dec 2017,1.0,-1.0,-1.0,Shareholder Returns
+NESTLEIND,Dec 2018,1.0,-1.0,-1.0,Shareholder Returns
+NESTLEIND,Dec 2019,1.0,1.0,-1.0,Liquidating Assets
+NESTLEIND,Dec 2020,1.0,-1.0,-1.0,Shareholder Returns
+NESTLEIND,Dec 2021,1.0,-1.0,-1.0,Shareholder Returns
+NESTLEIND,Dec 2022,1.0,-1.0,-1.0,Shareholder Returns
+NESTLEIND,Dec 2023,1.0,-1.0,-1.0,Shareholder Returns
+NESTLEIND,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2013,1.0,-1.0,-1.0,
+NHPC,Mar 2014,1.0,-1.0,-1.0,
+NHPC,Mar 2015,1.0,-1.0,-1.0,
+NHPC,Mar 2016,1.0,-1.0,-1.0,
+NHPC,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2020,1.0,-1.0,1.0,Mixed
+NHPC,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+NHPC,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+NTPC,Mar 2013,1.0,-1.0,1.0,Mixed
+NTPC,Mar 2014,1.0,-1.0,-1.0,
+NTPC,Mar 2015,1.0,-1.0,-1.0,
+NTPC,Mar 2016,1.0,-1.0,-1.0,
+NTPC,Mar 2017,1.0,-1.0,1.0,Mixed
+NTPC,Mar 2018,1.0,-1.0,1.0,Mixed
+NTPC,Mar 2019,1.0,-1.0,1.0,Mixed
+NTPC,Mar 2020,1.0,-1.0,1.0,Mixed
+NTPC,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+NTPC,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+NTPC,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+NTPC,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2013,1.0,-1.0,-1.0,
+ONGC,Mar 2014,1.0,-1.0,1.0,Mixed
+ONGC,Mar 2015,1.0,-1.0,-1.0,
+ONGC,Mar 2016,1.0,-1.0,-1.0,
+ONGC,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2018,1.0,-1.0,1.0,Mixed
+ONGC,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+ONGC,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+PFC,Mar 2013,-1.0,1.0,1.0,Distress Signal
+PFC,Mar 2014,-1.0,1.0,1.0,Distress Signal
+PFC,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+PFC,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+PFC,Mar 2017,1.0,-1.0,1.0,Mixed
+PFC,Mar 2018,-1.0,1.0,1.0,Distress Signal
+PFC,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+PFC,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+PFC,Mar 2021,-1.0,1.0,1.0,Distress Signal
+PFC,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+PFC,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+PFC,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+PIDILITIND,Mar 2013,1.0,-1.0,-1.0,
+PIDILITIND,Mar 2014,1.0,-1.0,-1.0,
+PIDILITIND,Mar 2015,1.0,-1.0,-1.0,
+PIDILITIND,Mar 2016,1.0,-1.0,-1.0,
+PIDILITIND,Mar 2017,1.0,-1.0,1.0,Mixed
+PIDILITIND,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+PIDILITIND,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+PIDILITIND,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+PIDILITIND,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+PIDILITIND,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+PIDILITIND,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+PIDILITIND,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+PNB,Mar 2013,-1.0,-1.0,-1.0,Pre-Revenue
+PNB,Mar 2014,1.0,-1.0,1.0,Mixed
+PNB,Mar 2015,1.0,-1.0,1.0,Mixed
+PNB,Mar 2016,1.0,-1.0,1.0,Mixed
+PNB,Mar 2017,1.0,1.0,-1.0,Liquidating Assets
+PNB,Mar 2018,-1.0,1.0,1.0,Distress Signal
+PNB,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+PNB,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+PNB,Mar 2021,1.0,-1.0,1.0,Mixed
+PNB,Mar 2022,1.0,-1.0,1.0,Mixed
+PNB,Mar 2023,1.0,-1.0,1.0,Mixed
+PNB,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+POWERGRID,Mar 2013,1.0,-1.0,1.0,Mixed
+POWERGRID,Mar 2014,1.0,-1.0,1.0,Mixed
+POWERGRID,Mar 2015,1.0,-1.0,1.0,Mixed
+POWERGRID,Mar 2016,1.0,-1.0,1.0,Mixed
+POWERGRID,Mar 2017,1.0,-1.0,1.0,Mixed
+POWERGRID,Mar 2018,1.0,-1.0,1.0,Mixed
+POWERGRID,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+POWERGRID,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+POWERGRID,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+POWERGRID,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+POWERGRID,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+POWERGRID,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+RECLTD,Mar 2013,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2014,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2015,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+RECLTD,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+RECLTD,Mar 2018,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2019,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2020,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2021,-1.0,1.0,1.0,Distress Signal
+RECLTD,Mar 2022,-1.0,-1.0,1.0,Growth Funded by Debt
+RECLTD,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+RECLTD,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+RELIANCE,Mar 2013,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2014,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2015,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2016,1.0,-1.0,-1.0,
+RELIANCE,Mar 2017,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+RELIANCE,Mar 2019,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+RELIANCE,Mar 2021,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2022,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2023,1.0,-1.0,1.0,Mixed
+RELIANCE,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2013,1.0,-1.0,-1.0,
+SBILIFE,Mar 2014,1.0,-1.0,-1.0,
+SBILIFE,Mar 2015,1.0,-1.0,-1.0,
+SBILIFE,Mar 2016,1.0,-1.0,-1.0,
+SBILIFE,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2021,1.0,-1.0,1.0,Mixed
+SBILIFE,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+SBILIFE,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+SBIN,Mar 2013,1.0,-1.0,-1.0,
+SBIN,Mar 2014,1.0,-1.0,1.0,Mixed
+SBIN,Mar 2015,1.0,-1.0,-1.0,
+SBIN,Mar 2016,1.0,-1.0,1.0,Mixed
+SBIN,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+SBIN,Mar 2018,-1.0,1.0,1.0,Distress Signal
+SBIN,Mar 2019,1.0,1.0,1.0,Cash Accumulator
+SBIN,Mar 2020,1.0,-1.0,1.0,Mixed
+SBIN,Mar 2021,1.0,-1.0,1.0,Mixed
+SBIN,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+SBIN,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+SBIN,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+SHREECEM,Jun 2013,1.0,-1.0,-1.0,
+SHREECEM,Jun 2014,1.0,-1.0,-1.0,
+SHREECEM,Jun 2015,1.0,-1.0,-1.0,
+SHREECEM,Mar 2016,1.0,-1.0,-1.0,
+SHREECEM,Mar 2017,1.0,-1.0,-1.0,
+SHREECEM,Mar 2018,1.0,-1.0,1.0,Mixed
+SHREECEM,Mar 2019,1.0,-1.0,-1.0,
+SHREECEM,Mar 2020,1.0,-1.0,1.0,Mixed
+SHREECEM,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+SHREECEM,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+SHREECEM,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+SHREECEM,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+SHRIRAMFIN,Mar 2013,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2016,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2017,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2018,-1.0,1.0,1.0,Distress Signal
+SHRIRAMFIN,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2021,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2022,-1.0,-1.0,1.0,Growth Funded by Debt
+SHRIRAMFIN,Mar 2023,-1.0,1.0,1.0,Distress Signal
+SHRIRAMFIN,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+SIEMENS,Sep 2011,1.0,1.0,-1.0,Liquidating Assets
+SIEMENS,Sep 2014,1.0,1.0,-1.0,Liquidating Assets
+SIEMENS,Sep 2015,1.0,1.0,-1.0,Liquidating Assets
+SIEMENS,Sep 2016,1.0,1.0,-1.0,Liquidating Assets
+SIEMENS,Sep 2017,1.0,1.0,-1.0,Liquidating Assets
+SIEMENS,Sep 2018,1.0,-1.0,-1.0,Reinvestor
+SIEMENS,Sep 2019,1.0,-1.0,-1.0,Reinvestor
+SIEMENS,Sep 2020,1.0,1.0,-1.0,Liquidating Assets
+SIEMENS,Sep 2021,1.0,-1.0,-1.0,Reinvestor
+SIEMENS,Sep 2022,1.0,-1.0,-1.0,Reinvestor
+SIEMENS,Sep 2023,1.0,-1.0,-1.0,Reinvestor
+SIEMENS,Sep 2024,1.0,-1.0,-1.0,Reinvestor
+SUNPHARMA,Mar 2013,1.0,-1.0,-1.0,
+SUNPHARMA,Mar 2014,1.0,-1.0,1.0,Mixed
+SUNPHARMA,Mar 2015,1.0,-1.0,-1.0,
+SUNPHARMA,Mar 2016,1.0,-1.0,-1.0,
+SUNPHARMA,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+SUNPHARMA,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+SUNPHARMA,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+SUNPHARMA,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+SUNPHARMA,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+SUNPHARMA,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+SUNPHARMA,Mar 2023,1.0,-1.0,1.0,Mixed
+SUNPHARMA,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TATACONSUM,Mar 2013,1.0,1.0,1.0,Cash Accumulator
+TATACONSUM,Mar 2014,1.0,-1.0,-1.0,
+TATACONSUM,Mar 2015,1.0,-1.0,-1.0,
+TATACONSUM,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+TATACONSUM,Mar 2017,1.0,1.0,-1.0,Liquidating Assets
+TATACONSUM,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+TATACONSUM,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+TATACONSUM,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+TATACONSUM,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+TATACONSUM,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+TATACONSUM,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+TATACONSUM,Mar 2024,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2013,1.0,-1.0,-1.0,
+TATAMOTORS,Mar 2014,1.0,-1.0,-1.0,
+TATAMOTORS,Mar 2015,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2016,1.0,-1.0,-1.0,
+TATAMOTORS,Mar 2017,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2018,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2019,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2020,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2021,1.0,-1.0,1.0,Mixed
+TATAMOTORS,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+TATAMOTORS,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+TATAMOTORS,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TATAPOWER,Mar 2013,1.0,-1.0,-1.0,
+TATAPOWER,Mar 2014,1.0,-1.0,-1.0,
+TATAPOWER,Mar 2015,1.0,-1.0,-1.0,
+TATAPOWER,Mar 2016,1.0,-1.0,-1.0,
+TATAPOWER,Mar 2017,1.0,-1.0,1.0,Mixed
+TATAPOWER,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+TATAPOWER,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+TATAPOWER,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+TATAPOWER,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+TATAPOWER,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+TATAPOWER,Mar 2023,1.0,-1.0,1.0,Mixed
+TATAPOWER,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TATASTEEL,Mar 2013,1.0,-1.0,-1.0,
+TATASTEEL,Mar 2014,1.0,-1.0,1.0,Mixed
+TATASTEEL,Mar 2015,1.0,-1.0,-1.0,
+TATASTEEL,Mar 2016,1.0,-1.0,-1.0,
+TATASTEEL,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+TATASTEEL,Mar 2018,1.0,-1.0,1.0,Mixed
+TATASTEEL,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+TATASTEEL,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+TATASTEEL,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+TATASTEEL,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+TATASTEEL,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+TATASTEEL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TCS,Mar-13,1.0,-1.0,-1.0,
+TCS,Mar-14,1.0,-1.0,-1.0,
+TCS,Mar-15,1.0,-1.0,-1.0,
+TCS,Mar-16,1.0,-1.0,-1.0,
+TCS,Mar-17,1.0,-1.0,-1.0,Reinvestor
+TCS,Mar-18,1.0,1.0,-1.0,Liquidating Assets
+TCS,Mar-19,1.0,1.0,-1.0,Liquidating Assets
+TCS,Mar-20,1.0,1.0,-1.0,Liquidating Assets
+TCS,Mar-21,1.0,-1.0,-1.0,Shareholder Returns
+TCS,Mar-22,1.0,-1.0,-1.0,Shareholder Returns
+TCS,Mar-23,1.0,1.0,-1.0,Liquidating Assets
+TCS,Mar-24,1.0,1.0,-1.0,Liquidating Assets
+TECHM,Mar 2013,1.0,-1.0,1.0,Mixed
+TECHM,Mar 2014,1.0,1.0,-1.0,Liquidating Assets
+TECHM,Mar 2015,1.0,-1.0,-1.0,
+TECHM,Mar 2016,1.0,-1.0,-1.0,
+TECHM,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+TECHM,Mar 2018,1.0,-1.0,-1.0,Reinvestor
+TECHM,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+TECHM,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+TECHM,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+TECHM,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+TECHM,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+TECHM,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TITAN,Mar 2013,1.0,-1.0,-1.0,
+TITAN,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+TITAN,Mar 2015,1.0,-1.0,-1.0,
+TITAN,Mar 2016,1.0,-1.0,-1.0,
+TITAN,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+TITAN,Mar 2018,-1.0,1.0,-1.0,
+TITAN,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+TITAN,Mar 2020,-1.0,1.0,-1.0,
+TITAN,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+TITAN,Mar 2022,-1.0,1.0,-1.0,
+TITAN,Mar 2023,1.0,-1.0,1.0,Mixed
+TITAN,Mar 2024,1.0,-1.0,-1.0,Reinvestor
+TORNTPHARM,Mar 2013,1.0,-1.0,1.0,Mixed
+TORNTPHARM,Mar 2014,1.0,-1.0,1.0,Mixed
+TORNTPHARM,Mar 2015,1.0,-1.0,1.0,Mixed
+TORNTPHARM,Mar 2016,1.0,-1.0,-1.0,
+TORNTPHARM,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+TORNTPHARM,Mar 2018,1.0,-1.0,1.0,Mixed
+TORNTPHARM,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+TORNTPHARM,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+TORNTPHARM,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+TORNTPHARM,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+TORNTPHARM,Mar 2023,1.0,-1.0,1.0,Mixed
+TORNTPHARM,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TRENT,Mar 2013,1.0,-1.0,1.0,Mixed
+TRENT,Mar 2014,-1.0,-1.0,-1.0,Pre-Revenue
+TRENT,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+TRENT,Mar 2016,1.0,-1.0,-1.0,
+TRENT,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+TRENT,Mar 2018,1.0,-1.0,-1.0,Shareholder Returns
+TRENT,Mar 2019,1.0,-1.0,1.0,Mixed
+TRENT,Mar 2020,1.0,-1.0,1.0,Mixed
+TRENT,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+TRENT,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+TRENT,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+TRENT,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+TVSMOTOR,Mar 2013,1.0,-1.0,-1.0,
+TVSMOTOR,Mar 2014,1.0,-1.0,-1.0,
+TVSMOTOR,Mar 2015,1.0,-1.0,1.0,Mixed
+TVSMOTOR,Mar 2016,1.0,-1.0,-1.0,
+TVSMOTOR,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+TVSMOTOR,Mar 2018,1.0,-1.0,1.0,Mixed
+TVSMOTOR,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+TVSMOTOR,Mar 2020,1.0,-1.0,1.0,Mixed
+TVSMOTOR,Mar 2021,1.0,-1.0,1.0,Mixed
+TVSMOTOR,Mar 2022,-1.0,-1.0,1.0,Growth Funded by Debt
+TVSMOTOR,Mar 2023,-1.0,-1.0,1.0,Growth Funded by Debt
+TVSMOTOR,Mar 2024,-1.0,-1.0,1.0,Growth Funded by Debt
+ULTRACEMCO,Mar 2013,1.0,-1.0,1.0,Mixed
+ULTRACEMCO,Mar 2014,1.0,-1.0,-1.0,
+ULTRACEMCO,Mar 2015,1.0,-1.0,-1.0,
+ULTRACEMCO,Mar 2016,1.0,-1.0,-1.0,
+ULTRACEMCO,Mar 2017,1.0,-1.0,-1.0,Shareholder Returns
+ULTRACEMCO,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+ULTRACEMCO,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+ULTRACEMCO,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ULTRACEMCO,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ULTRACEMCO,Mar 2022,1.0,1.0,-1.0,Liquidating Assets
+ULTRACEMCO,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+ULTRACEMCO,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+UNIONBANK,Mar 2013,-1.0,-1.0,1.0,Growth Funded by Debt
+UNIONBANK,Mar 2014,1.0,-1.0,1.0,Mixed
+UNIONBANK,Mar 2015,-1.0,-1.0,1.0,Growth Funded by Debt
+UNIONBANK,Mar 2016,1.0,-1.0,-1.0,
+UNIONBANK,Mar 2017,-1.0,-1.0,1.0,Growth Funded by Debt
+UNIONBANK,Mar 2018,1.0,-1.0,1.0,Mixed
+UNIONBANK,Mar 2019,-1.0,-1.0,1.0,Growth Funded by Debt
+UNIONBANK,Mar 2020,-1.0,-1.0,1.0,Growth Funded by Debt
+UNIONBANK,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+UNIONBANK,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+UNIONBANK,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+UNIONBANK,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+UNITDSPR,Mar 2013,1.0,-1.0,-1.0,
+UNITDSPR,Mar 2014,-1.0,-1.0,1.0,Growth Funded by Debt
+UNITDSPR,Mar 2015,-1.0,1.0,-1.0,
+UNITDSPR,Mar 2016,1.0,1.0,-1.0,Liquidating Assets
+UNITDSPR,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+UNITDSPR,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+UNITDSPR,Mar 2019,1.0,-1.0,-1.0,Shareholder Returns
+UNITDSPR,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+UNITDSPR,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+UNITDSPR,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+UNITDSPR,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+UNITDSPR,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+VBL,Dec 2012,1.0,-1.0,1.0,Mixed
+VBL,Dec 2013,1.0,-1.0,1.0,Mixed
+VBL,Dec 2014,1.0,-1.0,1.0,Mixed
+VBL,Dec 2015,1.0,-1.0,-1.0,
+VBL,Dec 2016,1.0,-1.0,1.0,Mixed
+VBL,Dec 2017,1.0,-1.0,1.0,Mixed
+VBL,Dec 2018,1.0,-1.0,-1.0,Shareholder Returns
+VBL,Dec 2019,1.0,-1.0,1.0,Mixed
+VBL,Dec 2020,1.0,-1.0,-1.0,Shareholder Returns
+VBL,Dec 2021,1.0,-1.0,-1.0,Shareholder Returns
+VBL,Dec 2022,1.0,-1.0,-1.0,Shareholder Returns
+VBL,Dec 2023,1.0,-1.0,1.0,Mixed
+VEDL,Mar 2013,1.0,-1.0,1.0,Mixed
+VEDL,Mar 2014,1.0,-1.0,-1.0,
+VEDL,Mar 2015,1.0,-1.0,-1.0,
+VEDL,Mar 2016,1.0,-1.0,-1.0,
+VEDL,Mar 2017,1.0,1.0,-1.0,Liquidating Assets
+VEDL,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+VEDL,Mar 2019,1.0,-1.0,-1.0,Reinvestor
+VEDL,Mar 2020,1.0,-1.0,-1.0,Reinvestor
+VEDL,Mar 2021,1.0,-1.0,-1.0,Reinvestor
+VEDL,Mar 2022,1.0,-1.0,-1.0,Reinvestor
+VEDL,Mar 2023,1.0,-1.0,-1.0,Reinvestor
+VEDL,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+WIPRO,Mar 2013,1.0,-1.0,-1.0,
+WIPRO,Mar 2014,1.0,-1.0,-1.0,
+WIPRO,Mar 2015,1.0,-1.0,-1.0,
+WIPRO,Mar 2016,1.0,-1.0,-1.0,
+WIPRO,Mar 2017,1.0,-1.0,-1.0,Reinvestor
+WIPRO,Mar 2018,1.0,1.0,-1.0,Liquidating Assets
+WIPRO,Mar 2019,1.0,1.0,-1.0,Liquidating Assets
+WIPRO,Mar 2020,1.0,1.0,-1.0,Liquidating Assets
+WIPRO,Mar 2021,1.0,1.0,-1.0,Liquidating Assets
+WIPRO,Mar 2022,1.0,-1.0,1.0,Mixed
+WIPRO,Mar 2023,1.0,-1.0,-1.0,Shareholder Returns
+WIPRO,Mar 2024,1.0,1.0,-1.0,Liquidating Assets
+ZOMATO,Mar 2020,-1.0,1.0,1.0,Distress Signal
+ZOMATO,Mar 2021,-1.0,-1.0,1.0,Growth Funded by Debt
+ZOMATO,Mar 2022,-1.0,-1.0,1.0,Growth Funded by Debt
+ZOMATO,Mar 2023,-1.0,1.0,-1.0,
+ZOMATO,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns
+ZYDUSLIFE,Mar 2013,1.0,-1.0,1.0,Mixed
+ZYDUSLIFE,Mar 2014,1.0,-1.0,-1.0,
+ZYDUSLIFE,Mar 2015,1.0,-1.0,-1.0,
+ZYDUSLIFE,Mar 2016,1.0,-1.0,-1.0,
+ZYDUSLIFE,Mar 2017,1.0,-1.0,1.0,Mixed
+ZYDUSLIFE,Mar 2018,1.0,-1.0,1.0,Mixed
+ZYDUSLIFE,Mar 2019,1.0,-1.0,1.0,Mixed
+ZYDUSLIFE,Mar 2020,1.0,-1.0,-1.0,Shareholder Returns
+ZYDUSLIFE,Mar 2021,1.0,-1.0,-1.0,Shareholder Returns
+ZYDUSLIFE,Mar 2022,1.0,-1.0,-1.0,Shareholder Returns
+ZYDUSLIFE,Mar 2023,1.0,1.0,-1.0,Liquidating Assets
+ZYDUSLIFE,Mar 2024,1.0,-1.0,-1.0,Shareholder Returns

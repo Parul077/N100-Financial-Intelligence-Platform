@@ -19,7 +19,6 @@ REPORT_DIR.mkdir(parents=True, exist_ok=True)
 DEDUPLICATE_FILES = {
     "profitandloss.xlsx",
     "balancesheet.xlsx",
-    "cashflow.xlsx",
 }
 
 

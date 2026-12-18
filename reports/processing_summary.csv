@@ -1,7 +1,7 @@
 file_name,original_rows,processed_rows,removed_rows,output_file
 analysis.xlsx,20,20,0,data\processed\analysis.csv
 balancesheet.xlsx,1312,1225,87,data\processed\balancesheet.csv
-cashflow.xlsx,1187,1175,12,data\processed\cashflow.csv
+cashflow.xlsx,1187,1187,0,data\processed\cashflow.csv
 companies.xlsx,92,92,0,data\processed\companies.csv
 documents.xlsx,1585,1585,0,data\processed\documents.csv
 financial_ratios.xlsx,1184,1184,0,data\processed\financial_ratios.csv
