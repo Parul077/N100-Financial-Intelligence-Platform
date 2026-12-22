@@ -138,7 +138,7 @@ def load_screener_data(
         )
         companies = pd.read_sql_query(
             """
-            SELECT id AS company_id, company_name
+            SELECT id AS company_id, company_name, roce_percentage
             FROM companies
             """,
             connection,
@@ -277,6 +277,14 @@ def load_screener_data(
         & result["borrowings"].eq(0)
     )
     result.loc[debt_free, "interest_coverage_label"] = "Debt Free"
+
+    # Calculate composite quality scores on the complete
+    # company universe before any preset filters are applied.
+    from src.screener.scoring import (
+        calculate_composite_quality_score,
+    )
+
+    result = calculate_composite_quality_score(result)
 
     return result
 
