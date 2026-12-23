@@ -1,0 +1,59 @@
+peer_groups:
+  IT Services:
+  - IT Services
+  FMCG:
+  - Diversified FMCG
+  - FMCG
+  - Food & Beverages
+  - Food Products
+  - Personal Products
+  Banking & Financial Services:
+  - Consumer Finance
+  - Diversified Financials
+  - Private Banks
+  - Public Sector Banks
+  - Speciality Finance
+  - Holding Companies
+  Insurance:
+  - General Insurance
+  - Life Insurance
+  Energy & Utilities:
+  - Conglomerates
+  - Gas Distribution
+  - Oil & Gas Exploration
+  - Oil & Gas Refining
+  - Power & Utilities
+  - Power Transmission
+  - Renewable Energy
+  Industrials & Capital Goods:
+  - Conglomerates
+  - Capital Goods
+  - Consumer Electricals
+  - Defence & Aerospace
+  - Defence Electronics
+  - Diversified Industrials
+  - Engineering & Construction
+  - Infrastructure
+  Automobiles & Mobility:
+  - Auto Ancillaries
+  - Automobiles
+  - Two Wheelers
+  - Airlines
+  Consumer & Retail:
+  - Gems & Jewellery
+  - Retail
+  - Travel & Tourism
+  Healthcare & Pharmaceuticals:
+  - Healthcare
+  - Pharmaceuticals
+  Materials & Chemicals:
+  - Cement
+  - Metals & Mining
+  - Mining & Metals
+  - Paints & Coatings
+  - Specialty Chemicals
+  - Steel
+  Communication & Real Estate:
+  - Internet & Platforms
+  - Telecommunications
+  - Real Estate
