@@ -4,138 +4,49 @@ import numpy as np
 import pandas as pd
 
 
-# Metric weights total 100.
 METRIC_WEIGHTS = {
-    "return_on_equity_pct": 20,
-    "roce_percentage": 15,
-    "net_profit_margin_pct": 15,
-    "revenue_cagr_5yr": 15,
+    "return_on_equity_pct": 15,
+    "roce_percentage": 10,
+    "net_profit_margin_pct": 10,
+    "fcf_cagr_5yr": 15,
+    "cfo_pat_quality_5yr": 10,
+    "fcf_positive_consistency": 5,
+    "revenue_cagr_5yr": 10,
     "pat_cagr_5yr": 10,
-    "fcf_margin_pct": 10,
     "debt_to_equity": 10,
     "interest_coverage": 5,
 }
 
-LOWER_IS_BETTER = {
-    "debt_to_equity",
-}
-
-COLUMN_ALIASES = {
-    "return_on_equity_pct": [
-        "return_on_equity_pct",
-        "roe",
-        "roe_pct",
-    ],
-    "roce_percentage": [
-        "roce_percentage",
-        "roce",
-        "roce_pct",
-    ],
-    "net_profit_margin_pct": [
-        "net_profit_margin_pct",
-        "net_profit_margin",
-        "npm",
-    ],
-    "revenue_cagr_5yr": [
-        "revenue_cagr_5yr",
-        "revenue_cagr",
-    ],
-    "pat_cagr_5yr": [
-        "pat_cagr_5yr",
-        "pat_cagr",
-    ],
-    "debt_to_equity": [
-        "debt_to_equity",
-        "de_ratio",
-    ],
-    "interest_coverage": [
-        "interest_coverage",
-        "interest_coverage_ratio",
-        "icr",
-    ],
-}
-
-
-def _find_column(df: pd.DataFrame, candidates: list[str]):
-    for column in candidates:
-        if column in df.columns:
-            return column
-    return None
-
-
-def _prepare_scoring_data(df: pd.DataFrame) -> pd.DataFrame:
-    data = df.copy()
-
-    # Derive FCF margin when the required inputs are available.
-    if "fcf_margin_pct" not in data.columns:
-        fcf_col = _find_column(
-            data,
-            ["free_cash_flow_cr", "fcf_cr", "free_cash_flow"]
-        )
-        sales_col = _find_column(
-            data,
-            ["sales", "revenue", "sales_cr"]
-        )
-
-        if fcf_col and sales_col:
-            sales = pd.to_numeric(data[sales_col], errors="coerce")
-            fcf = pd.to_numeric(data[fcf_col], errors="coerce")
-
-            data["fcf_margin_pct"] = np.where(
-                sales > 0,
-                fcf / sales * 100,
-                np.nan
-            )
-
-    for metric, aliases in COLUMN_ALIASES.items():
-        source = _find_column(data, aliases)
-
-        if source and source != metric:
-            data[metric] = data[source]
-
-        if metric in data.columns:
-            data[metric] = pd.to_numeric(
-                data[metric],
-                errors="coerce"
-            )
-
-    for metric in METRIC_WEIGHTS:
-        if metric in data.columns:
-            data[metric] = pd.to_numeric(
-                data[metric],
-                errors="coerce"
-            ).replace([np.inf, -np.inf], np.nan)
-
-    return data
+LOWER_IS_BETTER = {"debt_to_equity"}
 
 
 def _percentile_scores(
     values: pd.Series,
-    lower_is_better: bool = False
+    lower_is_better: bool = False,
 ) -> pd.Series:
-    """
-    Winsorise values at the 5th/95th percentiles and
-    convert them into percentile scores from 0 to 100.
-    """
-    values = values.astype(float)
+    """P10/P90 winsorisation followed by percentile ranking."""
+    numeric = pd.to_numeric(values, errors="coerce").replace(
+        [np.inf, -np.inf], np.nan
+    )
 
-    if values.notna().sum() < 2:
-        return pd.Series(np.nan, index=values.index)
+    result = pd.Series(np.nan, index=values.index, dtype=float)
+    valid = numeric.dropna()
 
-    lower = values.quantile(0.05)
-    upper = values.quantile(0.95)
+    if len(valid) < 2:
+        return result
 
-    clipped = values.clip(lower=lower, upper=upper)
+    lower = valid.quantile(0.10)
+    upper = valid.quantile(0.90)
 
-    scores = clipped.rank(
-        method="average",
-        pct=True
-    ) * 100
+    clipped = valid.clip(lower=lower, upper=upper)
+
+    scores = clipped.rank(method="average", pct=True) * 100
 
     if lower_is_better:
         scores = 100 - scores
 
-    return scores
+    result.loc[scores.index] = scores
+    return result
 
 
 def calculate_composite_quality_score(
@@ -144,23 +55,35 @@ def calculate_composite_quality_score(
     minimum_sector_size: int = 5,
 ) -> pd.DataFrame:
     """
-    Calculate a 0-100 composite quality score.
+    Calculate Day 17 composite quality score.
 
-    Uses sector-relative percentile scores when a sector
-    has at least minimum_sector_size companies. Otherwise,
-    uses the full eligible universe for that metric.
+    Weights:
+      ROE 15, ROCE 10, NPM 10,
+      FCF CAGR 15, CFO/PAT 10, positive FCF 5,
+      Revenue CAGR 10, PAT CAGR 10,
+      D/E 10, ICR 5.
 
-    Missing metric values are not treated as zero.
-    Available metric weights are rescaled proportionally.
-    Companies with less than minimum_coverage receive
-    a NULL composite score.
+    Scores use sector-relative percentile ranks where
+    sector sample size is sufficient, otherwise global ranks.
+
+    Available weights are rescaled. Scores below the minimum
+    metric coverage remain NaN.
     """
     if not 0 <= minimum_coverage <= 100:
-        raise ValueError("minimum_coverage must be between 0 and 100")
+        raise ValueError(
+            "minimum_coverage must be between 0 and 100"
+        )
 
-    data = _prepare_scoring_data(df)
+    if minimum_sector_size < 2:
+        raise ValueError("minimum_sector_size must be at least 2")
 
+    data = df.copy()
     total_weight = sum(METRIC_WEIGHTS.values())
+
+    sector_col = next(
+        (c for c in ["broad_sector", "sector"] if c in data.columns),
+        None,
+    )
 
     score_columns = []
 
@@ -168,65 +91,43 @@ def calculate_composite_quality_score(
         score_column = f"{metric}_percentile"
 
         if metric not in data.columns:
-            data[score_column] = np.nan
-            score_columns.append((score_column, weight))
-            continue
+            data[metric] = np.nan
+
+        data[metric] = pd.to_numeric(
+            data[metric], errors="coerce"
+        ).replace([np.inf, -np.inf], np.nan)
 
         values = data[metric]
 
-        # Sector-relative scoring, with global fallback.
-        sector_col = _find_column(
-            data,
-            ["broad_sector", "sector"]
+        global_scores = _percentile_scores(
+            values,
+            lower_is_better=metric in LOWER_IS_BETTER,
         )
 
         if sector_col:
-            sector_sizes = data.groupby(
-                sector_col,
-                dropna=False
-            )[metric].transform("count")
-
             sector_scores = pd.Series(
-                np.nan,
-                index=data.index,
-                dtype=float
+                np.nan, index=data.index, dtype=float
             )
 
-            eligible = (
-                data[sector_col].notna()
-                & (sector_sizes >= minimum_sector_size)
-            )
+            for _, indices in data.groupby(
+                sector_col, dropna=True
+            ).groups.items():
+                sector_values = values.loc[indices].dropna()
 
-            if eligible.any():
-                sector_scores.loc[eligible] = (
-                    data.loc[eligible]
-                    .groupby(sector_col)[metric]
-                    .transform(
-                        lambda x: _percentile_scores(
-                            x,
-                            metric in LOWER_IS_BETTER
+                if len(sector_values) >= minimum_sector_size:
+                    sector_scores.loc[sector_values.index] = (
+                        _percentile_scores(
+                            sector_values,
+                            lower_is_better=metric in LOWER_IS_BETTER,
                         )
                     )
-                )
 
-            global_scores = _percentile_scores(
-                values,
-                metric in LOWER_IS_BETTER
-            )
-
-            data[score_column] = sector_scores.fillna(
-                global_scores
-            )
-
+            data[score_column] = sector_scores.fillna(global_scores)
         else:
-            data[score_column] = _percentile_scores(
-                values,
-                metric in LOWER_IS_BETTER
-            )
+            data[score_column] = global_scores
 
         score_columns.append((score_column, weight))
 
-    # Calculate available weight coverage for every company.
     weighted_score = pd.Series(0.0, index=data.index)
     available_weight = pd.Series(0.0, index=data.index)
 
@@ -236,17 +137,19 @@ def calculate_composite_quality_score(
         weighted_score.loc[valid] += (
             data.loc[valid, score_column] * weight
         )
-
         available_weight.loc[valid] += weight
 
     data["score_coverage_pct"] = (
         available_weight / total_weight * 100
     )
 
-    data["composite_quality_score"] = np.where(
-        data["score_coverage_pct"] >= minimum_coverage,
-        weighted_score / available_weight,
-        np.nan
+    data["composite_quality_score"] = np.nan
+
+    eligible = data["score_coverage_pct"] >= minimum_coverage
+
+    data.loc[eligible, "composite_quality_score"] = (
+        weighted_score.loc[eligible]
+        / available_weight.loc[eligible]
     )
 
     data["composite_quality_score"] = (

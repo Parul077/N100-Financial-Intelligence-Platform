@@ -1,211 +1,411 @@
-﻿from pathlib import Path
-import re
+﻿from __future__ import annotations
+
+import sys
 import sqlite3
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import matplotlib
+
 matplotlib.use("Agg")
+
 import matplotlib.pyplot as plt
 
 
-DB = Path("db/nifty100.db")
-OUTPUT_DIR = Path("reports/radar_charts")
+# ---------------------------------------------------------
+# PATHS AND CONFIGURATION
+# ---------------------------------------------------------
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+DB_PATH = PROJECT_ROOT / "db" / "nifty100.db"
+OUTPUT_DIR = PROJECT_ROOT / "reports" / "radar_charts"
+
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-METRICS = [
-    "return_on_equity_pct",
-    "roce_percentage",
-    "net_profit_margin_pct",
-    "revenue_cagr_5yr",
-    "pat_cagr_5yr",
-    "eps_cagr_5yr",
-    "debt_to_equity",
-    "interest_coverage",
-    "pe_ratio",
-    "pb_ratio",
-    "dividend_yield_pct",
-]
 
-LABELS = [
-    "ROE",
-    "ROCE",
-    "Net Profit Margin",
-    "Revenue CAGR",
-    "PAT CAGR",
-    "EPS CAGR",
-    "Debt / Equity",
-    "Interest Coverage",
-    "P/E",
-    "P/B",
-    "Dividend Yield",
-]
+# Eight Day 19 radar axes.
+# FCF Score is explicitly represented by positive FCF consistency.
+METRICS = {
+    "ROE": {
+        "column": "return_on_equity_pct",
+        "lower_is_better": False,
+    },
+    "ROCE": {
+        "column": "roce_percentage",
+        "lower_is_better": False,
+    },
+    "NPM": {
+        "column": "net_profit_margin_pct",
+        "lower_is_better": False,
+    },
+    "D/E": {
+        "column": "debt_to_equity",
+        "lower_is_better": True,
+    },
+    "FCF Score": {
+        "column": "fcf_positive_consistency",
+        "lower_is_better": False,
+    },
+    "PAT CAGR": {
+        "column": "pat_cagr_5yr",
+        "lower_is_better": False,
+    },
+    "Revenue CAGR": {
+        "column": "revenue_cagr_5yr",
+        "lower_is_better": False,
+    },
+    "Composite Score": {
+        "column": "composite_quality_score",
+        "lower_is_better": False,
+    },
+}
 
-with sqlite3.connect(DB) as conn:
-    data = pd.read_sql_query("""
-        SELECT
-            pp.company_id,
-            c.company_name,
-            pp.peer_group,
-            pp.metric,
-            pp.percentile_rank
-        FROM peer_percentiles pp
-        LEFT JOIN companies c
-            ON pp.company_id = c.id
-    """, conn)
 
-if data.empty:
-    raise ValueError("No peer percentile data found in SQLite.")
+# ---------------------------------------------------------
+# LOAD SCREENER DATA
+# ---------------------------------------------------------
 
-generated = []
-skipped = []
+from src.screener.engine import load_screener_data
 
-for company_id, company_data in data.groupby("company_id"):
 
-    company_name = company_data["company_name"].iloc[0]
-    peer_group = company_data["peer_group"].iloc[0]
+def load_peer_mapping():
+    """Load the Day 18 peer mapping from SQLite."""
 
-    if company_data["peer_group"].nunique() != 1:
-        raise ValueError(
-            f"{company_id} has multiple peer-group assignments."
+    with sqlite3.connect(DB_PATH) as connection:
+        mapping = pd.read_sql_query(
+            """
+            SELECT company_id, peer_group_name
+            FROM peer_groups
+            """,
+            connection,
         )
 
-    scores = (
-        company_data.set_index("metric")["percentile_rank"]
-        .reindex(METRICS)
+    mapping["company_id"] = (
+        mapping["company_id"].astype(str).str.strip().str.upper()
     )
 
-    valid = scores.notna()
+    if mapping["company_id"].duplicated().any():
+        duplicates = mapping.loc[
+            mapping["company_id"].duplicated(keep=False),
+            "company_id",
+        ].tolist()
 
-    if valid.sum() < 3:
-        skipped.append(company_id)
-        continue
+        raise ValueError(
+            f"Duplicate peer assignments found: {duplicates}"
+        )
 
-    values = scores[valid].to_numpy(dtype=float)
-    labels = [
-        LABELS[i]
-        for i, metric in enumerate(METRICS)
-        if valid.iloc[i]
-    ]
+    return mapping
 
-    # Peer-group median percentile reference.
-    peer_median = np.full(len(values), 50.0)
+
+# ---------------------------------------------------------
+# NORMALIZE METRICS TO 0-100
+# ---------------------------------------------------------
+
+def normalize_metrics(data):
+    """
+    Convert financial metrics to percentile scores.
+
+    Normalization is performed across the Nifty 100 universe.
+    Missing values remain NaN.
+    """
+
+    result = pd.DataFrame(index=data.index)
+
+    for label, config in METRICS.items():
+        column = config["column"]
+
+        if column not in data.columns:
+            raise ValueError(
+                f"Required radar metric missing: {column}"
+            )
+
+        values = pd.to_numeric(
+            data[column], errors="coerce"
+        ).replace([np.inf, -np.inf], np.nan)
+
+        valid = values.dropna()
+
+        if valid.empty:
+            result[label] = np.nan
+            continue
+
+        # Average percentile ranks handle tied observations.
+        scores = valid.rank(method="average", pct=True) * 100
+
+        if config["lower_is_better"]:
+            scores = 100 - scores
+
+        result[label] = np.nan
+        result.loc[scores.index, label] = scores
+
+    return result
+
+
+# ---------------------------------------------------------
+# RADAR CHART GENERATION
+# ---------------------------------------------------------
+
+def create_radar_chart(
+    company_id,
+    company_values,
+    reference_values,
+    reference_name,
+    peer_group,
+    output_path,
+):
+    labels = list(METRICS.keys())
+    number_of_axes = len(labels)
 
     angles = np.linspace(
         0,
         2 * np.pi,
-        len(values),
-        endpoint=False
+        number_of_axes,
+        endpoint=False,
+    ).tolist()
+
+    # Close the radar chart.
+    closed_angles = angles + angles[:1]
+
+    company_array = company_values.reindex(labels).to_numpy(
+        dtype=float
     )
 
-    values_closed = np.concatenate([values, [values[0]]])
-    median_closed = np.concatenate([
-        peer_median,
-        [peer_median[0]]
-    ])
-    angles_closed = np.concatenate([angles, [angles[0]]])
+    reference_array = reference_values.reindex(labels).to_numpy(
+        dtype=float
+    )
+
+    company_closed = np.append(company_array, company_array[0])
+    reference_closed = np.append(
+        reference_array, reference_array[0]
+    )
 
     fig, ax = plt.subplots(
-        figsize=(10, 9),
-        subplot_kw={"polar": True}
+        figsize=(9, 9),
+        subplot_kw={"polar": True},
     )
 
-    ax.plot(
-        angles_closed,
-        values_closed,
-        linewidth=2,
-        marker="o",
-        label=company_id,
-    )
-
-    ax.fill(
-        angles_closed,
-        values_closed,
-        alpha=0.18,
-    )
-
-    ax.plot(
-        angles_closed,
-        median_closed,
-        linewidth=2,
-        linestyle="--",
-        label="Peer-group median (50th percentile)",
-    )
+    ax.set_theta_offset(np.pi / 2)
+    ax.set_theta_direction(-1)
 
     ax.set_xticks(angles)
-    ax.set_xticklabels(labels, fontsize=9)
+    ax.set_xticklabels(labels, fontsize=10)
 
     ax.set_ylim(0, 100)
     ax.set_yticks([20, 40, 60, 80, 100])
     ax.set_yticklabels(
         ["20", "40", "60", "80", "100"],
-        fontsize=8
+        fontsize=8,
     )
 
+    # Company polygon. Missing metrics remain gaps.
+    ax.plot(
+        closed_angles,
+        company_closed,
+        linewidth=2,
+        marker="o",
+        markersize=5,
+        label=company_id,
+    )
+
+    if np.isfinite(company_array).sum() >= 3:
+        ax.fill(
+            closed_angles,
+            company_closed,
+            alpha=0.18,
+        )
+
+    # Peer or Nifty 100 reference.
+    ax.plot(
+        closed_angles,
+        reference_closed,
+        linestyle="--",
+        linewidth=2,
+        marker=".",
+        markersize=4,
+        label=reference_name,
+    )
+
+    if np.isfinite(reference_array).sum() >= 3:
+        ax.fill(
+            closed_angles,
+            reference_closed,
+            alpha=0.06,
+        )
+
+    group_label = peer_group or "Unassigned"
+
     ax.set_title(
-        f"{company_name}\n"
-        f"{company_id} | Peer Group: {peer_group}",
-        pad=28,
-        fontsize=13,
+        f"{company_id}\nPeer group: {group_label}",
+        fontsize=14,
         fontweight="bold",
+        pad=25,
     )
 
     ax.legend(
         loc="upper right",
-        bbox_to_anchor=(1.35, 1.15),
-        fontsize=8,
+        bbox_to_anchor=(1.30, 1.12),
+        fontsize=9,
     )
+
+    ax.grid(alpha=0.35)
 
     fig.tight_layout()
-
-    safe_id = re.sub(
-        r"[^A-Za-z0-9_-]+",
-        "_",
-        company_id
-    )
-
-    filepath = OUTPUT_DIR / f"{safe_id}_radar.png"
-
     fig.savefig(
-        filepath,
-        dpi=160,
-        bbox_inches="tight"
+        output_path,
+        dpi=180,
+        bbox_inches="tight",
     )
-
     plt.close(fig)
-    generated.append(filepath.name)
 
-# Save a manifest of generated charts.
-manifest = pd.DataFrame({
-    "company_id": [
-        name.replace("_radar.png", "")
-        for name in generated
-    ],
-    "filename": generated,
-})
 
-manifest.to_csv(
-    OUTPUT_DIR / "radar_chart_manifest.csv",
-    index=False
-)
+# ---------------------------------------------------------
+# MAIN
+# ---------------------------------------------------------
 
-print("========== RADAR CHART GENERATION ==========")
-print("Companies in source:", data["company_id"].nunique())
-print("Charts generated:", len(generated))
-print("Companies skipped:", len(skipped))
-print("Output directory:", OUTPUT_DIR.resolve())
+def main():
+    print("=" * 70)
+    print("DAY 19 — RADAR CHART GENERATION")
+    print("=" * 70)
 
-if skipped:
-    print("Skipped company IDs:", skipped)
+    data = load_screener_data()
 
-print("\n========== PEER GROUP CHART COUNTS ==========")
+    if data["company_id"].duplicated().any():
+        raise ValueError(
+            "Duplicate companies found in screener data."
+        )
 
-for group, subset in data.groupby("peer_group"):
-    print(
-        f"{group}: "
-        f"{subset['company_id'].nunique()} companies"
+    data["company_id"] = (
+        data["company_id"].astype(str).str.strip().str.upper()
     )
 
-assert len(generated) + len(skipped) == data["company_id"].nunique()
+    print("Companies loaded:", len(data))
 
-print("\nRadar chart generation complete.")
+    mapping = load_peer_mapping()
+
+    # Keep Day 18 mapping separate from any existing
+    # peer-group column returned by the screener loader.
+    mapping = mapping.rename(
+        columns={"peer_group_name": "day18_peer_group"}
+    )
+
+    data = data.merge(
+        mapping,
+        on="company_id",
+        how="left",
+        validate="one_to_one",
+    )
+
+    # Use ONLY the Day 18 mapping for radar references.
+    data["radar_peer_group"] = data["day18_peer_group"]
+
+    print(
+        "Peer-assigned companies:",
+        data["radar_peer_group"].notna().sum(),
+    )
+    print(
+        "Unassigned companies:",
+        data["radar_peer_group"].isna().sum(),
+    )
+
+    normalized = normalize_metrics(data)
+
+    # Calculate actual normalized averages per peer group.
+    peer_averages = {}
+
+    for group_name, group in data.groupby(
+        "radar_peer_group", dropna=True
+    ):
+        indices = group.index
+
+        peer_averages[group_name] = (
+            normalized.loc[indices].mean(axis=0)
+        )
+
+    # Nifty 100 reference for unassigned companies.
+    nifty_average = normalized.mean(axis=0)
+
+    manifest = []
+
+    for index, row in data.iterrows():
+        company_id = row["company_id"]
+        group_name = row["radar_peer_group"]
+
+        company_values = normalized.loc[index]
+
+        if pd.notna(group_name):
+            reference_values = peer_averages[group_name]
+            reference_name = f"{group_name} average"
+            reference_type = "Peer group average"
+        else:
+            reference_values = nifty_average
+            reference_name = "Nifty 100 average"
+            reference_type = "Nifty 100 average"
+
+        filename = f"{company_id}_radar.png"
+        output_path = OUTPUT_DIR / filename
+
+        create_radar_chart(
+            company_id=company_id,
+            company_values=company_values,
+            reference_values=reference_values,
+            reference_name=reference_name,
+            peer_group=group_name,
+            output_path=output_path,
+        )
+
+        missing_metrics = [
+            label
+            for label in METRICS
+            if pd.isna(company_values[label])
+        ]
+
+        manifest.append({
+            "company_id": company_id,
+            "peer_group": (
+                group_name if pd.notna(group_name) else ""
+            ),
+            "reference_type": reference_type,
+            "reference_name": reference_name,
+            "missing_metrics": ", ".join(missing_metrics),
+            "composite_quality_score": row.get(
+                "composite_quality_score", np.nan
+            ),
+            "filename": filename,
+            "file_exists": output_path.exists(),
+        })
+
+    manifest_df = pd.DataFrame(manifest)
+
+    manifest_path = OUTPUT_DIR / "radar_chart_manifest.csv"
+    manifest_df.to_csv(manifest_path, index=False)
+
+    print("\n========== GENERATION SUMMARY ==========")
+    print("Companies:", len(data))
+    print("Charts generated:", manifest_df["file_exists"].sum())
+    print(
+        "Peer-group charts:",
+        (manifest_df["peer_group"] != "").sum(),
+    )
+    print(
+        "Nifty 100 reference charts:",
+        (manifest_df["peer_group"] == "").sum(),
+    )
+    print("Peer groups:", data["radar_peer_group"].nunique())
+    print("Manifest:", manifest_path)
+
+    if not manifest_df["file_exists"].all():
+        raise RuntimeError("Some radar charts were not generated.")
+
+    if len(manifest_df) != 92:
+        raise RuntimeError(
+            f"Expected 92 charts, generated {len(manifest_df)}."
+        )
+
+    print("\nDAY 19 RADAR GENERATION PASSED")
+
+
+if __name__ == "__main__":
+    main()

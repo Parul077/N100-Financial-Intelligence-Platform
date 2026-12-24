@@ -270,6 +270,20 @@ def load_screener_data(
         validate="many_to_one",
     )
 
+    # Add historical cash-quality metrics before composite scoring.
+    from src.screener.historical_metrics import (
+        calculate_historical_metrics,
+    )
+
+    historical_metrics = calculate_historical_metrics(database_path)
+
+    result = result.merge(
+        historical_metrics,
+        on="company_id",
+        how="left",
+        validate="one_to_one",
+    )
+
     result["interest_coverage_label"] = None
 
     debt_free = (

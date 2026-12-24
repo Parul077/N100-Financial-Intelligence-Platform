@@ -1,93 +1,93 @@
-company_id,filename
-ABB,ABB_radar.png
-ADANIENSOL,ADANIENSOL_radar.png
-ADANIENT,ADANIENT_radar.png
-ADANIGREEN,ADANIGREEN_radar.png
-ADANIPORTS,ADANIPORTS_radar.png
-ADANIPOWER,ADANIPOWER_radar.png
-AMBUJACEM,AMBUJACEM_radar.png
-APOLLOHOSP,APOLLOHOSP_radar.png
-ASIANPAINT,ASIANPAINT_radar.png
-ATGL,ATGL_radar.png
-AXISBANK,AXISBANK_radar.png
-BAJAJ-AUTO,BAJAJ-AUTO_radar.png
-BAJAJFINSV,BAJAJFINSV_radar.png
-BAJAJHLDNG,BAJAJHLDNG_radar.png
-BAJFINANCE,BAJFINANCE_radar.png
-BANKBARODA,BANKBARODA_radar.png
-BEL,BEL_radar.png
-BHARTIARTL,BHARTIARTL_radar.png
-BHEL,BHEL_radar.png
-BOSCHLTD,BOSCHLTD_radar.png
-BPCL,BPCL_radar.png
-BRITANNIA,BRITANNIA_radar.png
-CANBK,CANBK_radar.png
-CHOLAFIN,CHOLAFIN_radar.png
-CIPLA,CIPLA_radar.png
-COALINDIA,COALINDIA_radar.png
-DABUR,DABUR_radar.png
-DIVISLAB,DIVISLAB_radar.png
-DLF,DLF_radar.png
-DMART,DMART_radar.png
-DRREDDY,DRREDDY_radar.png
-EICHERMOT,EICHERMOT_radar.png
-GAIL,GAIL_radar.png
-GODREJCP,GODREJCP_radar.png
-GRASIM,GRASIM_radar.png
-HAL,HAL_radar.png
-HAVELLS,HAVELLS_radar.png
-HCLTECH,HCLTECH_radar.png
-HDFCBANK,HDFCBANK_radar.png
-HDFCLIFE,HDFCLIFE_radar.png
-HEROMOTOCO,HEROMOTOCO_radar.png
-HINDALCO,HINDALCO_radar.png
-HINDUNILVR,HINDUNILVR_radar.png
-ICICIBANK,ICICIBANK_radar.png
-ICICIGI,ICICIGI_radar.png
-ICICIPRULI,ICICIPRULI_radar.png
-INDIGO,INDIGO_radar.png
-INDUSINDBK,INDUSINDBK_radar.png
-INFY,INFY_radar.png
-IOC,IOC_radar.png
-IRCTC,IRCTC_radar.png
-IRFC,IRFC_radar.png
-ITC,ITC_radar.png
-JINDALSTEL,JINDALSTEL_radar.png
-JIOFIN,JIOFIN_radar.png
-JSWENERGY,JSWENERGY_radar.png
-JSWSTEEL,JSWSTEEL_radar.png
-KOTAKBANK,KOTAKBANK_radar.png
-LICI,LICI_radar.png
-LODHA,LODHA_radar.png
-LT,LT_radar.png
-LTIM,LTIM_radar.png
-M_M,M_M_radar.png
-MARUTI,MARUTI_radar.png
-MOTHERSON,MOTHERSON_radar.png
-NAUKRI,NAUKRI_radar.png
-NESTLEIND,NESTLEIND_radar.png
-NHPC,NHPC_radar.png
-NTPC,NTPC_radar.png
-ONGC,ONGC_radar.png
-PFC,PFC_radar.png
-PIDILITIND,PIDILITIND_radar.png
-PNB,PNB_radar.png
-POWERGRID,POWERGRID_radar.png
-RECLTD,RECLTD_radar.png
-RELIANCE,RELIANCE_radar.png
-SBILIFE,SBILIFE_radar.png
-SBIN,SBIN_radar.png
-SHREECEM,SHREECEM_radar.png
-SHRIRAMFIN,SHRIRAMFIN_radar.png
-SIEMENS,SIEMENS_radar.png
-SUNPHARMA,SUNPHARMA_radar.png
-TATACONSUM,TATACONSUM_radar.png
-TATAMOTORS,TATAMOTORS_radar.png
-TATAPOWER,TATAPOWER_radar.png
-TATASTEEL,TATASTEEL_radar.png
-TCS,TCS_radar.png
-TECHM,TECHM_radar.png
-TITAN,TITAN_radar.png
-TORNTPHARM,TORNTPHARM_radar.png
-TRENT,TRENT_radar.png
-TVSMOTOR,TVSMOTOR_radar.png
+company_id,peer_group,reference_type,reference_name,missing_metrics,composite_quality_score,filename,file_exists
+ABB,,Nifty 100 average,Nifty 100 average,"FCF Score, Composite Score",,ABB_radar.png,True
+ADANIENSOL,,Nifty 100 average,Nifty 100 average,,38.73,ADANIENSOL_radar.png,True
+ADANIENT,,Nifty 100 average,Nifty 100 average,,46.54,ADANIENT_radar.png,True
+ADANIGREEN,Power & Utilities,Peer group average,Power & Utilities average,"PAT CAGR, Composite Score",,ADANIGREEN_radar.png,True
+ADANIPORTS,,Nifty 100 average,Nifty 100 average,,62.84,ADANIPORTS_radar.png,True
+ADANIPOWER,Power & Utilities,Peer group average,Power & Utilities average,PAT CAGR,78.17,ADANIPOWER_radar.png,True
+AMBUJACEM,,Nifty 100 average,Nifty 100 average,"FCF Score, PAT CAGR, Revenue CAGR, Composite Score",,AMBUJACEM_radar.png,True
+APOLLOHOSP,,Nifty 100 average,Nifty 100 average,,49.58,APOLLOHOSP_radar.png,True
+ASIANPAINT,,Nifty 100 average,Nifty 100 average,,77.38,ASIANPAINT_radar.png,True
+ATGL,,Nifty 100 average,Nifty 100 average,,65.3,ATGL_radar.png,True
+AXISBANK,Private Banks,Peer group average,Private Banks average,,53.1,AXISBANK_radar.png,True
+BAJAJ-AUTO,Automobiles,Peer group average,Automobiles average,,59.66,BAJAJ-AUTO_radar.png,True
+BAJAJFINSV,,Nifty 100 average,Nifty 100 average,,60.06,BAJAJFINSV_radar.png,True
+BAJAJHLDNG,,Nifty 100 average,Nifty 100 average,,69.22,BAJAJHLDNG_radar.png,True
+BAJFINANCE,Consumer Finance,Peer group average,Consumer Finance average,,66.55,BAJFINANCE_radar.png,True
+BANKBARODA,Public Sector Banks,Peer group average,Public Sector Banks average,,49.76,BANKBARODA_radar.png,True
+BEL,,Nifty 100 average,Nifty 100 average,,67.57,BEL_radar.png,True
+BHARTIARTL,,Nifty 100 average,Nifty 100 average,,43.82,BHARTIARTL_radar.png,True
+BHEL,,Nifty 100 average,Nifty 100 average,,15.15,BHEL_radar.png,True
+BOSCHLTD,,Nifty 100 average,Nifty 100 average,,44.19,BOSCHLTD_radar.png,True
+BPCL,Oil & Gas,Peer group average,Oil & Gas average,,68.21,BPCL_radar.png,True
+BRITANNIA,FMCG,Peer group average,FMCG average,,60.77,BRITANNIA_radar.png,True
+CANBK,Public Sector Banks,Peer group average,Public Sector Banks average,,55.64,CANBK_radar.png,True
+CHOLAFIN,Consumer Finance,Peer group average,Consumer Finance average,,50.32,CHOLAFIN_radar.png,True
+CIPLA,Pharmaceuticals,Peer group average,Pharmaceuticals average,,61.25,CIPLA_radar.png,True
+COALINDIA,,Nifty 100 average,Nifty 100 average,,72.16,COALINDIA_radar.png,True
+DABUR,FMCG,Peer group average,FMCG average,,42.37,DABUR_radar.png,True
+DIVISLAB,Pharmaceuticals,Peer group average,Pharmaceuticals average,,46.67,DIVISLAB_radar.png,True
+DLF,,Nifty 100 average,Nifty 100 average,,33.87,DLF_radar.png,True
+DMART,,Nifty 100 average,Nifty 100 average,,43.6,DMART_radar.png,True
+DRREDDY,Pharmaceuticals,Peer group average,Pharmaceuticals average,,60.42,DRREDDY_radar.png,True
+EICHERMOT,Automobiles,Peer group average,Automobiles average,,59.86,EICHERMOT_radar.png,True
+GAIL,Oil & Gas,Peer group average,Oil & Gas average,,52.68,GAIL_radar.png,True
+GODREJCP,FMCG,Peer group average,FMCG average,"PAT CAGR, Composite Score",,GODREJCP_radar.png,True
+GRASIM,,Nifty 100 average,Nifty 100 average,,38.9,GRASIM_radar.png,True
+HAL,,Nifty 100 average,Nifty 100 average,,71.99,HAL_radar.png,True
+HAVELLS,,Nifty 100 average,Nifty 100 average,,48.48,HAVELLS_radar.png,True
+HCLTECH,IT Services,Peer group average,IT Services average,,68.0,HCLTECH_radar.png,True
+HDFCBANK,Private Banks,Peer group average,Private Banks average,,52.18,HDFCBANK_radar.png,True
+HDFCLIFE,Life Insurance,Peer group average,Life Insurance average,,42.78,HDFCLIFE_radar.png,True
+HEROMOTOCO,Automobiles,Peer group average,Automobiles average,,48.37,HEROMOTOCO_radar.png,True
+HINDALCO,Steel,Peer group average,Steel average,,43.92,HINDALCO_radar.png,True
+HINDUNILVR,FMCG,Peer group average,FMCG average,,67.51,HINDUNILVR_radar.png,True
+ICICIBANK,Private Banks,Peer group average,Private Banks average,,61.36,ICICIBANK_radar.png,True
+ICICIGI,,Nifty 100 average,Nifty 100 average,,59.76,ICICIGI_radar.png,True
+ICICIPRULI,Life Insurance,Peer group average,Life Insurance average,,35.98,ICICIPRULI_radar.png,True
+INDIGO,,Nifty 100 average,Nifty 100 average,,74.52,INDIGO_radar.png,True
+INDUSINDBK,Private Banks,Peer group average,Private Banks average,,44.19,INDUSINDBK_radar.png,True
+INFY,IT Services,Peer group average,IT Services average,,65.0,INFY_radar.png,True
+IOC,Oil & Gas,Peer group average,Oil & Gas average,,52.94,IOC_radar.png,True
+IRCTC,,Nifty 100 average,Nifty 100 average,,75.7,IRCTC_radar.png,True
+IRFC,,Nifty 100 average,Nifty 100 average,,32.72,IRFC_radar.png,True
+ITC,FMCG,Peer group average,FMCG average,,68.13,ITC_radar.png,True
+JINDALSTEL,Steel,Peer group average,Steel average,"PAT CAGR, Composite Score",,JINDALSTEL_radar.png,True
+JIOFIN,,Nifty 100 average,Nifty 100 average,"FCF Score, PAT CAGR, Revenue CAGR, Composite Score",,JIOFIN_radar.png,True
+JSWENERGY,Power & Utilities,Peer group average,Power & Utilities average,,39.01,JSWENERGY_radar.png,True
+JSWSTEEL,Steel,Peer group average,Steel average,,46.32,JSWSTEEL_radar.png,True
+KOTAKBANK,Private Banks,Peer group average,Private Banks average,,46.63,KOTAKBANK_radar.png,True
+LICI,Life Insurance,Peer group average,Life Insurance average,,67.34,LICI_radar.png,True
+LODHA,,Nifty 100 average,Nifty 100 average,,35.46,LODHA_radar.png,True
+LT,,Nifty 100 average,Nifty 100 average,,52.57,LT_radar.png,True
+LTIM,IT Services,Peer group average,IT Services average,,55.0,LTIM_radar.png,True
+M&M,Automobiles,Peer group average,Automobiles average,,40.11,M&M_radar.png,True
+MARUTI,Automobiles,Peer group average,Automobiles average,,54.12,MARUTI_radar.png,True
+MOTHERSON,,Nifty 100 average,Nifty 100 average,,30.11,MOTHERSON_radar.png,True
+NAUKRI,,Nifty 100 average,Nifty 100 average,,38.42,NAUKRI_radar.png,True
+NESTLEIND,FMCG,Peer group average,FMCG average,"FCF Score, Composite Score",,NESTLEIND_radar.png,True
+NHPC,Power & Utilities,Peer group average,Power & Utilities average,,37.14,NHPC_radar.png,True
+NTPC,Power & Utilities,Peer group average,Power & Utilities average,,46.64,NTPC_radar.png,True
+ONGC,Oil & Gas,Peer group average,Oil & Gas average,,63.21,ONGC_radar.png,True
+PFC,,Nifty 100 average,Nifty 100 average,,42.94,PFC_radar.png,True
+PIDILITIND,,Nifty 100 average,Nifty 100 average,,75.0,PIDILITIND_radar.png,True
+PNB,Public Sector Banks,Peer group average,Public Sector Banks average,"PAT CAGR, Composite Score",,PNB_radar.png,True
+POWERGRID,Power & Utilities,Peer group average,Power & Utilities average,,61.01,POWERGRID_radar.png,True
+RECLTD,,Nifty 100 average,Nifty 100 average,,47.63,RECLTD_radar.png,True
+RELIANCE,Oil & Gas,Peer group average,Oil & Gas average,,44.68,RELIANCE_radar.png,True
+SBILIFE,Life Insurance,Peer group average,Life Insurance average,,57.56,SBILIFE_radar.png,True
+SBIN,Public Sector Banks,Peer group average,Public Sector Banks average,"ROE, D/E, Composite Score",,SBIN_radar.png,True
+SHREECEM,,Nifty 100 average,Nifty 100 average,,42.86,SHREECEM_radar.png,True
+SHRIRAMFIN,Consumer Finance,Peer group average,Consumer Finance average,,48.94,SHRIRAMFIN_radar.png,True
+SIEMENS,,Nifty 100 average,Nifty 100 average,"FCF Score, Composite Score",,SIEMENS_radar.png,True
+SUNPHARMA,Pharmaceuticals,Peer group average,Pharmaceuticals average,,62.5,SUNPHARMA_radar.png,True
+TATACONSUM,FMCG,Peer group average,FMCG average,,51.04,TATACONSUM_radar.png,True
+TATAMOTORS,Automobiles,Peer group average,Automobiles average,"PAT CAGR, Composite Score",,TATAMOTORS_radar.png,True
+TATAPOWER,Power & Utilities,Peer group average,Power & Utilities average,,47.56,TATAPOWER_radar.png,True
+TATASTEEL,Steel,Peer group average,Steel average,"PAT CAGR, Composite Score",,TATASTEEL_radar.png,True
+TCS,IT Services,Peer group average,IT Services average,,66.0,TCS_radar.png,True
+TECHM,IT Services,Peer group average,IT Services average,,36.0,TECHM_radar.png,True
+TITAN,,Nifty 100 average,Nifty 100 average,,55.47,TITAN_radar.png,True
+TORNTPHARM,Pharmaceuticals,Peer group average,Pharmaceuticals average,,59.58,TORNTPHARM_radar.png,True
+TRENT,,Nifty 100 average,Nifty 100 average,,67.86,TRENT_radar.png,True
+TVSMOTOR,Automobiles,Peer group average,Automobiles average,"ROCE, Composite Score",,TVSMOTOR_radar.png,True
