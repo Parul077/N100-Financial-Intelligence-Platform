@@ -216,3 +216,132 @@ def get_available_years() -> list[str]:
     """
     result = _read_query(query)
     return result["year"].dropna().tolist()
+
+
+
+@st.cache_data(ttl=600)
+def get_home_data(year: int) -> pd.DataFrame:
+    """
+    Load one annual financial record per company for the Home dashboard.
+    March records are preferred when duplicate reporting periods exist.
+    """
+    query = """
+        WITH ranked_ratios AS (
+            SELECT
+                fr.*,
+                ROW_NUMBER() OVER (
+                    PARTITION BY fr.company_id
+                    ORDER BY
+                        CASE WHEN fr.year LIKE 'Mar %' THEN 0 ELSE 1 END,
+                        fr.id DESC
+                ) AS rn
+            FROM financial_ratios fr
+            WHERE CAST(substr(fr.year, -4) AS INTEGER) = ?
+        ),
+        ranked_market AS (
+            SELECT
+                mc.*,
+                ROW_NUMBER() OVER (
+                    PARTITION BY mc.company_id
+                    ORDER BY
+                        CASE WHEN mc.year LIKE 'Mar %' THEN 0 ELSE 1 END,
+                        mc.id DESC
+                ) AS rn
+            FROM market_cap mc
+            WHERE CAST(substr(mc.year, -4) AS INTEGER) = ?
+        )
+        SELECT
+            c.id AS company_id,
+            c.company_name,
+            s.broad_sector,
+            s.sub_sector,
+            r.year,
+            r.return_on_equity_pct,
+            r.net_profit_margin_pct,
+            r.debt_to_equity,
+            r.revenue_cagr_5yr,
+            r.composite_quality_score,
+            m.pe_ratio,
+            m.pb_ratio,
+            m.dividend_yield_pct
+        FROM companies c
+        LEFT JOIN sectors s ON s.company_id = c.id
+        LEFT JOIN ranked_ratios r
+            ON r.company_id = c.id AND r.rn = 1
+        LEFT JOIN ranked_market m
+            ON m.company_id = c.id AND m.rn = 1
+        ORDER BY c.company_name
+    """
+    return _read_query(query, (year, year))
+
+
+@st.cache_data(ttl=600)
+def get_sector_counts() -> pd.DataFrame:
+    query = """
+        SELECT
+            broad_sector,
+            COUNT(DISTINCT company_id) AS company_count
+        FROM sectors
+        WHERE broad_sector IS NOT NULL
+        GROUP BY broad_sector
+        ORDER BY company_count DESC, broad_sector
+    """
+    return _read_query(query)
+
+
+
+
+@st.cache_data(ttl=600)
+def get_top_quality_companies(year: int, limit: int = 5) -> pd.DataFrame:
+    """
+    Calculate composite scores through the existing screener engine
+    and return the top companies for the selected year.
+    """
+    from src.screener.engine import load_screener_data
+
+    # Use the existing scoring pipeline; do not read stored scores.
+    scored_data = load_screener_data(
+        db_path=DB_PATH,
+        as_of_year=year,
+    )
+
+    if scored_data.empty:
+        return pd.DataFrame()
+
+    # Keep only companies with a calculated composite score.
+    scored_data["composite_quality_score"] = pd.to_numeric(
+        scored_data["composite_quality_score"],
+        errors="coerce",
+    )
+
+    scored_data = scored_data.dropna(
+        subset=["composite_quality_score"]
+    )
+
+    if scored_data.empty:
+        return pd.DataFrame()
+
+    # Return the fields required by the Home screen.
+    columns = [
+        "company_id",
+        "company_name",
+        "broad_sector",
+        "composite_quality_score",
+        "return_on_equity_pct",
+        "debt_to_equity",
+    ]
+
+    available_columns = [
+        column for column in columns
+        if column in scored_data.columns
+    ]
+
+    return (
+        scored_data[available_columns]
+        .sort_values(
+            "composite_quality_score",
+            ascending=False,
+        )
+        .head(limit)
+        .reset_index(drop=True)
+    )
