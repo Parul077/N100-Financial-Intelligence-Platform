@@ -112,6 +112,7 @@ N100-Financial-Intelligence-Platform/
 | **Sprint 2** | Days 8–14 | Financial Ratio Engine | `financial_ratios` table (1,189 rows), `capital_allocation.csv`, profitability/leverage/CAGR/cash-flow KPIs | Completed |
 | **Sprint 3** | Days 15–21 | Screener & Peer Comparison | `screener_config.yaml`, `output/screener_output.xlsx`, `output/peer_comparison.xlsx`, `reports/radar_charts/` (92 PNGs) | Completed |
 | **Sprint 4** | Days 22–28 | Dashboard & Valuation Module | 8-screen Streamlit app, `src/analytics/valuation.py`, `output/valuation_summary.xlsx`, `output/valuation_flags.csv`, `reports/dashboard_qa.md` | Completed |
+| **Sprint 5** | Days 29–35 | Intelligence, NLP & PDF Reports | `src/nlp/parser.py`, `src/nlp/pros_cons_generator.py`, Cash Flow Intelligence, PDF reports | In Progress (Days 29–30 done) |
 
 ## 5. Setup and Installation
 
@@ -203,13 +204,16 @@ Run the full automated test suite (ETL, KPI formulas, screener, peer analytics, 
 python -m pytest tests/ -q
 ```
 
-Latest result: **227 passed in 9.96s** (0 failures).
+Latest result: **248 passed** (0 failures).
 
-## 9. Key Sprint 4 Reports
+## 9. Sprint Reports & Documentation
 
-- [Sprint 4 Day 26 — Valuation Module Report](reports/sprint4_day26_valuation.md)
-- [Sprint 4 Day 27 — Dashboard Integration QA Report](reports/dashboard_qa.md)
-- [Sprint 4 Retrospective](reports/sprint4_retrospective.md)
+- [Sprint 1 — Retrospective](reports/sprint1_retrospective.md)
+- [Sprint 2 — Final Review](reports/sprint2_final_review.md)
+- [Sprint 3 — Retrospective](reports/sprint3_retrospective.md)
+- [Sprint 4 — Retrospective](reports/sprint4_retrospective.md)
+
+*Individual day-by-day implementation, validation, and QA logs are available inside [`reports/`](reports/).*
 
 ## 10. Project Repository
 
