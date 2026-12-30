@@ -1,4 +1,4 @@
-﻿"""Interactive financial screener dashboard (Day 24)."""
+"""Interactive financial screener dashboard (Day 24)."""
 
 import pandas as pd
 import streamlit as st
@@ -10,7 +10,10 @@ from src.screener.presets import run_preset
 
 st.set_page_config(page_title="Stock Screener", page_icon="🔎", layout="wide")
 st.title("Stock Screener")
-st.caption("Screen the Nifty 100 universe using financial quality, growth, leverage and valuation metrics.")
+st.caption(
+    "Screen the Nifty 100 universe using financial quality, growth, leverage and valuation metrics. "
+    "Note: P/E, P/B, and Dividend Yield come from market_cap.xlsx (SIMULATED dataset)."
+)
 
 PRESET_BUTTONS = [
     ("Quality", "Quality Compounder"),

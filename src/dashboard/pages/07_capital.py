@@ -148,21 +148,32 @@ def main():
         "Cash flow (₹ Cr)": [cfo, cfi, cff],
     }).dropna()
 
-    fig = go.Figure()
-    fig.add_trace(
-        go.Bar(
-            x=flow_data["Cash-flow activity"],
-            y=flow_data["Cash flow (₹ Cr)"],
-            text=flow_data["Cash flow (₹ Cr)"].round(2),
-            textposition="outside",
+    if flow_data.empty:
+        st.info(f"No cash-flow activity values are available for {selected_year}.")
+    else:
+        fig = go.Figure()
+        fig.add_trace(
+            go.Bar(
+                x=flow_data["Cash-flow activity"],
+                y=flow_data["Cash flow (₹ Cr)"],
+                text=flow_data["Cash flow (₹ Cr)"].round(2),
+                textposition="outside",
+                cliponaxis=False,
+            )
         )
-    )
-    fig.update_layout(
-        height=390,
-        yaxis_title="Cash flow (₹ Cr)",
-        showlegend=False,
-    )
-    st.plotly_chart(fig, use_container_width=True)
+        fig.update_layout(
+            height=390,
+            yaxis_title="Cash flow (₹ Cr)",
+            showlegend=False,
+            margin=dict(l=20, r=20, t=40, b=20),
+        )
+        st.plotly_chart(fig, use_container_width=True)
+
+    if len(cashflow) < 10:
+        st.caption(
+            f"Showing {len(cashflow)} available annual cash-flow records. "
+            "Fewer than 10 years of history are available for this company."
+        )
 
     st.subheader("Historical cash-flow trends")
 

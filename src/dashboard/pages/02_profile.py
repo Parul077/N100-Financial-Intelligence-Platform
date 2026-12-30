@@ -1,4 +1,4 @@
-﻿
+
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
@@ -254,35 +254,38 @@ else:
     annual_pl["sales"] = to_numeric(annual_pl, "sales")
     annual_pl["net_profit"] = to_numeric(annual_pl, "net_profit")
 
-    fig = go.Figure()
+    if annual_pl["sales"].notna().sum() == 0 and annual_pl["net_profit"].notna().sum() == 0:
+        st.info("Revenue and net profit values are not available for this company.")
+    else:
+        fig = go.Figure()
 
-    fig.add_trace(
-        go.Bar(
-            x=annual_pl["year"],
-            y=annual_pl["sales"],
-            name="Revenue",
+        fig.add_trace(
+            go.Bar(
+                x=annual_pl["year"],
+                y=annual_pl["sales"],
+                name="Revenue",
+            )
         )
-    )
 
-    fig.add_trace(
-        go.Bar(
-            x=annual_pl["year"],
-            y=annual_pl["net_profit"],
-            name="Net Profit",
+        fig.add_trace(
+            go.Bar(
+                x=annual_pl["year"],
+                y=annual_pl["net_profit"],
+                name="Net Profit",
+            )
         )
-    )
 
-    fig.update_layout(
-        title="Annual Revenue vs Net Profit",
-        xaxis_title="Financial Year",
-        yaxis_title="Amount (₹ Crore)",
-        barmode="group",
-        height=430,
-        legend_title="Metric",
-        margin=dict(l=20, r=20, t=60, b=20),
-    )
+        fig.update_layout(
+            title="Annual Revenue vs Net Profit",
+            xaxis_title="Financial Year",
+            yaxis_title="Amount (₹ Crore)",
+            barmode="group",
+            height=430,
+            legend_title="Metric",
+            margin=dict(l=20, r=20, t=60, b=20),
+        )
 
-    st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, use_container_width=True)
 
     if len(annual_pl) < 10:
         st.caption(
@@ -427,6 +430,11 @@ else:
             "Historical ROCE could not be calculated because "
             "matching balance-sheet and profit-and-loss records "
             "were unavailable."
+        )
+    elif len(trend) < 10:
+        st.caption(
+            f"Showing {len(trend)} available annual ratio records. "
+            "Fewer than 10 years of data are available for this company."
         )
 
 

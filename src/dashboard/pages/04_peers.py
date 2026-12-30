@@ -1,4 +1,4 @@
-﻿"""Peer-group comparison dashboard (Day 24)."""
+"""Peer-group comparison dashboard (Day 24)."""
 
 import numpy as np
 import pandas as pd
@@ -100,8 +100,8 @@ def _radar_chart(metric_frame, selected_id, selected_name, group_name, metrics):
         polar=dict(radialaxis=dict(visible=True, range=[0, 100], ticksuffix="%")),
         showlegend=True,
         height=520,
-        margin=dict(l=35, r=35, t=70, b=35),
-        legend=dict(orientation="h", yanchor="bottom", y=-0.15, xanchor="center", x=0.5),
+        margin=dict(l=45, r=45, t=70, b=60),
+        legend=dict(orientation="h", yanchor="bottom", y=-0.18, xanchor="center", x=0.5),
     )
     return fig, company_values, peer_values
 

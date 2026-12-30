@@ -1,190 +1,216 @@
 # Nifty 100 Financial Intelligence Platform
 
-A data engineering and financial analytics project focused on organizing, processing, validating, and analyzing financial and stock market data for companies in the Nifty 100 universe.
+A data engineering, financial analytics, and interactive dashboard platform for analyzing fundamental and market data across 92 companies in the Nifty 100 universe.
 
-**Project Status:** 🚧 In Development
+**Project Status:** Sprint 4 Completed (Days 1–28) — Dashboard & Valuation Module Ready
 
 ---
 
 ## 1. Project Overview
 
-The Nifty 100 Financial Intelligence Platform aims to build a structured financial data platform that brings together company information, financial statements, market capitalization, stock prices, financial ratios, and other relevant datasets.
+The Nifty 100 Financial Intelligence Platform consolidates company metadata, financial statements (P&L, Balance Sheet, Cash Flow), market capitalization multiples, historical stock prices, computed financial ratios, screener presets, peer percentile rankings, and an 8-screen interactive Streamlit dashboard backed by SQLite.
 
-The project follows a sprint-based development approach, with each sprint focusing on specific stages of data preparation, processing, database implementation, validation, and financial analysis.
+The project is executed in weekly sprints covering ETL foundations, financial ratio computation, screening and peer benchmarking, interactive visualization and valuation analytics, and upcoming NLP/PDF reporting and REST API layers.
 
-The initial development phase focuses on building a reliable data foundation for subsequent analytical features.
-
-## 2. Project Objectives
-
-- Collect and organize financial datasets for Nifty 100 companies.
-- Process and standardize raw financial data.
-- Identify and investigate duplicate and inconsistent records.
-- Reconcile company identifiers across datasets.
-- Build a structured relational database.
-- Validate data quality and database integrity.
-- Establish a reliable foundation for financial analysis.
-
-## 3. Technology Stack
+## 2. Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Programming Language | Python |
-| Data Processing | Pandas |
-| Database | SQLite |
+| Programming Language | Python 3.11+ |
+| Data Processing | Pandas, NumPy, OpenPyXL, PyYAML |
+| Database | SQLite (`db/nifty100.db`) |
+| Dashboard & Visualization | Streamlit, Plotly |
 | Testing | Pytest |
-| Data Storage | CSV, Excel |
 | Development Environment | PyCharm, Git, GitHub |
 
-## 4. Project Structure
+## 3. Project Structure
 
 ```text
 N100-Financial-Intelligence-Platform/
 │
+├── config/
+│   ├── peer_groups.yaml
+│   ├── preset_config.yaml
+│   └── screener_config.yaml
+│
 ├── data/
-│   └── processed/
+│   ├── raw/                        # Core & supplementary Excel workbooks
+│   └── processed/                  # Standardized CSV outputs
 │
 ├── db/
+│   ├── nifty100.db                 # Primary SQLite database
+│   ├── schema.sql                  # Relational database schema
 │   ├── schema.py
-│   ├── load_data.py
-│   ├── verify_schema.py
-│   └── verification scripts
+│   └── load_data.py
+│
+├── notebooks/
+│   └── exploratory_queries.sql
 │
 ├── output/
+│   ├── load_audit.csv
+│   ├── validation_failures.csv
+│   ├── capital_allocation.csv
+│   ├── screener_output.xlsx        # 6 screener presets (Sprint 3)
+│   ├── peer_comparison.xlsx        # 11 peer groups (Sprint 3)
+│   ├── valuation_summary.xlsx      # 92 companies with valuation flags (Sprint 4)
+│   └── valuation_flags.csv         # Caution & Discount flagged subset (Sprint 4)
 │
 ├── reports/
+│   ├── radar_charts/               # 92 company radar PNG charts (Sprint 3)
+│   ├── sprint1_retrospective.md
+│   ├── sprint2_final_review.md
+│   ├── sprint3_retrospective.md
+│   ├── sprint4_day26_valuation.md
+│   ├── dashboard_qa.md
+│   └── sprint4_retrospective.md
+│
+├── scripts/                        # Batch generation & validation scripts
 │
 ├── src/
-│   └── etl/
-│       ├── deduplicator.py
-│       ├── loader.py
-│       ├── normaliser.py
-│       └── validator.py
+│   ├── analytics/
+│   │   ├── cagr.py
+│   │   ├── cashflow_kpis.py
+│   │   ├── edge_cases.py
+│   │   ├── peer.py
+│   │   ├── ratios.py
+│   │   └── valuation.py            # Sprint 4 Day 26 valuation engine
+│   ├── dashboard/
+│   │   ├── app.py                  # Streamlit multi-page entrypoint
+│   │   ├── utils/
+│   │   │   └── db.py               # Cached SQLite data loader (@st.cache_data)
+│   │   └── pages/
+│   │       ├── 01_home.py          # Home / Market Overview
+│   │       ├── 02_profile.py       # Company Profile
+│   │       ├── 03_screener.py      # Stock Screener
+│   │       ├── 04_peers.py         # Peer Comparison
+│   │       ├── 05_trends.py        # Trend Analysis
+│   │       ├── 06_sectors.py       # Sector Analysis
+│   │       ├── 07_capital.py       # Capital Allocation Map
+│   │       └── 08_reports.py       # Annual Reports & Downloads
+│   ├── etl/
+│   │   ├── deduplicator.py
+│   │   ├── loader.py
+│   │   ├── normaliser.py
+│   │   └── validator.py
+│   └── screener/
+│       ├── engine.py
+│       ├── historical_metrics.py
+│       ├── presets.py
+│       └── scoring.py
 │
-├── tests/
-│   └── etl/
-│
-├── requirements.txt
+├── tests/                          # Automated unit & integration tests (227 passed)
 ├── Makefile
-├── process_raw_data.py
+├── requirements.txt
 └── README.md
 ```
 
-*Note: The structure will evolve as additional sprints and features are implemented.*
+## 4. Development Progress
 
-## 5. Development Progress
+| Sprint | Days | Focus Area | Key Deliverables | Status |
+|---|---|---|---|---|
+| **Sprint 1** | Days 1–7 | Data Foundation & ETL | `db/nifty100.db`, `db/schema.sql`, `load_audit.csv`, `validation_failures.csv`, `exploratory_queries.sql` | Completed |
+| **Sprint 2** | Days 8–14 | Financial Ratio Engine | `financial_ratios` table (1,189 rows), `capital_allocation.csv`, profitability/leverage/CAGR/cash-flow KPIs | Completed |
+| **Sprint 3** | Days 15–21 | Screener & Peer Comparison | `screener_config.yaml`, `output/screener_output.xlsx`, `output/peer_comparison.xlsx`, `reports/radar_charts/` (92 PNGs) | Completed |
+| **Sprint 4** | Days 22–28 | Dashboard & Valuation Module | 8-screen Streamlit app, `src/analytics/valuation.py`, `output/valuation_summary.xlsx`, `output/valuation_flags.csv`, `reports/dashboard_qa.md` | Completed |
 
-### Sprint 1 – Data Engineering Foundation
-
-**Status: Days 1–6 Completed**
-
-The first sprint focused on understanding the datasets, processing financial information, investigating data quality issues, implementing the database, and validating the loaded data.
-
-| Day | Development Focus | Status |
-|---|---|---|
-| Day 1 | Initial project setup and dataset exploration | Completed |
-| Day 2 | Data processing and standardization | Completed |
-| Day 3 | Data quality checks and duplicate investigation | Completed |
-| Day 4 | Company ID reconciliation and data validation | Completed |
-| Day 5 | Relational database implementation and full data loading | Completed |
-| Day 6 | Data coverage review, stock price validation, and database integrity checks | Completed |
-
-### Key outcomes from Sprint 1
-
-- Processed 12 financial and company-related datasets.
-- Loaded data for 92 companies into the database.
-- Implemented ETL components for normalization, deduplication, validation, and loading.
-- Investigated duplicate records and company identifier inconsistencies.
-- Implemented relational database tables and data loading workflows.
-- Verified database integrity and foreign key relationships.
-- Reviewed financial data coverage and historical stock price availability.
-
-### Validation results
-
-| Validation | Result |
-|---|---|
-| Staging records | 12,780 |
-| Relational records | 12,349 |
-| Valid child records | 12,257 |
-| Unmatched child records | 431 |
-| Companies loaded | 92 |
-| SQLite integrity check | Passed |
-| Foreign key violations | 0 |
-| NULL IDs and duplicate ID groups | 0 across all 12 tables |
-
-Additional coverage and validation details are documented in `reports/day6_data_coverage_and_validation.md`.
-
-## 6. Repository Contents
-
-- `data/processed/` – Processed financial and company datasets.
-- `src/etl/` – ETL modules for data normalization, deduplication, validation, and loading.
-- `db/` – Database schema, loading, and verification scripts.
-- `tests/` – Automated tests for ETL components.
-- `output/` – Data investigation and reconciliation outputs.
-- `reports/` – Sprint reports, validation summaries, and investigation findings.
-
-## 7. Setup and Installation
+## 5. Setup and Installation
 
 ### Prerequisites
 
 - Python 3.11 or later
 - Git
-- PyCharm or another Python IDE
 
-### Clone the repository
+### Clone and Install
 
 ```bash
 git clone https://github.com/Parul077/N100-Financial-Intelligence-Platform.git
 cd N100-Financial-Intelligence-Platform
-```
-
-### Create a virtual environment
-
-```bash
 python -m venv venv
 ```
 
-### Activate the environment
+Activate the virtual environment:
 
 **Windows PowerShell:**
-
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-### Install dependencies
+**macOS / Linux:**
+```bash
+source venv/bin/activate
+```
 
+Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-## 8. Testing
+## 6. Running the Interactive Dashboard (Sprint 4)
 
-The project uses Pytest for testing ETL components.
-
-Run the test suite using:
+Launch the 8-screen Streamlit dashboard locally:
 
 ```bash
-pytest
+streamlit run src/dashboard/app.py
 ```
 
-## 9. Future Development
+Or using Make:
 
-The platform is being developed incrementally through multiple sprints.
+```bash
+make dashboard
+```
 
-Planned development areas include:
+The application opens at `http://localhost:8501` with wide layout and sidebar navigation expanded by default. All SQLite queries are cached with `@st.cache_data(ttl=600)` in `src/dashboard/utils/db.py`.
 
-- Further financial data analysis.
-- Company-level financial insights.
-- Comparative financial analysis.
-- Stock market trend analysis.
-- Additional analytical and reporting capabilities.
+### Dashboard Screens (8 Pages)
 
-These features will be documented as they are implemented and validated.
+| # | Screen | File | Description |
+|---|---|---|---|
+| 1 | **Home** | `pages/01_home.py` | Nifty 100 market overview with sidebar year selector (2019–2024), 6 summary KPI tiles (Average ROE, Median P/E, Median D/E, Total Companies, Median Revenue CAGR 5Y, Debt-Free count), sector breakdown donut chart, and Top 5 companies by composite quality score. |
+| 2 | **Company Profile** | `pages/02_profile.py` | Searchable ticker/name dropdown showing company card, external links, 6 KPI tiles (ROE, ROCE, NPM, D/E, Revenue CAGR 5Y, FCF), 10-year Revenue vs Net Profit grouped bar chart, dual-axis ROE/ROCE line chart, and Strengths/Risks badges. Handles missing balance-sheet and partial-history companies gracefully. |
+| 3 | **Stock Screener** | `pages/03_screener.py` | Interactive filter engine with 6 one-click Sprint 3 presets (Quality, Value, Growth, Dividend, Debt-Free, Turnaround), 10 optional threshold sliders, live result count, formatted table, and UTF-8 CSV download. |
+| 4 | **Peer Comparison** | `pages/04_peers.py` | Dropdown for all 11 peer groups, interactive Plotly `Scatterpolar` radar chart comparing company percentiles against peer-group averages, benchmark highlight indicator, raw metric comparison table, and percentile ranking table. |
+| 5 | **Trend Analysis** | `pages/05_trends.py` | Company-level historical analysis with reporting year selector, KPI snapshot, dual-axis Revenue vs Net Profit trend chart, ROE vs ROCE trend chart, partial-history notices, and CSV export. |
+| 6 | **Sector Analysis** | `pages/06_sectors.py` | Cross-sector analytics by year showing sector count donut, horizontal Median ROE bar chart, grouped profitability and valuation comparisons, full sector summary table, and CSV download. |
+| 7 | **Capital Allocation** | `pages/07_capital.py` | Cash-flow composition bar chart (Operating, Investing, Financing), historical cash-flow trend lines including Free Cash Flow, quality indicators (CapEx Intensity, FCF Conversion, CFO Quality Score, Capital Allocation Pattern), and CSV export. |
+| 8 | **Annual Reports** | `pages/08_reports.py` | Company website/NSE/BSE links, clickable annual report links with graceful handling for missing or non-HTTP references, tabbed previews of P&L/BS/CF/Ratios, multi-sheet Excel workbook download, and individual CSV downloads. |
+
+> **Simulated Data Notice:** `data/raw/stock_prices.xlsx` and `data/raw/market_cap.xlsx` (including `P/E`, `P/B`, `EV/EBITDA`, `market_cap_crore`, and `dividend_yield_pct`) are **SIMULATED** datasets for analytical demonstration and are labelled accordingly across the dashboard and valuation exports.
+
+## 7. Running the Valuation Module (Sprint 4 — Day 26)
+
+Generate `output/valuation_summary.xlsx` (92 companies, 4 worksheets) and `output/valuation_flags.csv` (44 `Caution` / `Discount` flagged companies):
+
+```bash
+python -m src.analytics.valuation
+```
+
+Or using Make:
+
+```bash
+make valuation
+```
+
+Overvaluation classification rules:
+- **Caution:** `P/E > sector_median_PE × 1.5` (14 companies)
+- **Discount:** `P/E < sector_median_PE × 0.7` (30 companies)
+- **Fair:** within `0.7×` to `1.5×` of sector median (48 companies)
+
+## 8. Testing
+
+Run the full automated test suite (ETL, KPI formulas, screener, peer analytics, and valuation):
+
+```bash
+python -m pytest tests/ -q
+```
+
+Latest result: **227 passed in 9.96s** (0 failures).
+
+## 9. Key Sprint 4 Reports
+
+- [Sprint 4 Day 26 — Valuation Module Report](reports/sprint4_day26_valuation.md)
+- [Sprint 4 Day 27 — Dashboard Integration QA Report](reports/dashboard_qa.md)
+- [Sprint 4 Retrospective](reports/sprint4_retrospective.md)
 
 ## 10. Project Repository
 
 **GitHub:** [N100 Financial Intelligence Platform](https://github.com/Parul077/N100-Financial-Intelligence-Platform)
-
----
-
-*This README represents the initial development stage of the project and will be updated as subsequent sprints are completed.*

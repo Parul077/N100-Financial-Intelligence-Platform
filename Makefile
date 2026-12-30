@@ -36,9 +36,12 @@ test:
 report:
 	@echo "Report generation will be implemented in a later sprint."
 
-# Sprint 4: Streamlit dashboard
+# Sprint 4: Valuation & Streamlit dashboard
+valuation:
+	$(PYTHON) -m src.analytics.valuation
+
 dashboard:
-	@echo "Dashboard will be implemented in Sprint 4."
+	$(PYTHON) -m streamlit run src/dashboard/app.py
 
 # Sprint 6: FastAPI server
 api:

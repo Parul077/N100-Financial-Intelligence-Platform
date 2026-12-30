@@ -168,15 +168,15 @@ def main():
         )
 
         fig.update_layout(
-            height=430,
-            margin=dict(l=10, r=10, t=30, b=10),
+            height=450,
+            margin=dict(l=10, r=10, t=30, b=70),
             legend_title_text="Sector",
             legend=dict(
-                orientation="v",
-                yanchor="middle",
-                y=0.5,
-                xanchor="left",
-                x=1.02,
+                orientation="h",
+                yanchor="top",
+                y=-0.08,
+                xanchor="center",
+                x=0.5,
             ),
         )
 
@@ -446,7 +446,8 @@ def main():
         "Average ROE and average NPM remain available in the table. "
         "Source values are not modified. Missing financial values "
         "are excluded from each metric's calculation. "
-        "Index weight is not market capitalization."
+        "Index weight is not market capitalization. "
+        "Note: P/E and P/B valuation multiples come from market_cap.xlsx (SIMULATED dataset)."
     )
 
 

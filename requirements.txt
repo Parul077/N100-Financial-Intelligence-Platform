@@ -3,3 +3,7 @@ numpy
 openpyxl
 pytest
 python-dotenv
+streamlit
+plotly
+PyYAML
+requests

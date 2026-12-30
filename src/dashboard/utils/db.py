@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import sqlite3
 
 import pandas as pd
@@ -16,6 +16,20 @@ def _read_query(query: str, params: tuple = ()) -> pd.DataFrame:
 
     with sqlite3.connect(f"file:{DB_PATH.as_posix()}?mode=ro", uri=True) as con:
         return pd.read_sql_query(query, con, params=params)
+
+
+def _clean_company_names(df: pd.DataFrame) -> pd.DataFrame:
+    """Collapse embedded newlines and extra whitespace in company_name."""
+    if not df.empty and "company_name" in df.columns:
+        df = df.copy()
+        df["company_name"] = (
+            df["company_name"]
+            .fillna("Unknown Company")
+            .astype(str)
+            .str.replace(r"\s+", " ", regex=True)
+            .str.strip()
+        )
+    return df
 
 
 @st.cache_data(ttl=600)
@@ -41,7 +55,7 @@ def get_companies() -> pd.DataFrame:
         LEFT JOIN sectors s ON s.company_id = c.id
         ORDER BY c.company_name
     """
-    return _read_query(query)
+    return _clean_company_names(_read_query(query))
 
 
 @st.cache_data(ttl=600)
@@ -117,7 +131,7 @@ def get_sectors() -> pd.DataFrame:
         LEFT JOIN companies c ON c.id = s.company_id
         ORDER BY s.broad_sector, c.company_name
     """
-    return _read_query(query)
+    return _clean_company_names(_read_query(query))
 
 
 @st.cache_data(ttl=600)
@@ -143,12 +157,45 @@ def get_peers(group_name: str) -> pd.DataFrame:
         WHERE pg.peer_group_name = ?
         ORDER BY pg.is_benchmark DESC, c.company_name, pp.metric
     """
-    return _read_query(query, (group_name,))
+    return _clean_company_names(_read_query(query, (group_name,)))
 
 
 @st.cache_data(ttl=600)
 def get_valuation(ticker: str) -> pd.DataFrame:
+    """Load latest valuation row joined cleanly on 4-digit year with FCF yield."""
     query = """
+        WITH latest_mc AS (
+            SELECT *
+            FROM market_cap
+            WHERE company_id = ?
+            ORDER BY CAST(substr(year, -4) AS INTEGER) DESC
+            LIMIT 1
+        ),
+        matched_fcf AS (
+            SELECT
+                fr.company_id,
+                CAST(substr(fr.year, -4) AS INTEGER) AS yr,
+                CASE
+                    WHEN COUNT(DISTINCT fr.free_cash_flow_cr) = 1
+                        THEN MIN(fr.free_cash_flow_cr)
+                    ELSE NULL
+                END AS free_cash_flow_cr
+            FROM financial_ratios fr
+            WHERE fr.company_id = ?
+              AND fr.free_cash_flow_cr IS NOT NULL
+              AND (
+                  fr.year LIKE 'Mar %'
+                  OR NOT EXISTS (
+                      SELECT 1
+                      FROM financial_ratios fr2
+                      WHERE fr2.company_id = fr.company_id
+                        AND CAST(substr(fr2.year, -4) AS INTEGER) = CAST(substr(fr.year, -4) AS INTEGER)
+                        AND fr2.year LIKE 'Mar %'
+                        AND fr2.free_cash_flow_cr IS NOT NULL
+                  )
+              )
+            GROUP BY fr.company_id, CAST(substr(fr.year, -4) AS INTEGER)
+        )
         SELECT
             c.id AS company_id,
             c.company_name,
@@ -160,18 +207,21 @@ def get_valuation(ticker: str) -> pd.DataFrame:
             mc.market_cap_crore,
             mc.enterprise_value_crore,
             mc.dividend_yield_pct,
-            fr.free_cash_flow_cr
+            mf.free_cash_flow_cr,
+            CASE
+                WHEN mc.market_cap_crore > 0 AND mf.free_cash_flow_cr IS NOT NULL
+                    THEN ROUND((mf.free_cash_flow_cr / mc.market_cap_crore) * 100.0, 4)
+                ELSE NULL
+            END AS fcf_yield_pct
         FROM companies c
         LEFT JOIN sectors s ON s.company_id = c.id
-        LEFT JOIN market_cap mc ON mc.company_id = c.id
-        LEFT JOIN financial_ratios fr
-            ON fr.company_id = c.id
-            AND fr.year = mc.year
+        LEFT JOIN latest_mc mc ON mc.company_id = c.id
+        LEFT JOIN matched_fcf mf
+            ON mf.company_id = c.id
+            AND mf.yr = CAST(substr(mc.year, -4) AS INTEGER)
         WHERE c.id = ?
-        ORDER BY CAST(substr(mc.year, -4) AS INTEGER) DESC
-        LIMIT 1
     """
-    return _read_query(query, (ticker,))
+    return _clean_company_names(_read_query(query, (ticker, ticker, ticker)))
 
 
 @st.cache_data(ttl=600)
@@ -272,7 +322,7 @@ def get_home_data(year: int) -> pd.DataFrame:
             ON m.company_id = c.id AND m.rn = 1
         ORDER BY c.company_name
     """
-    return _read_query(query, (year, year))
+    return _clean_company_names(_read_query(query, (year, year)))
 
 
 @st.cache_data(ttl=600)

@@ -56,9 +56,11 @@ def calculate_roce(pl, bs):
     if pnl.empty or balance.empty:
         return pd.DataFrame(columns=["_year_num", "roce_percentage"])
 
-    pnl["ebit"] = numeric_column(pnl, "profit_before_tax").fillna(0) + numeric_column(
-        pnl, "interest"
-    ).fillna(0)
+    ebit_components = pd.DataFrame({
+        "pbt": numeric_column(pnl, "profit_before_tax"),
+        "interest": numeric_column(pnl, "interest"),
+    })
+    pnl["ebit"] = ebit_components.sum(axis=1, min_count=1)
 
     balance["capital_employed"] = (
         numeric_column(balance, "equity_capital")
@@ -107,8 +109,10 @@ def main():
     ticker = company["company_id"]
 
     try:
-        pl = annual_records(get_pl(ticker))
-        bs = annual_records(get_bs(ticker))
+        raw_pl = get_pl(ticker)
+        raw_bs = get_bs(ticker)
+        pl = annual_records(raw_pl)
+        bs = annual_records(raw_bs)
         ratios = annual_records(get_ratios(ticker))
     except Exception as exc:
         st.error(f"Could not load historical financial data: {exc}")
@@ -122,7 +126,7 @@ def main():
     pl["net_profit"] = numeric_column(pl, "net_profit")
     pl["eps"] = numeric_column(pl, "eps")
 
-    roce = calculate_roce(get_pl(ticker), get_bs(ticker))
+    roce = calculate_roce(raw_pl, raw_bs)
 
     trend = pl[["_year_num", "year", "sales", "net_profit", "eps"]].copy()
     trend = trend.merge(roce, on="_year_num", how="left")
@@ -215,8 +219,19 @@ def main():
     )
     fig.update_yaxes(title_text="Revenue (₹ Cr)", secondary_y=False)
     fig.update_yaxes(title_text="Net Profit (₹ Cr)", secondary_y=True)
-    fig.update_layout(height=430, hovermode="x unified", legend_orientation="h")
+    fig.update_layout(
+        height=430,
+        hovermode="x unified",
+        legend_orientation="h",
+        margin=dict(l=20, r=20, t=40, b=20),
+    )
     st.plotly_chart(fig, use_container_width=True)
+
+    if len(trend) < 10:
+        st.caption(
+            f"Showing {len(trend)} available annual records. "
+            "Fewer than 10 years of history are available for this company."
+        )
 
     st.subheader("ROE and ROCE trend")
 
