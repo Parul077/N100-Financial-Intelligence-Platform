@@ -34,3 +34,9 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+*.backup
+*.day*_backup
+
+# Local backups and ad-hoc scratch scripts
+backups/
+scratch/
