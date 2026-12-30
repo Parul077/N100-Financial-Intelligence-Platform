@@ -1,0 +1,66 @@
+﻿company_id,metric_type,period_years,parsed_value_pct,computed_value_pct,benchmark_source,divergence_pct,flag_gt_5pct,status
+HDFCBANK,compounded_profit_growth,10,22.0,22.26,profitandloss.net_profit (2014->2024),-0.26,False,OK
+HDFCBANK,compounded_profit_growth,5,23.0,23.87,financial_ratios.pat_cagr_5yr (2024),-0.87,False,OK
+HDFCBANK,compounded_profit_growth,3,26.0,27.12,profitandloss.net_profit (2021->2024),-1.12,False,OK
+HDFCBANK,compounded_sales_growth,10,21.0,20.89,profitandloss.sales (2014->2024),0.11,False,OK
+HDFCBANK,compounded_sales_growth,5,22.0,21.95,financial_ratios.revenue_cagr_5yr (2024),0.05,False,OK
+HDFCBANK,compounded_sales_growth,3,30.0,30.19,profitandloss.sales (2021->2024),-0.19,False,OK
+HDFCBANK,roe,10,17.0,14.34,financial_ratios.return_on_equity_pct (2024),2.66,False,DISPLAY_ONLY
+HDFCBANK,roe,5,17.0,14.34,financial_ratios.return_on_equity_pct (2024),2.66,False,DISPLAY_ONLY
+HDFCBANK,roe,3,17.0,14.34,financial_ratios.return_on_equity_pct (2024),2.66,False,DISPLAY_ONLY
+HDFCBANK,stock_price_cagr,10,15.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+HDFCBANK,stock_price_cagr,5,8.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+HDFCBANK,stock_price_cagr,3,8.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+HDFCBANK,stock_price_cagr,1,13.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+INFY,compounded_profit_growth,10,9.0,9.43,profitandloss.net_profit (2014->2024),-0.43,False,OK
+INFY,compounded_profit_growth,5,11.0,11.24,financial_ratios.pat_cagr_5yr (2024),-0.24,False,OK
+INFY,compounded_profit_growth,3,10.0,10.56,profitandloss.net_profit (2021->2024),-0.56,False,OK
+INFY,compounded_sales_growth,10,12.0,11.85,profitandloss.sales (2014->2024),0.15,False,OK
+INFY,compounded_sales_growth,5,13.0,13.2,financial_ratios.revenue_cagr_5yr (2024),-0.2,False,OK
+INFY,compounded_sales_growth,3,5.0,15.22,profitandloss.sales (2021->2024),-10.22,True,REVIEW_REQUIRED
+INFY,roe,10,27.0,29.79,financial_ratios.return_on_equity_pct (2024),-2.79,False,DISPLAY_ONLY
+INFY,roe,5,29.0,29.79,financial_ratios.return_on_equity_pct (2024),-0.79,False,DISPLAY_ONLY
+INFY,roe,3,31.0,29.79,financial_ratios.return_on_equity_pct (2024),1.21,False,DISPLAY_ONLY
+INFY,stock_price_cagr,10,15.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+INFY,stock_price_cagr,5,22.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+INFY,stock_price_cagr,3,4.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+INFY,stock_price_cagr,1,27.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+SBILIFE,compounded_profit_growth,10,9.0,10.03,profitandloss.net_profit (2014->2024),-1.03,False,OK
+SBILIFE,compounded_profit_growth,5,6.0,7.37,financial_ratios.pat_cagr_5yr (2024),-1.37,False,OK
+SBILIFE,compounded_profit_growth,3,9.0,9.16,profitandloss.net_profit (2021->2024),-0.16,False,OK
+SBILIFE,compounded_sales_growth,10,23.0,22.56,profitandloss.sales (2014->2024),0.44,False,OK
+SBILIFE,compounded_sales_growth,5,24.0,24.23,financial_ratios.revenue_cagr_5yr (2024),-0.23,False,OK
+SBILIFE,compounded_sales_growth,3,17.0,17.24,profitandloss.sales (2021->2024),-0.24,False,OK
+SBILIFE,roe,10,16.0,12.7,financial_ratios.return_on_equity_pct (2024),3.3,False,DISPLAY_ONLY
+SBILIFE,roe,5,14.0,12.7,financial_ratios.return_on_equity_pct (2024),1.3,False,DISPLAY_ONLY
+SBILIFE,roe,3,13.0,12.7,financial_ratios.return_on_equity_pct (2024),0.3,False,DISPLAY_ONLY
+SBILIFE,stock_price_cagr,10,9.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+SBILIFE,stock_price_cagr,5,8.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+SBILIFE,stock_price_cagr,3,7.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+SBILIFE,stock_price_cagr,1,-2.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+TCS,compounded_profit_growth,10,9.0,9.08,profitandloss.net_profit (2014->2024),-0.08,False,OK
+TCS,compounded_profit_growth,5,8.0,7.87,financial_ratios.pat_cagr_5yr (2024),0.13,False,OK
+TCS,compounded_profit_growth,3,12.0,12.29,profitandloss.net_profit (2021->2024),-0.29,False,OK
+TCS,compounded_sales_growth,10,11.0,11.4,profitandloss.sales (2014->2024),-0.4,False,OK
+TCS,compounded_sales_growth,5,10.0,10.46,financial_ratios.revenue_cagr_5yr (2024),-0.46,False,OK
+TCS,compounded_sales_growth,3,14.0,13.63,profitandloss.sales (2021->2024),0.37,False,OK
+TCS,roe,10,40.0,50.94,financial_ratios.return_on_equity_pct (2024),-10.94,True,DISPLAY_ONLY
+TCS,roe,5,44.0,50.94,financial_ratios.return_on_equity_pct (2024),-6.94,True,DISPLAY_ONLY
+TCS,roe,3,47.0,50.94,financial_ratios.return_on_equity_pct (2024),-3.94,False,DISPLAY_ONLY
+TCS,stock_price_cagr,10,14.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+TCS,stock_price_cagr,5,16.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+TCS,stock_price_cagr,3,8.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+TCS,stock_price_cagr,1,16.0,,stock_price_cagr (display only per spec),,False,DISPLAY_ONLY
+WIPRO,compounded_profit_growth,10,3.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,compounded_profit_growth,5,4.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,compounded_profit_growth,3,0.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,compounded_sales_growth,10,8.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,compounded_sales_growth,5,9.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,compounded_sales_growth,3,13.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,roe,10,18.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,roe,5,17.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,roe,3,17.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,stock_price_cagr,10,12.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,stock_price_cagr,5,20.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,stock_price_cagr,3,-1.0,,Not in companies master table,,False,ORPHAN_COMPANY
+WIPRO,stock_price_cagr,1,39.0,,Not in companies master table,,False,ORPHAN_COMPANY
