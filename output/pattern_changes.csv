@@ -1,0 +1,469 @@
+﻿company_id,company_name,sector,prev_year,curr_year,prev_pattern,curr_pattern,transition_summary,is_latest_transition
+ADANIENSOL,Adani Energy Solutions Ltd,Energy,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2023,Mar 2024,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,True
+ADANIGREEN,Adani Green Energy Ltd,Energy,Mar 2023,Mar 2024,Reinvestor,Mixed,Moved from Reinvestor to Mixed,True
+ATGL,Adani Total Gas Ltd,Energy,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+AXISBANK,Axis Bank Ltd,Financials,Mar 2023,Mar 2024,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,True
+BAJAJ-AUTO,Bajaj Auto Ltd,Consumer Discretionary,Mar 2023,Mar 2024,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,True
+BANKBARODA,Bank of Baroda,Financials,Mar 2023,Mar 2024,Pre-Revenue,Growth Funded by Debt,Moved from Pre-Revenue to Growth Funded by Debt,True
+BEL,Bharat Electronics Ltd,Industrials,Mar 2023,Mar 2024,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,True
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2023,Mar 2024,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,True
+CANBK,Canara Bank,Financials,Mar 2023,Mar 2024,Growth Funded by Debt,Shareholder Returns,Moved from Growth Funded by Debt to Shareholder Returns,True
+DLF,DLF Ltd,Real Estate,Mar 2023,Mar 2024,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,True
+GAIL,GAIL (India) Ltd,Energy,Mar 2023,Mar 2024,Mixed,Reinvestor,Moved from Mixed to Reinvestor,True
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2023,Mar 2024,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,True
+HAVELLS,Havells India Ltd,Industrials,Mar 2023,Mar 2024,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,True
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2023,Mar 2024,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,True
+HDFCLIFE,HDFC Life Insurance Company Ltd,Financials,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2023,Mar 2024,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,True
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2023,Mar 2024,Shareholder Returns,"Unclassified (-,+,-)","Moved from Shareholder Returns to Unclassified (-,+,-)",True
+INDUSINDBK,IndusInd Bank Ltd,Financials,Mar 2023,Mar 2024,Growth Funded by Debt,Pre-Revenue,Moved from Growth Funded by Debt to Pre-Revenue,True
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2023,Mar 2024,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,True
+ITC,ITC Ltd,Consumer Staples,Mar 2023,Mar 2024,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,True
+JINDALSTEL,Jindal Steel & Power Ltd,Materials,Mar 2023,Mar 2024,Reinvestor,Mixed,Moved from Reinvestor to Mixed,True
+JIOFIN,Jio Financial Services Ltd,Financials,Mar 2023,Mar 2024,Reinvestor,"Unclassified (-,+,-)","Moved from Reinvestor to Unclassified (-,+,-)",True
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2023,Mar 2024,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,True
+LODHA,Macrotech Developers Ltd,Real Estate,Mar 2023,Mar 2024,Liquidating Assets,Mixed,Moved from Liquidating Assets to Mixed,True
+LT,Larsen & Toubro Ltd,Industrials,Mar 2023,Mar 2024,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,True
+LTIM,LTIMindtree Ltd,Information Technology,Mar 2023,Mar 2024,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,True
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,Mar 2023,Mar 2024,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,True
+PNB,Punjab National Bank,Financials,Mar 2023,Mar 2024,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,True
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+SBIN,State Bank of India,Financials,Mar 2023,Mar 2024,Growth Funded by Debt,Shareholder Returns,Moved from Growth Funded by Debt to Shareholder Returns,True
+SHRIRAMFIN,Shriram Finance Ltd,Financials,Mar 2023,Mar 2024,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,True
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2023,Mar 2024,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,True
+TATAPOWER,Tata Power Company Ltd,Energy,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2023,Mar 2024,Mixed,Reinvestor,Moved from Mixed to Reinvestor,True
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2023,Mar 2024,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,True
+SIEMENS,Siemens Ltd,Industrials,Sep 2020,Sep 2021,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+SIEMENS,Siemens Ltd,Industrials,Sep 2019,Sep 2020,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+SIEMENS,Siemens Ltd,Industrials,Sep 2017,Sep 2018,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+ADANIENSOL,Adani Energy Solutions Ltd,Energy,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2022,Mar 2023,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ADANIGREEN,Adani Green Energy Ltd,Energy,Mar 2022,Mar 2023,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+AMBUJACEM,Ambuja Cements Ltd,Materials,Dec 2021,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,Mar 2022,Mar 2023,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+BAJFINANCE,Bajaj Finance Ltd,Financials,Mar 2022,Mar 2023,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2022,Mar 2023,Shareholder Returns,Pre-Revenue,Moved from Shareholder Returns to Pre-Revenue,False
+BEL,Bharat Electronics Ltd,Industrials,Mar 2022,Mar 2023,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2022,Mar 2023,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal,False
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+CANBK,Canara Bank,Financials,Mar 2022,Mar 2023,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,Financials,Mar 2022,Mar 2023,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+DLF,DLF Ltd,Real Estate,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+DMART,Avenue Supermarts Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+EICHERMOT,Eicher Motors Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+GAIL,GAIL (India) Ltd,Energy,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+GRASIM,Grasim Industries Ltd,Industrials,Mar 2022,Mar 2023,Reinvestor,Growth Funded by Debt,Moved from Reinvestor to Growth Funded by Debt,False
+HAL,Hindustan Aeronautics Ltd,Industrials,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+HAVELLS,Havells India Ltd,Industrials,Mar 2022,Mar 2023,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+HCLTECH,HCL Technologies Ltd,Information Technology,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2022,Mar 2023,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+HDFCLIFE,HDFC Life Insurance Company Ltd,Financials,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2022,Mar 2023,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+INDUSINDBK,IndusInd Bank Ltd,Financials,Mar 2022,Mar 2023,Shareholder Returns,Growth Funded by Debt,Moved from Shareholder Returns to Growth Funded by Debt,False
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+ITC,ITC Ltd,Consumer Staples,Mar 2022,Mar 2023,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+JSWENERGY,JSW Energy Ltd,Energy,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2022,Mar 2023,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+LT,Larsen & Toubro Ltd,Industrials,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+M&M,Mahindra & Mahindra Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Shareholder Returns,Growth Funded by Debt,Moved from Shareholder Returns to Growth Funded by Debt,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2022,Mar 2023,Reinvestor,Growth Funded by Debt,Moved from Reinvestor to Growth Funded by Debt,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+POWERGRID,Power Grid Corporation of India Ltd,Energy,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+SBIN,State Bank of India,Financials,Mar 2022,Mar 2023,Shareholder Returns,Growth Funded by Debt,Moved from Shareholder Returns to Growth Funded by Debt,False
+SHRIRAMFIN,Shriram Finance Ltd,Financials,Mar 2022,Mar 2023,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+TATAPOWER,Tata Power Company Ltd,Energy,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+TCS,Tata Consultancy Services Ltd,Information Technology,Mar 2022,Mar 2023,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2022,Mar 2023,"Unclassified (-,+,-)",Mixed,"Moved from Unclassified (-,+,-) to Mixed",False
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2022,Mar 2023,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2022,Mar 2023,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ADANIPOWER,Adani Power Ltd,Energy,Mar 2021,Mar 2022,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+ASIANPAINT,Asian Paints Indian Multi-National Paint and Coating Manufacturing Company,Materials,Mar 2021,Mar 2022,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+BAJAJ-AUTO,Bajaj Auto Ltd,Consumer Discretionary,Mar 2021,Mar 2022,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,Mar 2021,Mar 2022,Mixed,Distress Signal,Moved from Mixed to Distress Signal,False
+BAJFINANCE,Bajaj Finance Ltd,Financials,Mar 2021,Mar 2022,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2021,Mar 2022,Pre-Revenue,Shareholder Returns,Moved from Pre-Revenue to Shareholder Returns,False
+BEL,Bharat Electronics Ltd,Industrials,Mar 2021,Mar 2022,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,Financials,Mar 2021,Mar 2022,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+COALINDIA,Coal India Ltd,Materials,Mar 2021,Mar 2022,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+DIVISLAB,Divis Laboratories Ltd,Healthcare,Mar 2021,Mar 2022,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2021,Mar 2022,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+HAVELLS,Havells India Ltd,Industrials,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+HCLTECH,HCL Technologies Ltd,Information Technology,Mar 2021,Mar 2022,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2021,Mar 2022,Reinvestor,Growth Funded by Debt,Moved from Reinvestor to Growth Funded by Debt,False
+HDFCLIFE,HDFC Life Insurance Company Ltd,Financials,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2021,Mar 2022,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,Mar 2021,Mar 2022,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2021,Mar 2022,"Unclassified (-,+,-)",Liquidating Assets,"Moved from Unclassified (-,+,-) to Liquidating Assets",False
+INFY,Infosys Ltd,Information Technology,Mar 2021,Mar 2022,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2021,Mar 2022,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+ITC,ITC Ltd,Consumer Staples,Mar 2021,Mar 2022,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2021,Mar 2022,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+LTIM,LTIMindtree Ltd,Information Technology,Mar 2021,Mar 2022,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+M&M,Mahindra & Mahindra Ltd,Consumer Discretionary,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2021,Mar 2022,Distress Signal,Reinvestor,Moved from Distress Signal to Reinvestor,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2021,Mar 2022,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+POWERGRID,Power Grid Corporation of India Ltd,Energy,Mar 2021,Mar 2022,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+RECLTD,REC Ltd,Financials,Mar 2021,Mar 2022,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+SBILIFE,SBI Life Insurance Company Ltd,Financials,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+SBIN,State Bank of India,Financials,Mar 2021,Mar 2022,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2021,Mar 2022,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,Mar 2021,Mar 2022,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+TATAPOWER,Tata Power Company Ltd,Energy,Mar 2021,Mar 2022,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2021,Mar 2022,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2021,Mar 2022,Shareholder Returns,"Unclassified (-,+,-)","Moved from Shareholder Returns to Unclassified (-,+,-)",False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2021,Mar 2022,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+ADANIENSOL,Adani Energy Solutions Ltd,Energy,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2020,Mar 2021,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2020,Mar 2021,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ATGL,Adani Total Gas Ltd,Energy,Mar 2020,Mar 2021,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+BAJAJ-AUTO,Bajaj Auto Ltd,Consumer Discretionary,Mar 2020,Mar 2021,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,Mar 2020,Mar 2021,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2020,Mar 2021,Mixed,Pre-Revenue,Moved from Mixed to Pre-Revenue,False
+BHARTIARTL,Bharti Airtel Ltd,Communication Services,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2020,Mar 2021,Distress Signal,Reinvestor,Moved from Distress Signal to Reinvestor,False
+BPCL,Bharat Petroleum Corporation Ltd,Energy,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2020,Mar 2021,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+CANBK,Canara Bank,Financials,Mar 2020,Mar 2021,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+CIPLA,Cipla Ltd,Healthcare,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+DABUR,Dabur India Ltd,Consumer Staples,Mar 2020,Mar 2021,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+DIVISLAB,Divis Laboratories Ltd,Healthcare,Mar 2020,Mar 2021,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+DMART,Avenue Supermarts Ltd,Consumer Discretionary,Mar 2020,Mar 2021,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+GAIL,GAIL (India) Ltd,Energy,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+HAL,Hindustan Aeronautics Ltd,Industrials,Mar 2020,Mar 2021,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+HAVELLS,Havells India Ltd,Industrials,Mar 2020,Mar 2021,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+HCLTECH,HCL Technologies Ltd,Information Technology,Mar 2020,Mar 2021,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2020,Mar 2021,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+HINDALCO,Hindalco Industries Ltd,Materials,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2020,Mar 2021,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2020,Mar 2021,Reinvestor,"Unclassified (-,+,-)","Moved from Reinvestor to Unclassified (-,+,-)",False
+INDUSINDBK,IndusInd Bank Ltd,Financials,Mar 2020,Mar 2021,Distress Signal,Shareholder Returns,Moved from Distress Signal to Shareholder Returns,False
+IOC,Indian Oil Corporation,Energy,Mar 2020,Mar 2021,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+ITC,ITC Ltd,Consumer Staples,Mar 2020,Mar 2021,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+JSWENERGY,JSW Energy Ltd,Energy,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+JSWSTEEL,JSW Steel Ltd,Materials,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+LICI,Life Insurance Corporation of India,Financials,Mar 2020,Mar 2021,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+LT,Larsen & Toubro Ltd,Industrials,Mar 2020,Mar 2021,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+LTIM,LTIMindtree Ltd,Information Technology,Mar 2020,Mar 2021,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+M&M,Mahindra & Mahindra Ltd,Consumer Discretionary,Mar 2020,Mar 2021,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+NAUKRI,Info Edge (India) Ltd,Communication Services,Mar 2020,Mar 2021,Liquidating Assets,Mixed,Moved from Liquidating Assets to Mixed,False
+NHPC,NHPC Ltd,Energy,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+NTPC,NTPC Ltd,Energy,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2020,Mar 2021,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+PNB,Punjab National Bank,Financials,Mar 2020,Mar 2021,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2020,Mar 2021,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+SBILIFE,SBI Life Insurance Company Ltd,Financials,Mar 2020,Mar 2021,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+SHREECEM,Shree Cement Ltd,Materials,Mar 2020,Mar 2021,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2020,Mar 2021,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2020,Mar 2021,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+TATAPOWER,Tata Power Company Ltd,Energy,Mar 2020,Mar 2021,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+TATASTEEL,Tata Steel Ltd,Materials,Mar 2020,Mar 2021,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+TCS,Tata Consultancy Services Ltd,Information Technology,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2020,Mar 2021,"Unclassified (-,+,-)",Shareholder Returns,"Moved from Unclassified (-,+,-) to Shareholder Returns",False
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2020,Mar 2021,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2020,Mar 2021,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2019,Mar 2020,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2019,Mar 2020,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ASIANPAINT,Asian Paints Indian Multi-National Paint and Coating Manufacturing Company,Materials,Mar 2019,Mar 2020,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+ATGL,Adani Total Gas Ltd,Energy,Mar 2019,Mar 2020,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+BAJAJ-AUTO,Bajaj Auto Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2019,Mar 2020,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2019,Mar 2020,"Unclassified (-,+,-)",Distress Signal,"Moved from Unclassified (-,+,-) to Distress Signal",False
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2019,Mar 2020,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+CANBK,Canara Bank,Financials,Mar 2019,Mar 2020,Shareholder Returns,Growth Funded by Debt,Moved from Shareholder Returns to Growth Funded by Debt,False
+CIPLA,Cipla Ltd,Healthcare,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+COALINDIA,Coal India Ltd,Materials,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+DABUR,Dabur India Ltd,Consumer Staples,Mar 2019,Mar 2020,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+DLF,DLF Ltd,Real Estate,Mar 2019,Mar 2020,Cash Accumulator,Liquidating Assets,Moved from Cash Accumulator to Liquidating Assets,False
+GAIL,GAIL (India) Ltd,Energy,Mar 2019,Mar 2020,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2019,Mar 2020,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+GRASIM,Grasim Industries Ltd,Industrials,Mar 2019,Mar 2020,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+HAL,Hindustan Aeronautics Ltd,Industrials,Mar 2019,Mar 2020,Distress Signal,Mixed,Moved from Distress Signal to Mixed,False
+HAVELLS,Havells India Ltd,Industrials,Mar 2019,Mar 2020,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+HDFCLIFE,HDFC Life Insurance Company Ltd,Financials,Mar 2019,Mar 2020,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+HEROMOTOCO,Hero MotoCorp Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+HINDALCO,Hindalco Industries Ltd,Materials,Mar 2019,Mar 2020,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2019,Mar 2020,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+INDUSINDBK,IndusInd Bank Ltd,Financials,Mar 2019,Mar 2020,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+JSWENERGY,JSW Energy Ltd,Energy,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2019,Mar 2020,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+LICI,Life Insurance Corporation of India,Financials,Mar 2019,Mar 2020,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+LODHA,Macrotech Developers Ltd,Real Estate,Mar 2019,Mar 2020,Growth Funded by Debt,Liquidating Assets,Moved from Growth Funded by Debt to Liquidating Assets,False
+LT,Larsen & Toubro Ltd,Industrials,Mar 2019,Mar 2020,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+NAUKRI,Info Edge (India) Ltd,Communication Services,Mar 2019,Mar 2020,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+NHPC,NHPC Ltd,Energy,Mar 2019,Mar 2020,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2019,Mar 2020,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2019,Mar 2020,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+SBIN,State Bank of India,Financials,Mar 2019,Mar 2020,Cash Accumulator,Mixed,Moved from Cash Accumulator to Mixed,False
+SHREECEM,Shree Cement Ltd,Materials,Mar 2019,Mar 2020,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2019,Mar 2020,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Reinvestor,"Unclassified (-,+,-)","Moved from Reinvestor to Unclassified (-,+,-)",False
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2019,Mar 2020,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2019,Mar 2020,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2018,Mar 2019,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2018,Mar 2019,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ATGL,Adani Total Gas Ltd,Energy,Mar 2018,Mar 2019,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+AXISBANK,Axis Bank Ltd,Financials,Mar 2018,Mar 2019,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+BAJFINANCE,Bajaj Finance Ltd,Financials,Mar 2018,Mar 2019,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+BEL,Bharat Electronics Ltd,Industrials,Mar 2018,Mar 2019,Pre-Revenue,Reinvestor,Moved from Pre-Revenue to Reinvestor,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2018,Mar 2019,Liquidating Assets,"Unclassified (-,+,-)","Moved from Liquidating Assets to Unclassified (-,+,-)",False
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+BPCL,Bharat Petroleum Corporation Ltd,Energy,Mar 2018,Mar 2019,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2018,Mar 2019,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+CANBK,Canara Bank,Financials,Mar 2018,Mar 2019,Growth Funded by Debt,Shareholder Returns,Moved from Growth Funded by Debt to Shareholder Returns,False
+DABUR,Dabur India Ltd,Consumer Staples,Mar 2018,Mar 2019,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+DLF,DLF Ltd,Real Estate,Mar 2018,Mar 2019,Shareholder Returns,Cash Accumulator,Moved from Shareholder Returns to Cash Accumulator,False
+DMART,Avenue Supermarts Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Liquidating Assets,Mixed,Moved from Liquidating Assets to Mixed,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2018,Mar 2019,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+GRASIM,Grasim Industries Ltd,Industrials,Mar 2018,Mar 2019,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+HAL,Hindustan Aeronautics Ltd,Industrials,Mar 2018,Mar 2019,"Unclassified (-,+,-)",Distress Signal,"Moved from Unclassified (-,+,-) to Distress Signal",False
+HAVELLS,Havells India Ltd,Industrials,Mar 2018,Mar 2019,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2018,Mar 2019,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+HDFCLIFE,HDFC Life Insurance Company Ltd,Financials,Mar 2018,Mar 2019,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+HEROMOTOCO,Hero MotoCorp Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+HINDALCO,Hindalco Industries Ltd,Materials,Mar 2018,Mar 2019,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2018,Mar 2019,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+INFY,Infosys Ltd,Information Technology,Mar 2018,Mar 2019,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+IOC,Indian Oil Corporation,Energy,Mar 2018,Mar 2019,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+JSWSTEEL,JSW Steel Ltd,Materials,Mar 2018,Mar 2019,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2018,Mar 2019,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+LODHA,Macrotech Developers Ltd,Real Estate,Mar 2018,Mar 2019,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+LT,Larsen & Toubro Ltd,Industrials,Mar 2018,Mar 2019,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+M&M,Mahindra & Mahindra Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,Mar 2018,Mar 2019,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2018,Mar 2019,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2018,Mar 2019,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+PNB,Punjab National Bank,Financials,Mar 2018,Mar 2019,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+POWERGRID,Power Grid Corporation of India Ltd,Energy,Mar 2018,Mar 2019,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2018,Mar 2019,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+SBIN,State Bank of India,Financials,Mar 2018,Mar 2019,Distress Signal,Cash Accumulator,Moved from Distress Signal to Cash Accumulator,False
+SHREECEM,Shree Cement Ltd,Materials,Mar 2018,Mar 2019,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+SHRIRAMFIN,Shriram Finance Ltd,Financials,Mar 2018,Mar 2019,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2018,Mar 2019,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+TATASTEEL,Tata Steel Ltd,Materials,Mar 2018,Mar 2019,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2018,Mar 2019,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2018,Mar 2019,"Unclassified (-,+,-)",Reinvestor,"Moved from Unclassified (-,+,-) to Reinvestor",False
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2018,Mar 2019,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2018,Mar 2019,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+ADANIENSOL,Adani Energy Solutions Ltd,Energy,Mar 2017,Mar 2018,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2017,Mar 2018,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+APOLLOHOSP,Apollo Hospitals Chain of Indian private hospitals,Healthcare,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+AXISBANK,Axis Bank Ltd,Financials,Mar 2017,Mar 2018,Shareholder Returns,Growth Funded by Debt,Moved from Shareholder Returns to Growth Funded by Debt,False
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,Mar 2017,Mar 2018,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,Mar 2017,Mar 2018,Pre-Revenue,Reinvestor,Moved from Pre-Revenue to Reinvestor,False
+BAJFINANCE,Bajaj Finance Ltd,Financials,Mar 2017,Mar 2018,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2017,Mar 2018,Shareholder Returns,Growth Funded by Debt,Moved from Shareholder Returns to Growth Funded by Debt,False
+BEL,Bharat Electronics Ltd,Industrials,Mar 2017,Mar 2018,"Unclassified (-,+,-)",Pre-Revenue,"Moved from Unclassified (-,+,-) to Pre-Revenue",False
+BHARTIARTL,Bharti Airtel Ltd,Communication Services,Mar 2017,Mar 2018,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2017,Mar 2018,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+BPCL,Bharat Petroleum Corporation Ltd,Energy,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+CANBK,Canara Bank,Financials,Mar 2017,Mar 2018,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+COALINDIA,Coal India Ltd,Materials,Mar 2017,Mar 2018,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+DABUR,Dabur India Ltd,Consumer Staples,Mar 2017,Mar 2018,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+DIVISLAB,Divis Laboratories Ltd,Healthcare,Mar 2017,Mar 2018,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+DLF,DLF Ltd,Real Estate,Mar 2017,Mar 2018,Distress Signal,Shareholder Returns,Moved from Distress Signal to Shareholder Returns,False
+DMART,Avenue Supermarts Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+EICHERMOT,Eicher Motors Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+GRASIM,Grasim Industries Ltd,Industrials,Mar 2017,Mar 2018,Shareholder Returns,Distress Signal,Moved from Shareholder Returns to Distress Signal,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2017,Mar 2018,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+HEROMOTOCO,Hero MotoCorp Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+HINDALCO,Hindalco Industries Ltd,Materials,Mar 2017,Mar 2018,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,Mar 2017,Mar 2018,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2017,Mar 2018,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2017,Mar 2018,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+INDUSINDBK,IndusInd Bank Ltd,Financials,Mar 2017,Mar 2018,Reinvestor,Growth Funded by Debt,Moved from Reinvestor to Growth Funded by Debt,False
+INFY,Infosys Ltd,Information Technology,Mar 2017,Mar 2018,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+ITC,ITC Ltd,Consumer Staples,Mar 2017,Mar 2018,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+JSWSTEEL,JSW Steel Ltd,Materials,Mar 2017,Mar 2018,Shareholder Returns,Reinvestor,Moved from Shareholder Returns to Reinvestor,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2017,Mar 2018,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+LODHA,Macrotech Developers Ltd,Real Estate,Mar 2017,Mar 2018,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+LT,Larsen & Toubro Ltd,Industrials,Mar 2017,Mar 2018,Mixed,Distress Signal,Moved from Mixed to Distress Signal,False
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,Mar 2017,Mar 2018,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2017,Mar 2018,Mixed,Distress Signal,Moved from Mixed to Distress Signal,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2017,Mar 2018,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+PNB,Punjab National Bank,Financials,Mar 2017,Mar 2018,Liquidating Assets,Distress Signal,Moved from Liquidating Assets to Distress Signal,False
+RECLTD,REC Ltd,Financials,Mar 2017,Mar 2018,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal,False
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+SBIN,State Bank of India,Financials,Mar 2017,Mar 2018,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal,False
+SHREECEM,Shree Cement Ltd,Materials,Mar 2017,Mar 2018,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+SHRIRAMFIN,Shriram Finance Ltd,Financials,Mar 2017,Mar 2018,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2017,Mar 2018,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+TATAPOWER,Tata Power Company Ltd,Energy,Mar 2017,Mar 2018,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+TATASTEEL,Tata Steel Ltd,Materials,Mar 2017,Mar 2018,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TCS,Tata Consultancy Services Ltd,Information Technology,Mar 2017,Mar 2018,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Reinvestor,"Unclassified (-,+,-)","Moved from Reinvestor to Unclassified (-,+,-)",False
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2017,Mar 2018,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2017,Mar 2018,Shareholder Returns,Mixed,Moved from Shareholder Returns to Mixed,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2016,Mar 2017,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+AXISBANK,Axis Bank Ltd,Financials,Mar 2016,Mar 2017,Distress Signal,Shareholder Returns,Moved from Distress Signal to Shareholder Returns,False
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,Mar 2016,Mar 2017,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,Mar 2016,Mar 2017,Liquidating Assets,Pre-Revenue,Moved from Liquidating Assets to Pre-Revenue,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2016,Mar 2017,Pre-Revenue,Shareholder Returns,Moved from Pre-Revenue to Shareholder Returns,False
+BEL,Bharat Electronics Ltd,Industrials,Mar 2016,Mar 2017,Reinvestor,"Unclassified (-,+,-)","Moved from Reinvestor to Unclassified (-,+,-)",False
+BHARTIARTL,Bharti Airtel Ltd,Communication Services,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2016,Mar 2017,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+BPCL,Bharat Petroleum Corporation Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+CANBK,Canara Bank,Financials,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+CIPLA,Cipla Ltd,Healthcare,Mar 2016,Mar 2017,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+DABUR,Dabur India Ltd,Consumer Staples,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+DIVISLAB,Divis Laboratories Ltd,Healthcare,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+DLF,DLF Ltd,Real Estate,Mar 2016,Mar 2017,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal,False
+DRREDDY,Dr Reddys Laboratories Ltd,Healthcare,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+EICHERMOT,Eicher Motors Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+GAIL,GAIL (India) Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+GRASIM,Grasim Industries Ltd,Industrials,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+HAVELLS,Havells India Ltd,Industrials,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2016,Mar 2017,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+HINDALCO,Hindalco Industries Ltd,Materials,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2016,Mar 2017,Mixed,Shareholder Returns,Moved from Mixed to Shareholder Returns,False
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2016,Mar 2017,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+INDUSINDBK,IndusInd Bank Ltd,Financials,Mar 2016,Mar 2017,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+IOC,Indian Oil Corporation,Energy,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+JSWENERGY,JSW Energy Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+JSWSTEEL,JSW Steel Ltd,Materials,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+LODHA,Macrotech Developers Ltd,Real Estate,Mar 2016,Mar 2017,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+LT,Larsen & Toubro Ltd,Industrials,Mar 2016,Mar 2017,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+MARUTI,Maruti Suzuki India Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+NHPC,NHPC Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+NTPC,NTPC Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2016,Mar 2017,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+PIDILITIND,Pidilite Industries Ltd,Materials,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+PNB,Punjab National Bank,Financials,Mar 2016,Mar 2017,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+RECLTD,REC Ltd,Financials,Mar 2016,Mar 2017,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+SBILIFE,SBI Life Insurance Company Ltd,Financials,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+SBIN,State Bank of India,Financials,Mar 2016,Mar 2017,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TATAPOWER,Tata Power Company Ltd,Energy,Mar 2016,Mar 2017,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2016,Mar 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+ADANIENSOL,Adani Energy Solutions Ltd,Energy,Mar 2015,Mar 2016,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2015,Mar 2016,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+AXISBANK,Axis Bank Ltd,Financials,Mar 2015,Mar 2016,Growth Funded by Debt,Distress Signal,Moved from Growth Funded by Debt to Distress Signal,False
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,Mar 2015,Mar 2016,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,Mar 2015,Mar 2016,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2015,Mar 2016,Reinvestor,Pre-Revenue,Moved from Reinvestor to Pre-Revenue,False
+DLF,DLF Ltd,Real Estate,Mar 2015,Mar 2016,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+HEROMOTOCO,Hero MotoCorp Ltd,Consumer Discretionary,Mar 2015,Mar 2016,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,Mar 2015,Mar 2016,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2015,Mar 2016,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,Mar 2015,Mar 2016,"Unclassified (-,+,-)",Reinvestor,"Moved from Unclassified (-,+,-) to Reinvestor",False
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2015,Mar 2016,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+INFY,Infosys Ltd,Information Technology,Mar 2015,Mar 2016,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Mar 2015,Mar 2016,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+JINDALSTEL,Jindal Steel & Power Ltd,Materials,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+NAUKRI,Info Edge (India) Ltd,Communication Services,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+RECLTD,REC Ltd,Financials,Mar 2015,Mar 2016,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+RELIANCE,Reliance Industries Ltd,Energy,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+SBIN,State Bank of India,Financials,Mar 2015,Mar 2016,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2015,Mar 2016,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2015,Mar 2016,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2015,Mar 2016,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,Industrials,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+ADANIPOWER,Adani Power Ltd,Energy,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+APOLLOHOSP,Apollo Hospitals Chain of Indian private hospitals,Healthcare,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+AXISBANK,Axis Bank Ltd,Financials,Mar 2014,Mar 2015,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+BEL,Bharat Electronics Ltd,Industrials,Mar 2014,Mar 2015,"Unclassified (-,+,-)",Reinvestor,"Moved from Unclassified (-,+,-) to Reinvestor",False
+BHARTIARTL,Bharti Airtel Ltd,Communication Services,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+BHEL,Bharat Heavy Electricals Limited,Industrials,Mar 2014,Mar 2015,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+CIPLA,Cipla Ltd,Healthcare,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2014,Mar 2015,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+HEROMOTOCO,Hero MotoCorp Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+HINDALCO,Hindalco Industries Ltd,Materials,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,Mar 2014,Mar 2015,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+ICICIBANK,ICICI Bank Ltd,Financials,Mar 2014,Mar 2015,Mixed,Growth Funded by Debt,Moved from Mixed to Growth Funded by Debt,False
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,Mar 2014,Mar 2015,Mixed,"Unclassified (-,+,-)","Moved from Mixed to Unclassified (-,+,-)",False
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,Mar 2014,Mar 2015,"Unclassified (-,+,-)",Reinvestor,"Moved from Unclassified (-,+,-) to Reinvestor",False
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+INFY,Infosys Ltd,Information Technology,Mar 2014,Mar 2015,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+JSWSTEEL,JSW Steel Ltd,Materials,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+LTIM,LTIMindtree Ltd,Information Technology,Mar 2014,Mar 2015,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+M&M,Mahindra & Mahindra Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+PFC,Power Finance Corporation Ltd,Financials,Mar 2014,Mar 2015,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+SBIN,State Bank of India,Financials,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TATASTEEL,Tata Steel Ltd,Materials,Mar 2014,Mar 2015,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2014,Mar 2015,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Growth Funded by Debt,Reinvestor,Moved from Growth Funded by Debt to Reinvestor,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Pre-Revenue,Growth Funded by Debt,Moved from Pre-Revenue to Growth Funded by Debt,False
+TVSMOTOR,TVS Motor Company Ltd,Consumer Discretionary,Mar 2014,Mar 2015,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+ADANIENT,Adani Enterprises Ltd,Industrials,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+APOLLOHOSP,Apollo Hospitals Chain of Indian private hospitals,Healthcare,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+BANKBARODA,Bank of Baroda,Financials,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+BHARTIARTL,Bharti Airtel Ltd,Communication Services,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Mar 2013,Mar 2014,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,Financials,Mar 2013,Mar 2014,Distress Signal,Growth Funded by Debt,Moved from Distress Signal to Growth Funded by Debt,False
+CIPLA,Cipla Ltd,Healthcare,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+COALINDIA,Coal India Ltd,Materials,Mar 2013,Mar 2014,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+GAIL,GAIL (India) Ltd,Energy,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+GRASIM,Grasim Industries Ltd,Industrials,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+HDFCBANK,HDFC Bank Ltd,Financials,Mar 2013,Mar 2014,Growth Funded by Debt,Mixed,Moved from Growth Funded by Debt to Mixed,False
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,Mar 2013,Mar 2014,Liquidating Assets,Reinvestor,Moved from Liquidating Assets to Reinvestor,False
+IOC,Indian Oil Corporation,Energy,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+JSWSTEEL,JSW Steel Ltd,Materials,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+KOTAKBANK,Kotak Mahindra Bank Ltd,Financials,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+LTIM,LTIMindtree Ltd,Information Technology,Mar 2013,Mar 2014,Reinvestor,Liquidating Assets,Moved from Reinvestor to Liquidating Assets,False
+NAUKRI,Info Edge (India) Ltd,Communication Services,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+NTPC,NTPC Ltd,Energy,Mar 2013,Mar 2014,Mixed,Reinvestor,Moved from Mixed to Reinvestor,False
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+PNB,Punjab National Bank,Financials,Mar 2013,Mar 2014,Pre-Revenue,Mixed,Moved from Pre-Revenue to Mixed,False
+SBIN,State Bank of India,Financials,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TATACONSUM,Tata Consumer Products Ltd,Consumer Staples,Mar 2013,Mar 2014,Cash Accumulator,Reinvestor,Moved from Cash Accumulator to Reinvestor,False
+TATASTEEL,Tata Steel Ltd,Materials,Mar 2013,Mar 2014,Reinvestor,Mixed,Moved from Reinvestor to Mixed,False
+TECHM,Tech Mahindra Ltd,Information Technology,Mar 2013,Mar 2014,Mixed,Liquidating Assets,Moved from Mixed to Liquidating Assets,False
+TITAN,Titan Company Ltd,Consumer Discretionary,Mar 2013,Mar 2014,Reinvestor,Growth Funded by Debt,Moved from Reinvestor to Growth Funded by Debt,False
+TRENT,Trent Ltd,Consumer Discretionary,Mar 2013,Mar 2014,Mixed,Pre-Revenue,Moved from Mixed to Pre-Revenue,False
+NESTLEIND,Nestle India Ltd,Consumer Staples,Dec 2019,Dec 2020,Liquidating Assets,Shareholder Returns,Moved from Liquidating Assets to Shareholder Returns,False
+NESTLEIND,Nestle India Ltd,Consumer Staples,Dec 2018,Dec 2019,Shareholder Returns,Liquidating Assets,Moved from Shareholder Returns to Liquidating Assets,False
+NESTLEIND,Nestle India Ltd,Consumer Staples,Dec 2016,Dec 2017,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
+AMBUJACEM,Ambuja Cements Ltd,Materials,Dec 2015,Dec 2016,Reinvestor,Shareholder Returns,Moved from Reinvestor to Shareholder Returns,False
