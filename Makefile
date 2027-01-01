@@ -34,7 +34,9 @@ test:
 
 # Sprint 5: Report generation
 report:
-	@echo "Report generation will be implemented in a later sprint."
+	$(PYTHON) -m src.reports.tearsheet
+	$(PYTHON) -m src.reports.sector_report
+	$(PYTHON) -m src.reports.portfolio_report
 
 # Sprint 4: Valuation & Streamlit dashboard
 valuation:

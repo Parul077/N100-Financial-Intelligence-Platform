@@ -2,7 +2,7 @@
 
 A data engineering, financial analytics, and interactive dashboard platform for analyzing fundamental and market data across 92 companies in the Nifty 100 universe.
 
-**Project Status:** Sprint 4 Completed (Days 1–28) — Dashboard & Valuation Module Ready
+**Project Status:** Sprint 5 Completed (Days 1–35) — NLP, Cash Flow Intelligence & Automated PDF Reports Ready
 
 ---
 
@@ -112,7 +112,7 @@ N100-Financial-Intelligence-Platform/
 | **Sprint 2** | Days 8–14 | Financial Ratio Engine | `financial_ratios` table (1,189 rows), `capital_allocation.csv`, profitability/leverage/CAGR/cash-flow KPIs | Completed |
 | **Sprint 3** | Days 15–21 | Screener & Peer Comparison | `screener_config.yaml`, `output/screener_output.xlsx`, `output/peer_comparison.xlsx`, `reports/radar_charts/` (92 PNGs) | Completed |
 | **Sprint 4** | Days 22–28 | Dashboard & Valuation Module | 8-screen Streamlit app, `src/analytics/valuation.py`, `output/valuation_summary.xlsx`, `output/valuation_flags.csv`, `reports/dashboard_qa.md` | Completed |
-| **Sprint 5** | Days 29–35 | Intelligence, NLP & PDF Reports | `src/nlp/parser.py`, `src/nlp/pros_cons_generator.py`, Cash Flow Intelligence, PDF reports | In Progress (Days 29–30 done) |
+| **Sprint 5** | Days 29–35 | Intelligence, NLP & PDF Reports | `src/nlp/parser.py`, `src/nlp/pros_cons_generator.py`, `cashflow_intelligence.xlsx`, `distress_alerts.csv`, 92 tearsheets, 10 sector PDFs, `portfolio_summary.pdf` | Completed |
 
 ## 5. Setup and Installation
 
@@ -204,7 +204,7 @@ Run the full automated test suite (ETL, KPI formulas, screener, peer analytics, 
 python -m pytest tests/ -q
 ```
 
-Latest result: **248 passed** (0 failures).
+Latest result: **263 passed** (0 failures).
 
 ## 9. Sprint Reports & Documentation
 
@@ -212,6 +212,7 @@ Latest result: **248 passed** (0 failures).
 - [Sprint 2 — Final Review](reports/sprint2_final_review.md)
 - [Sprint 3 — Retrospective](reports/sprint3_retrospective.md)
 - [Sprint 4 — Retrospective](reports/sprint4_retrospective.md)
+- [Sprint 5 — Retrospective](reports/sprint5_retrospective.md)
 
 *Individual day-by-day implementation, validation, and QA logs are available inside [`reports/`](reports/).*
 
