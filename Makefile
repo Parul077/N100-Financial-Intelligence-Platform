@@ -20,13 +20,12 @@ help:
 	@echo "  make clean      - Remove temporary files"
 
 # Sprint 1: Data loading
-# Will be connected to the database loader in Day 4-5
 load:
-	@echo "Data loading pipeline will be configured during Day 4-5."
+	$(PYTHON) db/load_data.py
 
 # Sprint 2: Financial ratio calculations
 ratios:
-	@echo "Financial ratio engine will be implemented in Sprint 2."
+	$(PYTHON) -m scripts.integrate_day12_ratios
 
 # Run all automated tests
 test:
