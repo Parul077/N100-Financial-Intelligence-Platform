@@ -9,3 +9,9 @@ PyYAML
 requests
 matplotlib
 reportlab
+scikit-learn
+seaborn
+fastapi
+uvicorn
+httpx
+pytest-html

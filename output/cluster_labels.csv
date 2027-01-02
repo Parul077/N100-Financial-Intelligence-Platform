@@ -1,0 +1,93 @@
+﻿company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,0,High-Quality Compounders,0.6563
+AMBUJACEM,0,High-Quality Compounders,0.5965
+ASIANPAINT,0,High-Quality Compounders,0.7561
+BAJAJ-AUTO,0,High-Quality Compounders,0.3368
+BHEL,0,High-Quality Compounders,1.8715
+BOSCHLTD,0,High-Quality Compounders,1.0345
+BPCL,0,High-Quality Compounders,0.461
+BRITANNIA,0,High-Quality Compounders,1.2324
+CIPLA,0,High-Quality Compounders,6.6829
+COALINDIA,0,High-Quality Compounders,5.4665
+DABUR,0,High-Quality Compounders,1.0881
+DIVISLAB,0,High-Quality Compounders,0.4792
+DLF,0,High-Quality Compounders,2.1652
+EICHERMOT,0,High-Quality Compounders,0.8825
+GAIL,0,High-Quality Compounders,0.6477
+GODREJCP,0,High-Quality Compounders,0.5643
+GRASIM,0,High-Quality Compounders,0.8381
+HCLTECH,0,High-Quality Compounders,0.7115
+HEROMOTOCO,0,High-Quality Compounders,1.0261
+HINDALCO,0,High-Quality Compounders,2.616
+HINDUNILVR,0,High-Quality Compounders,1.4932
+ICICIGI,0,High-Quality Compounders,0.7579
+INDIGO,0,High-Quality Compounders,3.0897
+IOC,0,High-Quality Compounders,0.4593
+ITC,0,High-Quality Compounders,0.3352
+JINDALSTEL,0,High-Quality Compounders,1.0442
+JSWENERGY,0,High-Quality Compounders,0.7582
+LODHA,0,High-Quality Compounders,1.9023
+LT,0,High-Quality Compounders,0.6878
+M&M,0,High-Quality Compounders,0.7216
+MARUTI,0,High-Quality Compounders,0.6007
+MOTHERSON,0,High-Quality Compounders,0.8257
+NHPC,0,High-Quality Compounders,1.6145
+NTPC,0,High-Quality Compounders,0.8114
+ONGC,0,High-Quality Compounders,0.4715
+PIDILITIND,0,High-Quality Compounders,0.6123
+POWERGRID,0,High-Quality Compounders,0.8281
+RELIANCE,0,High-Quality Compounders,0.4944
+SHREECEM,0,High-Quality Compounders,0.6425
+SIEMENS,0,High-Quality Compounders,1.1541
+SUNPHARMA,0,High-Quality Compounders,0.8536
+TATAMOTORS,0,High-Quality Compounders,0.571
+TATASTEEL,0,High-Quality Compounders,0.5259
+TCS,0,High-Quality Compounders,0.5743
+TECHM,0,High-Quality Compounders,0.3646
+TORNTPHARM,0,High-Quality Compounders,0.4127
+ADANIENSOL,1,Value Cyclicals & Steady,0.703
+ADANIENT,1,Value Cyclicals & Steady,1.1833
+ADANIPORTS,1,Value Cyclicals & Steady,1.1836
+ADANIPOWER,1,Value Cyclicals & Steady,0.979
+APOLLOHOSP,1,Value Cyclicals & Steady,0.636
+ATGL,1,Value Cyclicals & Steady,1.1146
+BAJAJHLDNG,1,Value Cyclicals & Steady,2.0692
+BHARTIARTL,1,Value Cyclicals & Steady,0.8828
+DMART,1,Value Cyclicals & Steady,0.5885
+DRREDDY,1,Value Cyclicals & Steady,1.1907
+HAVELLS,1,Value Cyclicals & Steady,0.9276
+HDFCLIFE,1,Value Cyclicals & Steady,0.6605
+ICICIPRULI,1,Value Cyclicals & Steady,1.7593
+INFY,1,Value Cyclicals & Steady,0.7819
+IRCTC,1,Value Cyclicals & Steady,1.1585
+JIOFIN,1,Value Cyclicals & Steady,0.5134
+JSWSTEEL,1,Value Cyclicals & Steady,0.4282
+KOTAKBANK,1,Value Cyclicals & Steady,1.9699
+LICI,1,Value Cyclicals & Steady,2.1427
+LTIM,1,Value Cyclicals & Steady,1.8565
+NAUKRI,1,Value Cyclicals & Steady,0.503
+NESTLEIND,1,Value Cyclicals & Steady,0.6294
+PNB,1,Value Cyclicals & Steady,0.9834
+SBILIFE,1,Value Cyclicals & Steady,0.9942
+SBIN,1,Value Cyclicals & Steady,1.4831
+SHRIRAMFIN,1,Value Cyclicals & Steady,1.044
+TATACONSUM,1,Value Cyclicals & Steady,1.3224
+TATAPOWER,1,Value Cyclicals & Steady,0.4281
+TITAN,1,Value Cyclicals & Steady,0.9392
+TRENT,1,Value Cyclicals & Steady,2.5476
+TVSMOTOR,1,Value Cyclicals & Steady,1.1117
+BEL,2,High-ROE / Outlier Compounders,0.7493
+HAL,2,High-ROE / Outlier Compounders,0.7493
+HDFCBANK,3,Emerging High-Growth,0.0
+ADANIGREEN,4,Leveraged / Financial Titans,2.3099
+AXISBANK,4,Leveraged / Financial Titans,1.362
+BAJAJFINSV,4,Leveraged / Financial Titans,1.1233
+BAJFINANCE,4,Leveraged / Financial Titans,2.6952
+BANKBARODA,4,Leveraged / Financial Titans,1.5558
+CANBK,4,Leveraged / Financial Titans,2.7293
+CHOLAFIN,4,Leveraged / Financial Titans,0.6173
+ICICIBANK,4,Leveraged / Financial Titans,1.9969
+INDUSINDBK,4,Leveraged / Financial Titans,0.6126
+IRFC,4,Leveraged / Financial Titans,0.2888
+PFC,4,Leveraged / Financial Titans,1.1487
+RECLTD,4,Leveraged / Financial Titans,0.9565

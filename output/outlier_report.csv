@@ -1,0 +1,13 @@
+﻿company_id,metric,value,z_score,sector,sector_mean,sector_std
+BAJAJHLDNG,net_profit_margin_pct,432.73,4.498,Financials,38.238,87.707
+PNB,asset_turnover,1.507,4.234,Financials,0.198,0.309
+LICI,roce_percentage,63.79,4.212,Financials,11.713,12.363
+HDFCBANK,operating_profit_margin_pct,-44685.0,-3.619,Financials,-1574.897,11913.462
+BAJAJHLDNG,interest_coverage,3764.5,3.589,Financials,349.411,951.61
+INDIGO,asset_turnover,56.386,3.473,Consumer Discretionary,5.158,14.752
+INDIGO,return_on_equity_pct,892.57,3.472,Consumer Discretionary,86.724,232.105
+INDIGO,operating_profit_margin_pct,16331.0,3.302,Consumer Discretionary,1554.357,4474.597
+PNB,return_on_equity_pct,61.32,3.249,Financials,19.007,13.022
+ADANIGREEN,roce_percentage,96.5,3.247,Energy,21.962,22.955
+TATAMOTORS,free_cash_flow_cr,45133.0,3.229,Consumer Discretionary,4444.143,12601.405
+ADANIGREEN,debt_to_equity,6.595,3.143,Energy,1.46,1.634
