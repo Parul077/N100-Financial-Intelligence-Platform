@@ -30,7 +30,7 @@ ratios:
 
 # Run all automated tests
 test:
-	$(PYTHON) -m pytest tests/ -v
+	$(PYTHON) -m pytest tests/ --html=reports/pytest_report.html --self-contained-html -v
 
 # Sprint 5: Report generation
 report:
@@ -47,7 +47,7 @@ dashboard:
 
 # Sprint 6: FastAPI server
 api:
-	@echo "API server will be implemented in Sprint 6."
+	$(PYTHON) -m uvicorn src.api.main:app --port 8000
 
 # Remove temporary Python and pytest cache files
 clean:
