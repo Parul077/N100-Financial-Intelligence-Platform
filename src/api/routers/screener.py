@@ -3,14 +3,35 @@
 from __future__ import annotations
 
 import math
+import threading
+import time
 from typing import Any
 
+import pandas as pd
 from fastapi import APIRouter, HTTPException, Query
 
 from src.api.db import get_db_path
-from src.screener.engine import run_screener
+from src.screener.engine import apply_filters, load_screener_data
 
 router = APIRouter(tags=["Screener"])
+
+_CACHE_LOCK = threading.Lock()
+_CACHE_TTL_SECONDS = 300.0
+_CACHED_DATA: dict[str, tuple[float, pd.DataFrame]] = {}
+
+
+def _get_cached_screener_data() -> pd.DataFrame:
+    """Load and cache the scored 92-company screener frame safely across threads."""
+    db_path = get_db_path()
+    key = str(db_path)
+    now = time.monotonic()
+    with _CACHE_LOCK:
+        entry = _CACHED_DATA.get(key)
+        if entry is not None and (now - entry[0]) < _CACHE_TTL_SECONDS:
+            return entry[1]
+        df = load_screener_data(db_path=db_path)
+        _CACHED_DATA[key] = (now, df)
+        return df
 
 
 def _json_safe_records(df) -> list[dict[str, Any]]:
@@ -54,8 +75,6 @@ def screen_companies(
         filters["debt_to_equity_max"] = max_de
     if min_fcf is not None:
         filters["fcf_min"] = min_fcf
-    if sector is not None and sector.strip():
-        filters["sector"] = sector.strip()
     if min_rev_cagr_5yr is not None:
         filters["revenue_cagr_5yr_min"] = min_rev_cagr_5yr
     if min_pat_cagr_5yr is not None:
@@ -63,5 +82,9 @@ def screen_companies(
     if max_pe is not None:
         filters["pe_max"] = max_pe
 
-    df = run_screener(filters=filters, db_path=get_db_path())
+    base_df = _get_cached_screener_data()
+    df = apply_filters(base_df, filters)
+    if sector is not None and sector.strip():
+        target = sector.strip().casefold()
+        df = df.loc[df["broad_sector"].fillna("").str.strip().str.casefold() == target].reset_index(drop=True)
     return _json_safe_records(df)

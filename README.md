@@ -2,7 +2,7 @@
 
 A data engineering, financial analytics, and interactive dashboard platform for analyzing fundamental and market data across 92 companies in the Nifty 100 universe.
 
-**Project Status:** Sprint 5 Completed (Days 1–35) — NLP, Cash Flow Intelligence & Automated PDF Reports Ready
+**Project Status:** Completed (Sprints 1–6, Days 1–45) — 20/20 Acceptance Gates Passed & Signed Off
 
 ---
 
@@ -113,6 +113,7 @@ N100-Financial-Intelligence-Platform/
 | **Sprint 3** | Days 15–21 | Screener & Peer Comparison | `screener_config.yaml`, `output/screener_output.xlsx`, `output/peer_comparison.xlsx`, `reports/radar_charts/` (92 PNGs) | Completed |
 | **Sprint 4** | Days 22–28 | Dashboard & Valuation Module | 8-screen Streamlit app, `src/analytics/valuation.py`, `output/valuation_summary.xlsx`, `output/valuation_flags.csv`, `reports/dashboard_qa.md` | Completed |
 | **Sprint 5** | Days 29–35 | Intelligence, NLP & PDF Reports | `src/nlp/parser.py`, `src/nlp/pros_cons_generator.py`, `cashflow_intelligence.xlsx`, `distress_alerts.csv`, 92 tearsheets, 10 sector PDFs, `portfolio_summary.pdf` | Completed |
+| **Sprint 6** | Days 36–45 | Clustering, FastAPI & Final QA | `cluster_labels.csv`, `correlation_heatmap.png`, 16-endpoint FastAPI (`src/api/`), `openapi.json`, `pytest_report.html` (282 passed), `analyst_guide.pdf`, `acceptance_checklist.pdf` | Completed |
 
 ## 5. Setup and Installation
 
@@ -196,26 +197,53 @@ Overvaluation classification rules:
 - **Discount:** `P/E < sector_median_PE × 0.7` (30 companies)
 - **Fair:** within `0.7×` to `1.5×` of sector median (48 companies)
 
-## 8. Testing
+## 8. Running the REST API & Automated PDF Reports (Sprints 5–6)
 
-Run the full automated test suite (ETL, KPI formulas, screener, peer analytics, and valuation):
+Start the 16-endpoint FastAPI server locally:
 
 ```bash
-python -m pytest tests/ -q
+uvicorn src.api.main:app --port 8000
 ```
 
-Latest result: **263 passed** (0 failures).
+Or using Make:
 
-## 9. Sprint Reports & Documentation
+```bash
+make api
+```
 
+Open interactive OpenAPI docs at `http://localhost:8000/docs` or import [docs/postman_collection.json](docs/postman_collection.json) into Postman.
+
+Generate all automated PDF reports (`92` company tearsheets, `10` sector reports, `92`-page portfolio summary):
+
+```bash
+make report
+```
+
+See [docs/analyst_guide.pdf](docs/analyst_guide.pdf) (10 pages) for complete analyst workflows, `curl` examples, and troubleshooting.
+
+## 9. Testing
+
+Run the full automated test suite and generate `reports/pytest_report.html`:
+
+```bash
+make test
+```
+
+Latest result: **282 passed** (0 failures).
+
+## 10. Sprint Reports & Documentation
+
+- [Analyst User Guide (PDF)](docs/analyst_guide.pdf)
+- [Acceptance Checklist & Sign-Off (PDF)](docs/acceptance_checklist.pdf)
 - [Sprint 1 — Retrospective](reports/sprint1_retrospective.md)
 - [Sprint 2 — Final Review](reports/sprint2_final_review.md)
 - [Sprint 3 — Retrospective](reports/sprint3_retrospective.md)
 - [Sprint 4 — Retrospective](reports/sprint4_retrospective.md)
 - [Sprint 5 — Retrospective](reports/sprint5_retrospective.md)
+- [Sprint 6 — Retrospective](reports/sprint6_retrospective.md)
 
 *Individual day-by-day implementation, validation, and QA logs are available inside [`reports/`](reports/).*
 
-## 10. Project Repository
+## 11. Project Repository
 
 **GitHub:** [N100 Financial Intelligence Platform](https://github.com/Parul077/N100-Financial-Intelligence-Platform)
